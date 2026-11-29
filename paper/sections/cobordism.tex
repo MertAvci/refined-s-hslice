@@ -81,10 +81,11 @@ $C_o\cdot X$ and induce maps $\tilde\phi_C$ of the reduced odd complexes;
 (a) is standard: $m$ and $\Delta$ are $A$-bimodule maps, units and counits act on other circles, and moves happen away
 from $p$. (b) and (c): the odd maps of \cite{SSS20} lift the maps on the even Burnside functors of \cite{LS14}, and
 ``the induced map on the $\Z_2$ chain complex \dots{} agrees with the Khovanov map (up to chain homotopy)''
-\cite[Lemma 5.10]{SSS20}; for Reidemeister moves away from the basepoint they preserve the reduced subcomplex. The
+\cite[Lemma~5.10 in arXiv v2]{SSS20}; for Reidemeister moves away from the basepoint they preserve the reduced subcomplex. The
 Khovanov map may be taken to be $\gr\phi_D\otimes\F_2$ because even Reidemeister maps of different constructions
-agree up to sign and homotopy by locality. $C\cdot X$ is a direct summand over $\Z$, complementary to the subcomplex
-on the augmentation kernel \cite{ORS13}, so the unreduced homotopy compresses to the reduced complexes.
+agree up to sign and homotopy by locality. $C\cdot X$ is a direct summand over $\Z$, complementary to the span $C''$ of
+the wedges on the augmentation kernel \cite[\S2.2]{DLS}; merges and splits preserve $C''$, so it is a subcomplex, and the
+unreduced homotopy compresses to the reduced complexes.
 \end{proof}
 
 \begin{lemma}[the tracked class]\label{lem:C}
@@ -108,8 +109,9 @@ $D=X_pD\oplus(1-X_p)D$, and $H^0(\Dt)\to H^0(D)$ is injective.
 \emph{Downward inequality.} Let $q=\sct(D_0,p_0)$ with witness $(z,\check a)$, take a movie as in
 Lemma~\ref{lem:A}, and put $z'=\tilde\phi_D(z)$, $\check a'=\tilde\phi_C(\check a)$. Then $z'$ is a cocycle in
 $F_{q+\chi}\Dt^0(D_1)$ with $[z']=\pm[\tau(D_1,p_1)]$ by Lemma~\ref{lem:C}; $\check a'$ is a cocycle in
-$\Ct^{0,q+\chi}(D_1)$; and, with $H$ the homotopy of Lemma~\ref{lem:B},
-$f(\tilde\phi_C\check a)-(\gr\tilde\phi_D)f(\check a)=\delta H\check a+H\delta\check a=\delta H\check a$. So the image
+$\Ct^{0,q+\chi}(D_1)$; and, with $f_i$ the identification $f$ for $D_i$ and
+$H\colon\Ct(D_0)\otimes\F_2\to\gr\Dt(D_1)\otimes\F_2$ the homotopy of Lemma~\ref{lem:B} (of degree $-1$),
+$f_1(\tilde\phi_C\check a)-(\gr\tilde\phi_D)f_0(\check a)=\delta H\check a+H\delta\check a=\delta H\check a$. So the image
 of $z'$ in $\gr_{q+\chi}$ is $f(\check a')$ modulo coboundaries, and $q+\chi$ is completely reduced-full. It has the
 right parity because $\chi(\Sigma)\equiv|L_0|+|L_1|\pmod2$.
 
@@ -117,15 +119,17 @@ right parity because $\chi(\Sigma)\equiv|L_0|+|L_1|\pmod2$.
 $\psi_0=\psi\circ\tilde\phi_D$ and $\check a_0=\check a_1\circ\tilde\phi_C$. Then $\psi_0$ vanishes on coboundaries and
 on $F_{r_1-\chi+2}$, and $\psi_0(\tau_0)=\pm1$ by Lemma~\ref{lem:C}. In degree $r_1-\chi$, $\psi_0|_{\gr}=\psi\circ g$
 with $g=\gr\tilde\phi_D\otimes\F_2$, and modulo $2$
-\[ \psi_0|_{\gr}-\check a_0\circ f^{-1}=\check a_1\circ f^{-1}\circ(\delta H+H\delta)\circ f^{-1}+(\rho\circ g)\circ\delta.\]
+\[ \psi_0|_{\gr}-\check a_0\circ f_0^{-1}=\check a_1\circ f_1^{-1}\circ(\delta H+H\delta)\circ f_0^{-1}+(\rho\circ g)\circ\delta.\]
 The term with $\delta H$ vanishes because $\check a_1$ kills odd coboundaries, and the term with $H\delta$ has the
 allowed form. Hence $r_1-\chi$ is completely co-full for $(D_0,p_0)$. \qed
 
 \begin{remark}
 The mirror-defined number $-\sct(\overline L,\bar k)$ satisfies the opposite inequality (apply
 Theorem~\ref{thm:cob} to the mirror cobordism), but not the pull-back argument: a pulled-back functional need not
-vanish on the classes of the other orientations, because capping off a component identifies two orientations. This is
-why we work with $\scp$.
+vanish on the classes of the other orientations, because capping off a component identifies two orientations.
+Numerically, the proof of Theorem~\ref{thm:n1} would need $\sct(\overline T,\bar k)\ge2p-1$ for $T=T(2p,2p)_{p,p}$,
+whereas $\sct(\overline T,\bar k)\le s(\overline T)=1$ by Lemma~\ref{lem:sandwich} and \cite[Cor.~1.3]{Ren24}; this
+fails once $p\ge2$. This is why we work with $\scp$.
 \end{remark}
 
 \begin{remark}[inputs taken on trust]\label{rem:trust}

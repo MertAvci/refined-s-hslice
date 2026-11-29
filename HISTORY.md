@@ -3,6 +3,20 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.2 — 29 November 2026 (night)
+
+- **Paper:** the remaining items of the AI referee report are fixed:
+  - exact theorem numbers in the citations (Dunfield–Lipshitz–Schütz Thm 6.3 and Cor 6.6; Nakamura Lemma 3.5,
+    Def 2.6 and Thm 3.3; Manolescu–Marengon–Sarkar–Willis Cor 1.9 and §6.1; the h = 1 version of Lipshitz–Sarkar
+    Prop 2.1; Sarkar–Scaduto–Stoffregen Lemma 5.10 in arXiv v2; DLS §2.2 for the augmentation-kernel subcomplex);
+  - the orientation convention for S³ = ∂X° stated explicitly, and the chirality of the fibre link computed directly
+    from the Euler number instead of calibrated with the trefoil;
+  - an unproved and unneeded sign construction removed from the split-union lemma;
+  - indices added to a display in the proof of the cobordism inequality, "negative generalized crossing" defined, and
+    the numerical reason the mirror-defined version fails added to its remark;
+  - one sentence on the signs of crossing changes in the computations rephrased.
+- Still open from the review: s over F₂ for the twisted Whitehead doubles.
+
 ## v1.1 — 29 November 2026 (evening)
 
 - **Links, 12 crossings:** exact certificates for the six oriented links (L12n1638, L12n1724, L12n1874, L12n2026) where

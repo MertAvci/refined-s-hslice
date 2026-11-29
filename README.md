@@ -48,6 +48,29 @@ certificates (`tools/exact_links/`).
 
 At 12 crossings, for six orientations of the links L12n1638, L12n1724, L12n1874 and L12n2026, our bound shows that every surface they bound in the 4-ball has genus at least 1, while the classical invariants above give only 0. These values are certified as well (`tools/exact_links_l12/`). LinkInfo stops at 11 crossings, so we do not know yet whether the genus of these links is exactly 1. (The bounds are proved for connected surfaces; tubing the pieces of a surface together does not change its genus, so the genus bounds hold for all surfaces.)
 
+## Status of each claim
+
+No result has been checked by a human expert yet. "AI review" means a referee report written by Claude Opus, after
+which we fixed the gaps it found. The Lean skeleton (`lean/`) checks that the theorems follow from 35 named inputs; it
+does not check the inputs themselves.
+
+| Claim | Kind | Checks so far |
+|---|---|---|
+| $\tilde s_c(K)\ge 0$ for H-slice knots in $\\#^n\mathbb{CP}^2$ (Theorem A) | Proof | Two AI review rounds; the gaps they found were fixed; Lean skeleton |
+| One-way rule along null-homologous annuli (Theorem B) | Proof | Two AI review rounds; the gaps they found were fixed; Lean skeleton |
+| Genus version, $\tilde s_c(K)\ge -2g$ (Theorem 6.9) | Proof | One AI review round; Lean skeleton |
+| Dunfield and Gong's three knots are not slice (Corollary C) | Proof and computation | Deduction AI-reviewed; the decisive values have exact certificates, checked by a separate program, relative to the chain complexes KnotJob builds (`tools/exact/`); chirality checked independently |
+| The limit theorem (Corollary D) | Proof | AI-reviewed; rests on a result of Dunfield, Lipshitz and Schütz. That the Gluck twists fall under it was not reviewed |
+| 147 knots where our inequality obstructs and the standard invariants we compared do not | Computation | KnotJob; an independent program agrees with KnotJob on about 13,000 knots |
+| 284 knots where the genus version beats the standard bounds we compared | Computation | KnotJob and SnapPy; criteria and numbers rechecked by an AI reviewer |
+| No exotic $\\#^n\mathbb{CP}^2$ candidate among 78,507 zero-surgery friends | Computation | A negative result; wider searches are still running |
+| Genus bounds for links | Our derivation, not in the paper | Not reviewed yet |
+| L11n269 has 4-ball genus 1 | Computation and the link bounds | Values certified by a third, exact implementation (`tools/exact_links/`); the link bounds are unreviewed |
+| Four 12-crossing links have 4-ball genus at least 1 | Computation and the link bounds | Values certified (`tools/exact_links_l12/`); the link bounds are unreviewed |
+
+Versions: every release is tagged and kept under [Releases](https://github.com/MertAvci/refined-s-hslice/releases);
+the changes are listed in [`HISTORY.md`](HISTORY.md).
+
 ## Repository map
 
 | Path | Contents |

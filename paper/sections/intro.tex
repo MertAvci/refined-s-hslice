@@ -73,6 +73,26 @@ no invariant of the Dunfield--Lipshitz--Sch\"utz local equivalence class can sho
 Gluck twist) is exotic by the strategy of \cite{FGMW}.
 \end{corollaryD}
 
+\subsection{Idea of the proof}
+The proof of Theorem~A follows the route of Ren's proof of the inequality for $s$ \cite[Cor.~1.4]{Ren24}, with $s$
+replaced by refined invariants, in three steps.
+\begin{enumerate}[label=(\arabic*)]
+\item A null-homologous disk for $K$ in a punctured $\CP$ gives, after mirroring, one for $\Kb$ in a punctured $\CPb$.
+If it meets the exceptional sphere $E$ at all, it does so in $p\ge1$ points of each sign, and removing a neighbourhood
+of $E$ leaves a connected planar cobordism $P$ of Euler characteristic $1-2p$ from the balanced torus link
+$T=T(2p,2p)_{p,p}$ to $\Kb$ (Lemma~\ref{lem:orientation}).
+\item To follow $P$ we need a refined invariant of based links with a cobordism inequality along connected
+cobordisms. We define the upward refinement $\scp$ (Section~\ref{sec:upward}), prove such an inequality for it
+(Theorem~\ref{thm:cob}), and show that $\scp(\Kb)=-\sct(K)$ for knots (Proposition~\ref{prop:knots}).
+\item Ren's description of the Lee filtration of torus links gives $\scp(T,k)\le1-2p$ for every component $k$
+(Proposition~\ref{prop:torus}). Hence $-\sct(K)=\scp(\Kb)\le\scp(T,k)-\chi(P)\le0$.
+\end{enumerate}
+Steps (2) and (3) are where the refined setting needs new arguments; step (1) is the cobordism used by Ren. Theorem~B
+and the genus version run the same three steps for annuli, for every $n$, and for surfaces of higher genus, and
+Corollary~C combines Theorem~B with Nakamura's transfer lemma \cite{Nak23} and computations of $\sct$ on zero-surgery
+friends. Most of the work is in Section~\ref{sec:cobordism} (the cobordism inequality) and Section~\ref{sec:torus}
+(the torus bound).
+
 \subsection{Computations}
 Section~\ref{sec:computations} reports computations that test and illustrate the results.
 \begin{itemize}

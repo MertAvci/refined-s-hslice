@@ -3,6 +3,12 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.3 — 29 November 2026 (late night)
+
+- **Paper:** a short "Idea of the proof" subsection in the introduction: the three steps of the proof of Theorem A
+  (the cobordism from the balanced torus link, the cobordism inequality for the upward refinement, Ren's torus bound),
+  which of them need new arguments, and where the work is. No result changes.
+
 ## v1.2 — 29 November 2026 (night)
 
 - **Paper:** the remaining items of the AI referee report are fixed:

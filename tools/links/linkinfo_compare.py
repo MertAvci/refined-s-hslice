@@ -6,7 +6,9 @@ and Moore), read as data only. For each oriented link, on LinkInfo's own PD (so 
   genus bound g_ref = ceil((B - mu + 1)/2).
 LinkInfo's four-genus for a link is "the minimum genus of a smooth surface embedded in the 4-ball with boundary the
 link"; it does not say connected. We compare only where the linking graph (components joined when lk != 0) is
-connected, because then every such surface is connected and the two notions agree.
+connected. (Correction, 29 Nov 2026 evening: the reason first given here, that then every such surface is
+connected, is wrong: a surface can split along a set of components with total linking number zero. The filter
+is not needed: tubing the pieces of a surface together keeps its genus, so the two notions agree for every link.)
 Checks: VALIDATION g_ref <= LinkInfo's upper bound (a violation means a bug or a gap); NEW g_ref > LinkInfo's lower
 bound; SETTLED g_ref == upper bound > lower bound.
 Output tools/links/linkinfo_compare.csv. Usage: linkinfo_compare.py [THREADS=8]"""

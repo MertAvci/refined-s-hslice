@@ -46,6 +46,8 @@ $\mathbb{F}_3$, the Levine–Tristram signatures and LinkInfo. One outcome: for 
 so it is 1. The invariant values behind this were confirmed by a third, exact implementation with checkable
 certificates (`tools/exact_links/`).
 
+At 12 crossings, for six orientations of the links L12n1638, L12n1724, L12n1874 and L12n2026, our bound shows that every surface they bound in the 4-ball has genus at least 1, while the classical invariants above give only 0. These values are certified as well (`tools/exact_links_l12/`). LinkInfo stops at 11 crossings, so we do not know yet whether the genus of these links is exactly 1. (The bounds are proved for connected surfaces; tubing the pieces of a surface together does not change its genus, so the genus bounds hold for all surfaces.)
+
 ## Repository map
 
 | Path | Contents |

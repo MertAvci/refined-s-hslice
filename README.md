@@ -1,2 +1,112 @@
-# refined-s-hslice
-Code, data and proofs from a two-week AI-assisted experiment on refined Rasmussen invariants, H-slice knots and Dunfield–Gong's exotic 4-sphere candidates. Results not yet expert-checked.
+# Refined Rasmussen invariants of H-slice knots
+
+*with an application to Dunfield and Gong's exotic 4-sphere candidates*
+
+Mert Avci · preprint draft, 29 November 2026 · **[Paper (PDF)](paper/main.pdf)** · project page: [mertavci.se](https://mertavci.se)
+
+Code, data and proofs from a two-week AI-assisted experiment on refined Rasmussen invariants, H-slice knots and
+Dunfield–Gong's exotic 4-sphere candidates.
+
+> **Status.** The proofs and computations were developed with an AI assistant (Claude, by Anthropic). They have been
+> checked by AI reviewers, by an independent reimplementation of the invariants and by a Lean skeleton of the proof
+> logic, but **not yet by a human expert**. Please read the results as claims. The content may still change in the
+> coming weeks; corrections are very welcome as GitHub issues.
+
+## Results
+
+Write $\tilde s_c$ for the complete reduced refinement of Rasmussen's invariant defined by Dunfield, Lipshitz and
+Schütz (computed by Schütz's KnotJob).
+
+- **H-slice knots.** If $K$ is H-slice in a punctured $\\#^n\mathbb{CP}^2$, then $\tilde s_c(K)\ge 0$. This is the
+  refined analogue of the theorem of Manolescu, Marengon, Sarkar and Willis for Rasmussen's $s$.
+- **Genus.** If $K$ bounds a null-homologous surface of genus $g$ there, then $\tilde s_c(K)\ge -2g$.
+- **Annuli.** If $K_0$ and $K_1$ cobound a null-homologous annulus in $(S^3\times I)\\#\mathbb{CP}^2$, from $K_0$ to
+  $K_1$, then $\tilde s_c(K_1)\ge\tilde s_c(K_0)$.
+- **Dunfield–Gong's candidates.** With Nakamura's transfer lemma and computer calculations of $\tilde s_c$ on
+  zero-surgery friends, the knots 16n68278, 17nh_0010647 and 18nh_00098198 of Dunfield and Gong's Theorem 1.12 are
+  not smoothly slice. Together with Oliveira-Smith's proof that the fourth knot is slice, none of the four routes to
+  an exotic 4-sphere in that theorem remains open.
+- **A limit.** $\tilde s_c$, and every invariant of the Dunfield–Lipshitz–Schütz local equivalence class, vanishes on
+  knots that are slice in a homotopy 4-ball which becomes standard both after adding a $\mathbb{CP}^2$ summand and
+  after adding a $\overline{\mathbb{CP}^2}$ summand, so these invariants cannot detect such exotic 4-spheres.
+- **Computations.** 147 knots with at most 15 crossings on which our inequality is an obstruction while $\tau$, all
+  Levine–Tristram signatures, $s$ over $\mathbb{Q}$, $\mathbb{F}_2$, $\mathbb{F}_3$ and Ren's $Sq^1$-refined $s$
+  are not; 284 knots for which the genus version improves the known genus bounds; tests on twisted Whitehead
+  doubles; and a search for exotic $\\#^n\mathbb{CP}^2$ among Dunfield and Gong's 78,507 zero-surgery friends,
+  which found no candidate.
+
+### Beyond the paper (exploratory)
+
+Extending $\tilde s_c$ and its upward version $\tilde s_c^{+}$ to based links gives lower bounds on the Euler
+characteristic of connected surfaces bounded by a link. These link bounds are our own derivation from the paper's
+cobordism inequality; they are not in the paper yet and have not been checked by an expert. We computed them for
+every prime link with up to 12 crossings and compared them with $s$ over $\mathbb{Q}$, $\mathbb{F}_2$,
+$\mathbb{F}_3$, the Levine–Tristram signatures and LinkInfo. One outcome: for the orientations {0,0}, {1,0} and
+{1,1} of the three-component link L11n269, LinkInfo lists the smooth four-genus as [0,1]; our bound gives at least 1,
+so it is 1. The invariant values behind this were confirmed by a third, exact implementation with checkable
+certificates (`tools/exact_links/`).
+
+## Repository map
+
+| Path | Contents |
+|---|---|
+| `paper/` | LaTeX source (`main.tex`, `sections/`) and the compiled `main.pdf` |
+| `lean/` | Lean 4 skeleton of the proof logic: the main theorems derived from 35 named inputs (the facts the paper proves or cites), a toy model showing the inputs are consistent, and a mutation test. `SKELETON.md` is the trust table |
+| `independent/clean_room_program/` | Independent reimplementation of $\tilde s_c$ and $\tilde s_c^{+}$ for knots and based links (Java), written without access to the expected values |
+| `tools/exact/` | Exact certificates for $\tilde s_c$ from KnotJob dumps, independent certificate checkers, and the dual trick for mirrors |
+| `tools/exact_links/` | A third, exact implementation for links, with certificates and a checker |
+| `tools/fastfinish/` | FastFinish, a faster last step for large KnotJob computations, and the twist-family runs |
+| `tools/scan/` | Scans over knot tables: the 147 knots, the genus comparison (284 knots), Whitehead doubles and more |
+| `tools/torus/` | Checks of the torus-link facts taken from Ren's work |
+| `tools/rbg/` | RBG links and transfer signs (Nakamura's lemma), validated on Dunfield and Gong's published RBG links |
+| `tools/zf/` | The search for exotic $\\#^n\mathbb{CP}^2$ among zero-surgery friends |
+| `tools/links/` | The link exploration and the comparison with LinkInfo |
+
+Every script starts with a docstring that says what it computes and where it writes its output. The output tables
+are included (the large ones gzipped).
+
+## Reproducing
+
+Requirements: Python 3.11+ with [SnapPy](https://snappy.computop.org) and numpy; Java 21 or newer;
+[KnotJob](https://www.maths.dur.ac.uk/users/dirk.schuetz/knotjob.html) by Dirk Schütz (not included); tectonic for
+the paper; Lean 4 with lake for `lean/`.
+
+```sh
+cd paper && tectonic -X compile main.tex            # the paper
+cd lean/spc4lean && lake build                      # the Lean skeleton (then lean/mutation_test.sh)
+cd independent/clean_room_program && ./build.sh     # khi.jar, the independent implementation
+```
+
+The scripts were run in our working directory `~/spc4-lab` and refer to it by path: KnotJob at
+`~/spc4-lab/tools/KnotJob/KnotJob.jar`, and the Java binary and `khi.jar` in constants near the top of the scripts
+(for example `tools/links/link_explore.py`). Adjust these to your setup. Dunfield and Gong's data are not
+redistributed here; the scripts that read them expect a copy under `data/dg_dataverse/`.
+
+## Credits
+
+- Dirk Schütz's [KnotJob](https://www.maths.dur.ac.uk/users/dirk.schuetz/knotjob.html) (GPL-3.0) did most of the
+  Khovanov computations; `tools/fastfinish/` and `tools/exact/` work with its internal complexes.
+- [SnapPy and spherogram](https://snappy.computop.org) by Culler, Dunfield, Goerner and Weeks.
+- Nathan Dunfield and Sherry Gong: the zero-surgery friend data, their `find_0_friends.py` (ported without Sage in
+  `tools/zf/friend_finder.py`) and their super-special RBG links (used for validation in `tools/rbg/`).
+- [KnotInfo and LinkInfo](https://knotinfo.org) by Charles Livingston and Allison H. Moore, read through the
+  `database_knotinfo` package.
+- The mathematics builds on work of Dunfield, Lipshitz and Schütz; Manolescu, Marengon, Sarkar and Willis; Ren;
+  Nakamura; Oliveira-Smith; Lipshitz and Sarkar; and others. Full references are in the paper.
+
+## License
+
+- Program code: GNU General Public License v3.0, see [`LICENSE`](LICENSE).
+- Paper, documentation and data: CC BY 4.0, see [`LICENSE-CC-BY-4.0.md`](LICENSE-CC-BY-4.0.md).
+
+## Citation
+
+```bibtex
+@misc{avci2026refined,
+  author = {Avci, Mert},
+  title  = {Refined {R}asmussen invariants of {H}-slice knots, with an application to
+            {D}unfield and {G}ong's exotic 4-sphere candidates},
+  year   = {2026},
+  note   = {Preprint draft, \url{https://github.com/MertAvci/refined-s-hslice}}
+}
+```

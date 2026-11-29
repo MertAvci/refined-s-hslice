@@ -1,0 +1,11 @@
+{
+ "diagrams": 314,
+ "unred_agree": 314,
+ "red_agree_some_component": 314,
+ "red_agree_first_component": 300,
+ "odd_agree_all_components": 314,
+ "knots": 259,
+ "links": 55,
+ "time_ours_s": 44.3
+}
+problems: []

@@ -1,0 +1,107 @@
+\section{Applications}\label{sec:applications}
+
+\subsection{Nakamura's transfer}
+A \emph{special RBG link} $L=(R,r)\cup(B,0)\cup(G,0)$ \cite{MP} determines knots $K_B$, $K_G$ with homeomorphic
+$0$-surgeries; it is \emph{super-special} \cite{DG} if $R\cup B$ and $R\cup G$ are both Hopf links. We use:
+
+\begin{quote}
+\cite[\S3]{Nak23} (the lemma on arbitrary zero surgery homeomorphisms). Let $\phi\colon S^3_0(K)\to S^3_0(K')$ be a zero surgery homeomorphism and represent
+$\phi^{-1}(\mu_{K'},0)$ as a framed knot $(m,k)$ in $S^3$. If $K$ is H-slice in $X$ and $(m,k)$ is slice in some
+$4$-manifold $W$, then $K'$ is H-slice in $X\#-W$.
+\end{quote}
+
+For a super-special RBG link one may take $(m,k)=(R,r)$, an unknot with framing $r$. For $r=\pm1$ this means: if $K$ is
+H-slice in $X$, then the friend $K'$ is H-slice in $X\#\CP$ when $r=+1$ and in $X\#\CPb$ when $r=-1$, in the
+orientation convention of \S\ref{sec:prelim} and the chirality of the RBG link. We call this orientation the
+\emph{transfer side} of the pair. By the symmetry of $B$ and $G$ the transfer also works from $K'$ to $K$.
+
+\subsection{Dunfield and Gong's candidates}
+Dunfield and Gong list super-special RBG links for the four knots of \cite[Thm.~1.12]{DG} (their Table 11): $r=+1$ for
+$16n68278$ and $18nh_{00000601}$, and $r=-1$ for $17nh_{0010647}$ (two links) and $18nh_{00098198}$. We rebuilt the
+pairs from these links by Dehn filling: since $R\cup G$ is a Hopf link with framings $(r,0)$, the exterior of $K_B$ is
+the exterior of $L$ with $R$ filled at slope $r$ and $G$ at slope $0$, and symmetrically for $K_G$. Diagrams were
+recovered with SnapPy's certified \texttt{exterior\_to\_link} \cite{SnapPy}, with their chirality checked against the
+filled manifolds, and the shared $0$-surgeries were checked to be isometric. The diagrams on which the values below
+were computed (for $16n68278$, Dunfield and Gong's $50$-crossing diagram of the friend) were compared with the knots
+rebuilt from the RBG links: in all eight cases the two exteriors are related by an orientation-preserving isometry and
+by no orientation-reversing one (SnapPy's cusp maps). So the values below are in the chirality of the RBG links, in
+which $r$ has the sign given above. The PD codes of these diagrams and of the RBG links are in the data repository
+(Appendix~\ref{app:data}).
+
+\emph{The friends' values.} In the chirality of the RBG links:
+\begin{itemize}
+\item the friend $K'$ of $16n68278$ has pair $(\sct(K'),-\sct(\overline{K'}))=(-2,0)$. Dunfield and Gong report that
+the pair is non-zero. We computed $\sct(\overline{K'})=0$ on their $50$-crossing diagram, with an integral certificate
+(a $69\times7$ integer matrix with Smith form all $1$s for the anchor, and four integer vectors for the final test) that
+a separate checker in plain integer arithmetic verifies. A direct computation of $\sct(K')$ would cost as much again,
+so we certified $\sct(K')=-2$ on the dual of the saved complex of $\overline{K'}$, read backwards (homological degree
+and $q$ negated, arrows transposed). That this is a valid complex for $K'$ is our own derivation from
+\cite[Prop.~3.12]{DLS}; it agreed with direct computation in all $40$ test cases where both sides were known, $28$ of
+them with different values on the two sides;
+\item the friends of $17nh_{0010647}$ and $18nh_{00098198}$ have pair $(0,2)$, both entries certified the same way.
+\end{itemize}
+These certificates are exact relative to the complexes produced by KnotJob \cite{KnotJob}: KnotJob's construction of
+the complexes before its final step, and for $16n68278$ the dualization step, are taken on trust. In this sense
+Corollary~\ref{cor:DG} is computer-assisted.
+
+\begin{corollary}\label{cor:DG}
+The knots $16n68278$, $17nh_{0010647}$ and $18nh_{00098198}$ are not smoothly slice. With the chiralities of the RBG
+links of \cite[Table 11]{DG}, $16n68278$ is not H-slice in any punctured $\nCP$, and $17nh_{0010647}$ and
+$18nh_{00098198}$ are not H-slice in any punctured $\nCPb$, for every $n\ge0$.
+\end{corollary}
+
+\begin{proof}
+For $16n68278$ ($r=+1$): if it were H-slice in $X=\nCP$, Nakamura's lemma would make its friend H-slice in
+$\#^{n+1}\CP$, and Theorem~\ref{thm:everyn} would give $\sct(\text{friend})\ge0$, contradicting $-2$. For
+$17nh_{0010647}$ and $18nh_{00098198}$ ($r=-1$): if one were H-slice in $X=\nCPb$, its friend would be H-slice in
+$\#^{n+1}\CPb$, so the friend's mirror would be H-slice in $\#^{n+1}\CP$, and Theorem~\ref{thm:everyn} would give
+$\sct(\text{mirror})\ge0$, contradicting the pair $(0,2)$. For $n=0$ these statements say that the knots are not
+slice; for $n=0$ only Theorem~\ref{thm:n1} is needed.
+\end{proof}
+
+\emph{Sharpness and a falsification test.} The statements are sharp in orientation. $16n68278$ becomes the unknot after
+changing two negative crossings, so it is H-slice in $\#^2\CPb$; $17nh_{0010647}$ after changing three positive
+crossings ($\#^3\CP$); $18nh_{00098198}$ after changing two positive crossings ($\#^2\CP$). Conversely,
+Corollary~\ref{cor:DG} forbids unknotting $16n68278$ by positive crossing changes alone, and the other two by negative
+ones. A search found no such unknotting in $20$ diagrams: every subset of crossings of the forbidden sign in the four
+stored diagrams, and up to four changes in $16$ random redrawings.
+
+\begin{remark}
+Oliveira-Smith \cite{OS} showed that $18nh_{00000601}$ is slice. Its friend is ribbon, and we computed its pair as
+$(0,0)$, so Theorem~A makes no claim about this pair and there is no conflict. Together with \cite{OS},
+Corollary~\ref{cor:DG} shows that none of the four routes of \cite[Thm.~1.12]{DG} gives an exotic $4$-sphere.
+\end{remark}
+
+\subsection{A no-go result}
+\begin{lemma}\label{lem:10a}
+If a knot $K$ bounds a null-homologous disk in a punctured $\CP$ and one in a punctured $\CPb$, then
+$\sct(K)=\sct(\Kb)=0$, and the LEO triple of $K$ is trivial in the group of local equivalence classes of \cite{DLS}.
+\end{lemma}
+
+\begin{proof}
+Theorem~\ref{thm:n1} applied to $K$, and to $\Kb$ (reverse the orientation of the second $4$-manifold), gives
+$\sct(K)\ge0$ and $\sct(\Kb)\ge0$. On the other hand Lemma~\ref{lem:sandwich}(3) and Proposition~\ref{prop:knots}
+give $\sct(K)\le\scp(K)=-\sct(\Kb)$, so $\sct(K)+\sct(\Kb)\le0$. Hence both vanish, and by a corollary of \cite{DLS} (the triviality criterion for $\mathcal{C}_{\mathrm{LEO}}$), the LEO triple of $K$ is locally trivial
+exactly when $\sct(K)=\sct(\Kb)=0$.
+\end{proof}
+
+\begin{corollary}\label{cor:nogo}
+Let $X$ be a smooth homotopy $4$-ball with $X\#\CP\cong B^4\#\CP$ and $X\#\CPb\cong B^4\#\CPb$. If a knot $K\subset
+\partial X$ bounds a smooth disk in $X$, then $\sct(K)=\sct(\Kb)=0$, and every invariant of the local equivalence class
+of \cite{DLS} vanishes on $K$.
+\end{corollary}
+
+\begin{proof}
+Form $W=X\#\CP$ in a ball missing the disk. The disk is null-homologous, since it meets a line in the summand trivially
+and $H_2(W,\partial W)\cong\operatorname{Hom}(H_2(W),\Z)$. The given diffeomorphism $W\to B^4\#\CP$ preserves
+orientation (both forms are positive definite), and by Cerf's theorem its restriction to $S^3$ is isotopic to the
+identity, which we absorb in a collar. So $K$ is H-slice in a punctured $\CP$, and likewise in a punctured $\CPb$;
+apply Lemma~\ref{lem:10a}.
+\end{proof}
+
+By a property of Gluck twists, $X\#\CP\cong\CP$ and $X\#\CPb\cong\CPb$ for a Gluck twist $X$ of $S^4$
+\cite[Ex.~5.2.7(b)]{GS}; see also \cite{KPR} and the history recalled in \cite{HKM}. So no knot slice in a Gluck
+twist can have non-zero $\sct$ on either side, and the strategy of \cite{FGMW} run with $\sct$, or with any invariant
+of the local equivalence class, cannot show that a Gluck twist is exotic. This is the refined analogue of
+\cite[Cor.~1.13]{MMSW}. Under Theorem~\ref{thm:everyn} the same holds for homotopy balls that become standard both after
+adding $r$ copies of $\CP$ and, separately, after adding $r$ copies of $\CPb$.

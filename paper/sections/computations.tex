@@ -1,0 +1,122 @@
+\section{Computations}\label{sec:computations}
+
+Invariants of knots were computed with KnotJob \cite{KnotJob} (\texttt{-s0} for $s$ over $\Q$, \texttt{-scr} for the
+pair $(\sct(K),-\sct(\Kb))$), knot Floer data ($\tau$, genus) with SnapPy \cite{SnapPy}, and signatures from Seifert
+matrices. Scripts and data are listed in Appendix~\ref{app:data}.
+
+\subsection{Knots obstructed only by Theorem B}
+Among the prime knots with at most $15$ crossings, $7{,}148$ have $s=0$ and a refined pair. For $149$ of them, $s$ over
+$\Q$, $\tau$ and all Levine--Tristram signatures are compatible with H-sliceness in $\nCP$ (respectively $\nCPb$) for
+every $n$, while Theorem~\ref{thm:everyn} excludes it: $68$ knots for $\nCP$ and $81$ for $\nCPb$. Ren's theorem gives
+the same obstruction from $s$ over any field \cite[Cor.~1.4]{Ren24}. Over $\F_2$ it already excludes two of the $149$
+($K14n19265$ for $\nCP$, $K14n22180$ for $\nCPb$, with $s_{\F_2}=\mp2$); on the other $147$ ($67$ and $80$), $s$ over
+$\F_2$ and $\F_3$ vanishes. Ren also proved the adjunction inequality for the even $Sq^1$-refinement $s_+^{Sq^1}$
+\cite{Ren25}; computed with KnotJob (\texttt{-sqe}), it rules out the same two knots and none of the $147$. So among the
+obstructions we compared, Theorem~\ref{thm:everyn} is the only one that applies to the $147$. Here we used the windows
+$-2n\le\sigma_\omega\le0$ and $\tau\ge0$ \cite[Thm.~1.1]{OS03} for $\nCP$, mirrored for $\nCPb$; only the $n$-independent side of the window
+matters for large $n$, and for all $149$ knots the classical tools already fail at $n=1$. The smallest examples have $13$
+crossings ($K13n1269$, $K13n3886$). The $\sct$ values of all $149$ knots except the two with $13$ crossings were recomputed
+by our independent implementation and agree. As a test, Theorem~\ref{thm:everyn} forbids unknotting these knots by
+changing crossings of one sign only, on the obstructed side; no such unknotting exists among $9{,}741$ subsets of at most
+four crossings. On the other side, $121$ of the $149$ knots become the unknot after one to four crossing changes, so
+the statement is sharp in orientation.
+
+\subsection{The genus version}
+Theorem~\ref{thm:genus} improves the genus bound given by $s$ exactly when $s$ sits at that bound and $\sct$ is refined
+below it: for $\nCP$ when $s=-2g$ and $\sct=-2g-2$, mirrored for $\nCPb$. Among the
+$313{,}230$ knots with at most $15$ crossings in our KnotJob table, $945$ have $s=-2g$ and $\sct=-2g-2$ for some
+$g\ge1$, so they bound no null-homologous surface of genus $g$ in any punctured $\nCP$, and $1{,}977$ have $s=2g$ and
+$\sct(\Kb)=-2g-2$, so they bound none in any punctured $\nCPb$; in both cases $s$ allows genus $g$. We compared them,
+for every $n$, with $s$ over $\F_2$ and $\F_3$ \cite[Cor.~1.4]{Ren24}, Ren's $Sq^1$-refinement \cite{Ren25}, $\tau$
+($\tau\ge-g$ for $\nCP$ by \cite[Thm.~1.1]{OS03}, mirrored for $\nCPb$) and the Levine--Tristram signatures (the window
+$-2n-2g\le\sigma_\omega\le2g$ for $\nCP$, mirrored for $\nCPb$). The signatures rule out most of them, and none of the other
+compared invariants rules out any. For $284$ knots none of the compared invariants applies, for any $n$ (the
+$n$-dependent side of the signature window already holds for $n=1$):
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+ & $g=1$ & $g=2$ & $g=3$ & total\\
+\midrule
+no null-homologous genus-$g$ surface in any $\nCP$ & $98$ of $841$ & $23$ of $103$ & $0$ of $1$ & $121$ of $945$\\
+no null-homologous genus-$g$ surface in any $\nCPb$ & $115$ of $1{,}738$ & $47$ of $233$ & $1$ of $6$ & $163$ of $1{,}977$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The smallest have $13$ crossings: $K13n1345$ and $K13n2681$ for $\nCP$, $K13n3811$ and $K13n3853$ for $\nCPb$, all with
+$g=1$. The signature windows, here and above, are our own derivation from the standard branched-cover argument; we have not
+found them stated in this form in a source.
+
+\subsection{The one-way rule}
+Theorem~\ref{thm:relative} predicts that adding a negative generalized crossing never increases $\sct$. Before it was
+proved, we tested it on $73{,}268$ twists and crossing changes of knots with at most $15$ crossings and found no
+violation.
+
+\subsection{Whitehead doubles}
+Every positive-clasped twisted Whitehead double $D_+(K,t)$ becomes the unknot after changing one positive clasp crossing,
+so it is H-slice in $\CP$, and Theorem~A requires $\sct(D_+(K,t))\ge0$. The test has content where $s(D_+(K,t))=0$ and
+$\sct$ is refined: the pair is then $(-2,0)$, $(0,2)$ or $(-2,2)$, and Theorem~A excludes a first entry $-2$. Where
+moreover $s$ over $\F_2$ is $2$, as for the double of the trefoil with $t=3$ \cite{LZ24}, the inequalities
+$\sct\le s_\Z\le s_{\F_2}$ \cite{DLS} force the second entry to be $2$; so $(-2,0)$ cannot occur, and what is tested
+is that the first entry is $0$ rather than $-2$. We have not computed $s$ over $\F_2$ for all the doubles below.
+\begin{itemize}
+\item Untwisted doubles $\mathrm{Wh}^+(K,0)$ of twelve companions that become the unknot after $n\le4$ negative crossing
+changes are H-slice in $\CP$ and in $\nCPb$ \cite{MMSW}; Theorem~\ref{thm:everyn} predicts the pair $(0,0)$, and
+KnotJob gives $(0,0)$ in all twelve cases.
+\item For all $50$ two-bridge knots with at most $9$ crossings and their mirrors, we computed $185$ doubles near the
+twist $t^*$ where $s$ drops from $2$ to $0$. All satisfy $\sct\ge0$. $50$ of them are refined with $s=0$, and all
+$50$ have pair $(0,2)$, never $(-2,2)$: the first entry is always $0$, as Theorem~A requires. We drew the companions as
+$4$-plats, which keeps the doubles $8$ strands wide; braid closures were wider and timed out. The two constructions
+agree on all $60$ doubles they share. Further doubles could not be computed within our time limits.
+\item The drop point $t^*$ equals $3\tau(K)$ for all $47$ companions where we located it. For alternating knots this is
+the conjecture $\theta_c(K)=\tfrac32 s_c(K)$ ($c\neq2$) of Lewark and Zibrowius \cite[Conj.~on alternating
+knots]{LZ24}, whose $\theta$ is our $t^*$. For $T(2,2k+1)$ the refined range $3k\le t\le4k-1$ is the gap between
+their conjectured $\theta_0=3k$ and $\theta_2=4k$, and Sch\"utz \cite{Sch25} lists the integral $s$-invariants at
+exactly these points. The pattern is therefore not new, and our data are consistent with it.
+\end{itemize}
+
+\subsection{An independent implementation}\label{sec:independent}
+A second program was written from the published papers alone, in a separate session that never saw our code, our data
+or any expected value; its output was checked against check lists written before the runs.
+\begin{itemize}
+\item It reproduces $\sct$ on $12{,}977$ knots, and the $14$- and $15$-crossing knots above.
+\item For based links, it implements Definition~B$^+$. It confirms Proposition~\ref{prop:knots} on $3{,}276$ knots,
+Lemma~\ref{lem:sandwich}(1) on $8{,}604$ cases, Proposition~\ref{prop:torus} with equality for $p=1,2$ at every
+basepoint, Proposition~\ref{prop:cK} with equality on $462$ knots for $p=1$ and $p=2$ and when applied twice, and the K\"unneth formula on $974$ split
+diagrams.
+\end{itemize}
+
+\subsection{A search for exotic definite manifolds}\label{sec:search}
+If $K$ is H-slice in $\nCP$ and $K'$ has the same $0$-surgery (with matching orientations), then $K'$ is H-slice in a
+smooth manifold homeomorphic to $\nCP$ \cite{MP}. If $\sct(K')=-2$, Theorem~\ref{thm:everyn} shows that this manifold is
+exotic. We searched Dunfield and Gong's data \cite{DGdata}, which lists $78{,}507$ zero-surgery friends of
+$3.9$ million plausibly slice knots, with $s_2$, $s_3$ and refined vectors computed by KnotJob.
+\begin{enumerate}[label=(\arabic*)]
+\item $1{,}250$ friends carry a non-zero obstruction ($316$ block the $\CP$ side, $859$ the $\CPb$ side, $75$ only a
+refinement), belonging to $929$ base knots.
+\item By one-sign unknotting with at most three changes, $311$ base knots are H-slice in some $\nCP$ and $146$ in some
+$\nCPb$; none in both.
+\item The friends' chirality in the data is not consistent with the base knots, which is harmless for sliceness. We
+corrected it by comparing complex length spectra of the two $0$-surgeries, calibrated on the Conway knot's pair (whose
+traces are diffeomorphic, so it can never be a candidate), and on the vector conventions of \cite{DLS}.
+\end{enumerate}
+\textbf{Result.} All $599$ pairs with an H-slice base were decided ($412$ stored in matching chirality, $187$ mirrored).
+In every one of them, $554$ classical and $45$ refined, the friend's obstruction lies on the side \emph{opposite} to the
+one where the base knot is H-slice. There is no candidate.
+
+\emph{Interpretation.} For super-special pairs, Nakamura's lemma applies in both directions with the same transfer
+side. If the friend's $-2$ lies on the transfer side, Theorem~\ref{thm:everyn} forbids the base from being H-slice
+there, so ``opposite'' is forced; a candidate needs the $-2$ on the other (\emph{swap}) side \emph{and} the base
+H-slice on that side. We ported Dunfield and Gong's RBG search \cite{DGdata} and computed $r$ directly in the base knot's
+frame. On their own pairs our $|r|$ agrees with theirs in all $26$ cases where we found a link. For the $45$ refined
+pairs, the $-2$ lies on the swap side in $22$ pairs and on the transfer side in $15$; no link was found for $8$. In all
+$15$ transfer-side pairs the base is H-slice only on the other side, as Theorem~\ref{thm:everyn} requires, which is a
+further test of it. In all $22$ swap-side pairs the base is H-slice only on the transfer side. Pushing these near misses
+(up to five changes and four random redrawings, $24{,}640$ subsets) produced no base H-slice on the swap side.
+
+\emph{Knots H-slice on both sides.} The most promising targets are knots $K$ that are H-slice in both a $\nCP$ and a
+$\#^m\CPb$: any friend $K'$ with $\sct(K')\neq0$ or $\sct(\overline{K'})\neq0$ would then give either an exotic definite
+manifold or a counterexample to Theorem~\ref{thm:everyn}. Among the $15{,}506$ prime knots with at most $14$ crossings,
+$s=0$ and pair $(0,0)$, $2{,}643$ are H-slice on both sides by one-sign unknotting with at most three changes. We
+searched their friends with a port of Dunfield and Gong's friend finder (closed geodesics of length at most $3$ in the
+$0$-surgery), whose friends automatically have matching orientation.
+\textbf{[Result to be completed when the run finishes.]}

@@ -1,0 +1,35 @@
+\section{Software and data}\label{app:data}
+
+\begin{itemize}
+\item \textbf{KnotJob} by Dirk Sch\"utz \cite{KnotJob}: Khovanov homology and the refined $s$-invariants, used
+unchanged. Where we extended copies of it for very large computations, the changes are published as
+source under its license (GPL-3.0), with credit.
+\item \textbf{SnapPy} and \textbf{spherogram} by Culler, Dunfield, Goerner and Weeks \cite{SnapPy}, with Szab\'o's
+knot Floer homology calculator; \textbf{KnotInfo} by Livingston and Moore \cite{KnotInfo}.
+\item \textbf{Dunfield and Gong's code and data} \cite{DGdata}. Our RBG and friend searches are ports of their methods,
+credited in the scripts.
+\item \textbf{Our scripts, data and certificates} will be published at
+\url{https://github.com/MertAvci/refined-s-hslice}, with a description of each program, under GPL-3.0 (code) and
+CC BY 4.0 (text and data). The certificates for the friends' values can be rechecked in seconds by a short program
+using only integer arithmetic.
+\end{itemize}
+
+\section{How this work was done}\label{app:ai}
+
+This project ran in November 2026 as an experiment in AI-assisted research. The author chose the problem, directed the
+work and made the decisions. The mathematics, the code and the computations were produced with Claude, an AI system
+by Anthropic (Claude Opus 5.5 in Claude Code), and the paper was drafted with it.
+\begin{itemize}
+\item Every proof was refereed by separate AI sessions that were asked to find errors and were not told our
+conclusions. Their findings and our repairs are recorded in the project's diary.
+\item The independent implementation of \S\ref{sec:independent} was written in a separate session on a second computer,
+from the published papers alone, without access to our code, data or expected values.
+\item The deduction of Theorems A and B, Theorem~\ref{thm:genus} and Corollaries C and D from $35$ explicitly listed
+inputs (the results we cite, our own lemmas and the certified values, none of them formalized) was checked in Lean~4. A
+small model shows that the inputs are consistent, and the check fails when any of several signs or Euler
+characteristics is changed.
+\item Predictions were written down before the computations that tested them, and the decisive values come with exact
+certificates.
+\end{itemize}
+These measures reduce, but do not replace, the need for checking by an independent expert, which has not yet taken
+place.

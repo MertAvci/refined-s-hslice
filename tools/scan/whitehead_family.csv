@@ -1,0 +1,15 @@
+label,word,strands,companion_crossings,companion_tau,n,flipped,W_crossings,alexander_1,W_genus,W_tau,checks,s,pair,test_first,test_second,seconds,note
+"T(2,-3)",-1 -1 -1,2,3,-1,1,0,20,True,1,0,PASS,0,"(0, 0)",pass,pass,4,
+4_1,1 -2 1 -2,3,4,0,1,1,18,True,1,0,PASS,0,"(0, 0)",pass,pass,2,
+"T(2,-5)",-1 -1 -1 -1 -1,2,5,-2,2,0 1,32,True,1,0,PASS,0,"(0, 0)",pass,pass,58,
+5_2,1 1 1 2 -1 2,3,6,1,,,,,,,SKIP,,,,,0,no unknotting by <= 4 negative-to-positive changes in this diagram
+5_2m,-1 -1 -1 -2 1 -2,3,6,-1,1,0,34,True,1,0,PASS,0,"(0, 0)",pass,pass,61,
+6_2,1 1 1 -2 1 -2,3,6,1,,,,,,,SKIP,,,,,0,no unknotting by <= 4 negative-to-positive changes in this diagram
+6_2m,-1 -1 -1 2 -1 2,3,6,-1,1,4,30,True,1,0,PASS,0,"(0, 0)",pass,pass,21,
+6_3,1 1 -2 1 -2 -2,3,6,0,1,2,26,True,1,0,PASS,0,"(0, 0)",pass,pass,24,
+"T(2,-7)",-1 -1 -1 -1 -1 -1 -1,2,7,-3,3,0 1 2,44,True,1,0,PASS,0,"(0, 0)",pass,pass,431,
+7_3m,-1 -1 -1 -1 -1 -2 1 -2,3,8,-2,2,0 1,46,True,1,0,PASS,0,"(0, 0)",pass,pass,433,
+7_5m,-1 -1 -1 -1 -2 1 -2 -2,3,8,-2,2,0 6,46,True,1,0,PASS,0,"(0, 0)",pass,pass,422,
+"T(3,-4)",-1 -2 -1 -2 -1 -2 -1 -2,3,8,-3,3,0 1 2,50,True,1,0,PASS,0,"(0, 0)",pass,pass,942,
+"T(2,-9)",-1 -1 -1 -1 -1 -1 -1 -1 -1,2,9,-4,4,0 1 2 3,56,True,1,0,PASS,0,"(0, 0)",pass,pass,1900,
+"T(3,-5)",-1 -2 -1 -2 -1 -2 -1 -2 -1 -2,3,10,-4,4,0 1 2 3,62,True,1,0,PASS,0,"(0, 0)",pass,pass,3742,

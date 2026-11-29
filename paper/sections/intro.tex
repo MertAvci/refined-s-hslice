@@ -1,0 +1,109 @@
+\section{Introduction}\label{sec:intro}
+
+\subsection{Background}
+A knot $K\subset S^3$ is \emph{H-slice} in a closed smooth $4$-manifold $X$ if it bounds a smooth, properly embedded,
+null-homologous disk in the punctured manifold $X^\circ=X\smallsetminus\operatorname{int}B^4$, with $K\subset\partial
+X^\circ=S^3$. Freedman, Gompf, Morrison and Walker \cite{FGMW} proposed to attack the smooth $4$-dimensional Poincar\'e
+conjecture by finding a knot that is slice in a homotopy $4$-sphere but has non-zero Rasmussen invariant $s$
+\cite{Ras10}. Manolescu, Marengon, Sarkar and Willis \cite{MMSW} extended $s$ to links in many $4$-manifolds and proved
+in particular that
+\[ K \text{ H-slice in a punctured }\nCP \ \Longrightarrow\ s(K)\ge 0 \]
+(in their orientation convention, in which the right-handed trefoil, with $s=2$, is H-slice in $\CP$). Manolescu and
+Piccirillo \cite{MP} turned this into a strategy for exotic definite $4$-manifolds: if $K$ and $K'$ have homeomorphic
+$0$-surgeries, $K$ is H-slice in $\nCP$ and $K'$ is not, then $\nCP$ has an exotic smooth structure.
+
+Several refinements of $s$ have since been defined from stable homotopy types and odd Khovanov homology
+\cite{LS14,SSS20,DLS}. Dunfield, Lipshitz and Sch\"utz \cite{DLS} organized them through local equivalence classes of
+\emph{LEO triples} and singled out the \emph{complete reduced refinement} $\sct$; as a slice obstruction, the pair
+$(\sct(K),\sct(\Kb))$ is at least as strong as each of the others. In a large computer study, Dunfield and Gong \cite{DG} found knots $K$ whose $0$-surgery friends $K'$ carry a
+non-zero $\sct$, and stated:
+
+\begin{quote}
+\emph{\cite[Theorem 1.12]{DG}.} If $16n68278$, $17nh_{0010647}$ or $18nh_{00098198}$ is smoothly slice, or
+$18nh_{00000601}$ is not, then there is an exotic smooth $4$-sphere.
+\end{quote}
+
+Oliveira-Smith \cite{OS} showed that $18nh_{00000601}$ is slice. The remaining three cases need an obstruction to
+sliceness of the knot itself; in Dunfield and Gong's census their status was open (``remains a mystery'',
+\cite[Table~11]{DG}). Our main result supplies the missing
+ingredient: the refined analogue of the theorem of Manolescu, Marengon, Sarkar and Willis.
+
+\subsection{Main results}
+Throughout, $\sct(K)$ denotes the complete reduced refinement of \cite[\S4.3]{DLS}; KnotJob \cite{KnotJob} prints the
+pair $(\sct(K),-\sct(\Kb))$, where $\Kb$ is the mirror. We use the orientation convention of \cite{MMSW}.
+
+\begin{theoremA}[Theorem~\ref{thm:n1}]
+If a knot $K$ bounds a null-homologous disk in a punctured $\CP$, then $\sct(K)\ge 0$.
+\end{theoremA}
+
+\begin{theoremB}[Theorems~\ref{thm:relative} and \ref{thm:everyn}]
+\begin{enumerate}[label=(\roman*)]
+\item If knots $K_0$ and $K_1$ cobound a null-homologous annulus in $(S^3\times I)\#\CP$, from $K_0$ to $K_1$, then
+$\sct(K_1)\ge\sct(K_0)$. In particular, changing a positive crossing of $K$ to a negative one, or more generally adding
+a negative generalized crossing, never increases $\sct$.
+\item If $K$ is H-slice in a punctured $\nCP$ for some $n\ge 1$, then $\sct(K)\ge 0$. If $K$ is H-slice in a punctured
+$\nCPb$, then $\sct(\Kb)\ge 0$.
+\end{enumerate}
+\end{theoremB}
+
+Part (ii) for $n=1$ is Theorem~A; part (i) is the refined version of \cite[Theorem 1.11]{MMSW}. Both parts extend to
+null-homologous surfaces of higher genus (Theorem~\ref{thm:genus}): $\sct(K)\ge-2g$ for a surface of genus $g$, and
+$\sct(K_1)\ge\sct(K_0)-2g$ for a cobordism of genus $g$.
+
+\begin{corollaryC}[Corollary~\ref{cor:DG}]
+The knots $16n68278$, $17nh_{0010647}$ and $18nh_{00098198}$ are not smoothly slice. Moreover, with the chiralities
+given by the RBG links of \cite[Table 11]{DG}, $16n68278$ is not H-slice in any punctured $\nCP$, while
+$17nh_{0010647}$ and $18nh_{00098198}$ are not H-slice in any punctured $\nCPb$, $n\ge0$. These statements are sharp in
+orientation: each of the three knots is H-slice in a punctured $\#^m\CP$ or $\#^m\CPb$ of the opposite orientation,
+for some $m\le 3$.
+\end{corollaryC}
+
+Corollary~C is computer-assisted: it uses values of $\sct$ on the friends, computed with KnotJob and certified as
+described in Section~\ref{sec:applications}.
+
+Together with \cite{OS}, Corollary C settles all four cases of \cite[Theorem 1.12]{DG}: none of them yields an exotic
+$4$-sphere.
+
+\begin{corollaryD}[Corollary~\ref{cor:nogo}]
+Let $X$ be a smooth homotopy $4$-ball with $X\#\CP\cong B^4\#\CP$ and $X\#\CPb\cong B^4\#\CPb$. If a knot $K\subset
+\partial X$ is slice in $X$, then $\sct(K)=\sct(\Kb)=0$, and the LEO triple of $K$ is locally trivial. In particular,
+no invariant of the Dunfield--Lipshitz--Sch\"utz local equivalence class can show that such an $X$ (for example a
+Gluck twist) is exotic by the strategy of \cite{FGMW}.
+\end{corollaryD}
+
+\subsection{Computations}
+Section~\ref{sec:computations} reports computations that test and illustrate the results.
+\begin{itemize}
+\item There are $147$ prime knots with at most $15$ crossings that Theorem~B shows are not H-slice in $\nCP$
+(67 knots) or in $\nCPb$ (80 knots) for any $n$, while $\tau$, all Levine--Tristram signatures and the $s$-invariants
+over $\Q$, $\F_2$ and $\F_3$, and Ren's $Sq^1$-refined $s$-invariant \cite{Ren25}, are compatible with H-sliceness for
+every $n$. We have not compared them with other obstructions, such as $s$ over other fields or gauge-theoretic
+invariants.
+\item For $284$ knots with at most $15$ crossings, the genus version (Theorem~\ref{thm:genus}) rules out a
+null-homologous surface of genus $g\in\{1,2,3\}$ in every punctured $\nCP$ or in every punctured $\nCPb$, while the same
+invariants allow it.
+\item On twisted positive Whitehead doubles of all $2$-bridge knots with at most $9$ crossings, we found $50$ doubles
+on which $s=0$ and $\sct$ is refined, so that Theorem~A could have failed (the pair could have been $(-2,2)$); it
+never did.
+\item The values of $\sct$ on census knots and the link invariants behind Section~\ref{sec:torus} were recomputed by
+an independent program, written from the published papers alone. The decisive values for Dunfield and Gong's friends
+have exact integer certificates, which a separate small program rechecks. They are exact relative to the complexes
+produced by KnotJob and, for $16n68278$, relative to a dualization step of ours (Section~\ref{sec:applications}).
+\item A search for exotic definite manifolds by the strategy of \cite{MP}, run with $\sct$ on Dunfield and Gong's
+$78{,}507$ zero-surgery friends, found no candidate. The way it fails is itself informative; see
+\S\ref{sec:search}.
+\end{itemize}
+
+\subsection{Status of the results}\label{sec:status}
+The arguments in this paper were developed with substantial assistance from an AI system and have been checked by
+several independent AI reviews and by the computations of Section~\ref{sec:computations}. They have \emph{not} yet been
+checked by an independent human expert, and the paper should be read as a preprint in that sense. The proof of
+Theorem~A rests on three inputs from the literature whose proofs are short or sketched in their sources; we list them
+explicitly in Remark~\ref{rem:trust}. Appendix~\ref{app:ai} describes how the work was done.
+
+\subsection{Organization}
+Section~\ref{sec:prelim} fixes conventions and recalls $\sct$. Section~\ref{sec:upward} defines the upward refinement
+$\scp$ for based links and relates it to $\sct$ on knots. Section~\ref{sec:cobordism} proves cobordism inequalities.
+Section~\ref{sec:torus} bounds $\scp$ on balanced torus links. Section~\ref{sec:main} proves Theorems~A and~B.
+Section~\ref{sec:applications} proves Corollaries~C and~D. Section~\ref{sec:computations} reports the computations,
+and Section~\ref{sec:open} lists open questions.

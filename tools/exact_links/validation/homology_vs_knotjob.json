@@ -1,0 +1,4248 @@
+{
+ "stats": {
+  "diagrams": 314,
+  "unred_agree": 314,
+  "red_agree_some_component": 314,
+  "red_agree_first_component": 300,
+  "odd_agree_all_components": 314,
+  "knots": 259,
+  "links": 55,
+  "time_ours_s": 44.3
+ },
+ "diagrams": [
+  {
+   "name": "X01",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X02",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X03",
+   "components": 3,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X04",
+   "components": 3,
+   "s0_knotjob": -8,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X05",
+   "components": 3,
+   "s0_knotjob": -8,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X06",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X07",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X08",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X09",
+   "components": 2,
+   "s0_knotjob": 5,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X10",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X11",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X12",
+   "components": 2,
+   "s0_knotjob": 3,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X13",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X14",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X15",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X16",
+   "components": 3,
+   "s0_knotjob": -8,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X17",
+   "components": 4,
+   "s0_knotjob": -3,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X18",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X19",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X20",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X21",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X22",
+   "components": 4,
+   "s0_knotjob": 1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X23",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X24",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X25",
+   "components": 2,
+   "s0_knotjob": 1,
+   "unred_agree": true,
+   "red_agree_components": [
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X26",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "X27",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "X28",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": true
+  },
+  {
+   "name": "K3a1",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K4a1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K5a1",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K5a2",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K6a1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K6a2",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K6a3",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a2",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a3",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a4",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a5",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a6",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K7a7",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a1",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a2",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a3",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a4",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a5",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a6",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a7",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a8",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a9",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a10",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a11",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a12",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a13",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a14",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a15",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a16",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a17",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8a18",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8n1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8n2",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K8n3",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a2",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a3",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a4",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a5",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a6",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a7",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a8",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a9",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a10",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a11",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a12",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a13",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a14",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a15",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a16",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a17",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a18",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a19",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a20",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a21",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a22",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a23",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a24",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a25",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a26",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a27",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a28",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a29",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a30",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a31",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a32",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a33",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a34",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a35",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a36",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a37",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a38",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a39",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a40",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9a41",
+   "components": 1,
+   "s0_knotjob": 8,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n2",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n3",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n4",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n5",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n6",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n7",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K9n8",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a1",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a2",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a3",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a4",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a5",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a6",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a7",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a8",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a9",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a10",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a11",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a12",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a13",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a14",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a15",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a16",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a17",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a18",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a19",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a20",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a21",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a22",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a23",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a24",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a25",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a26",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a27",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a28",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a29",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a30",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a31",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a32",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a33",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a34",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a35",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a36",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a37",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a38",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a39",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a40",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a41",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a42",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a43",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a44",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a45",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a46",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a47",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a48",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a49",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a50",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a51",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a52",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a53",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a54",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a55",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a56",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a57",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a58",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a59",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a60",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a61",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a62",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a63",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a64",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a65",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a66",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a67",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a68",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a69",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a70",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a71",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a72",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a73",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a74",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a75",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a76",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a77",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a78",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a79",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a80",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a81",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a82",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a83",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a84",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a85",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a86",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a87",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a88",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a89",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a90",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a91",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a92",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a93",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a94",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a95",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a96",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a97",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a98",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a99",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a100",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a101",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a102",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a103",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a104",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a105",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a106",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a107",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a108",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a109",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a110",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a111",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a112",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a113",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a114",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a115",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a116",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a117",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a118",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a119",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a120",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a121",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a122",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10a123",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n1",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n2",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n3",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n4",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n5",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n6",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n7",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n8",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n9",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n10",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n11",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n12",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n13",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n14",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n15",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n16",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n17",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n18",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n19",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n20",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n21",
+   "components": 1,
+   "s0_knotjob": 8,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n22",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n23",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n24",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n25",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n26",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n27",
+   "components": 1,
+   "s0_knotjob": 8,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n28",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n29",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n30",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n31",
+   "components": 1,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n32",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n33",
+   "components": 1,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n34",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n35",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n36",
+   "components": 1,
+   "s0_knotjob": 8,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n37",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n38",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n39",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n40",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n41",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K10n42",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K11n12",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K11n19",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K11n24",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K11n38",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K11n70",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K12n118",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K12n119",
+   "components": 1,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K12n120",
+   "components": 1,
+   "s0_knotjob": -4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K12n200",
+   "components": 1,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "K12n258",
+   "components": 1,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0
+   ],
+   "odd_agree_components": [
+    0
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L2a1",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L4a1",
+   "components": 2,
+   "s0_knotjob": 3,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L5a1",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L6a1",
+   "components": 2,
+   "s0_knotjob": 1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L6a2",
+   "components": 2,
+   "s0_knotjob": 3,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L6a3",
+   "components": 2,
+   "s0_knotjob": 5,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L6a4",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L6a5",
+   "components": 3,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L6n1",
+   "components": 3,
+   "s0_knotjob": -2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L7a1",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L7a5",
+   "components": 2,
+   "s0_knotjob": 1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L7a7",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L7n1",
+   "components": 2,
+   "s0_knotjob": 5,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L7n2",
+   "components": 2,
+   "s0_knotjob": 1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L8a14",
+   "components": 2,
+   "s0_knotjob": 7,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L8n3",
+   "components": 3,
+   "s0_knotjob": 6,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L8n4",
+   "components": 3,
+   "s0_knotjob": 2,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L8n6",
+   "components": 3,
+   "s0_knotjob": 4,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L9n9",
+   "components": 2,
+   "s0_knotjob": 5,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L9n15",
+   "components": 2,
+   "s0_knotjob": 7,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L9n18",
+   "components": 2,
+   "s0_knotjob": 7,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L10n32",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L10n36",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L10n93",
+   "components": 3,
+   "s0_knotjob": 8,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L10n107",
+   "components": 4,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L11n247",
+   "components": 2,
+   "s0_knotjob": -1,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1
+   ],
+   "odd_agree_components": [
+    0,
+    1
+   ],
+   "red_differs_between_components": false
+  },
+  {
+   "name": "L11n358",
+   "components": 3,
+   "s0_knotjob": 0,
+   "unred_agree": true,
+   "red_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "odd_agree_components": [
+    0,
+    1,
+    2
+   ],
+   "red_differs_between_components": false
+  }
+ ]
+}

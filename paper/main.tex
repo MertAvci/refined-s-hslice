@@ -1,0 +1,81 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\emergencystretch=3em
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\newtheorem*{corollaryC}{Corollary C}
+\newtheorem*{corollaryD}{Corollary D}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\CP}{\mathbb{CP}^2}
+\newcommand{\CPb}{\overline{\mathbb{CP}}{}^2}
+\newcommand{\nCP}{\#^n\mathbb{CP}^2}
+\newcommand{\nCPb}{\#^n\overline{\mathbb{CP}}{}^2}
+\newcommand{\sct}{\tilde{s}_c}
+\newcommand{\scp}{\tilde{s}_c^{+}}
+\newcommand{\Kh}{\mathit{Kh}}
+\newcommand{\Dt}{\widetilde{D}}
+\newcommand{\Ct}{\widetilde{C}}
+\newcommand{\gr}{\operatorname{gr}}
+\newcommand{\Kb}{\overline{K}}
+
+\title[Refined $s$-invariants of H-slice knots]{Refined Rasmussen invariants of H-slice knots,\\ with an application to
+Dunfield and Gong's exotic 4-sphere candidates}
+\author{Mert Avci}
+\date{November 2026. Preprint, not yet checked by an independent expert; see \S\ref{sec:status}.}
+
+\begin{document}
+
+\begin{abstract}
+Manolescu, Marengon, Sarkar and Willis proved that a knot bounding a null-homologous disk in a punctured connected
+sum of complex projective planes has non-negative Rasmussen invariant. We prove the analogous statement for the
+complete reduced refinement $\sct$ of Dunfield, Lipshitz and Sch\"utz: if $K$ is H-slice in a punctured $\nCP$,
+then $\sct(K)\ge 0$, and $\sct(K)\ge-2g$ if $K$ bounds a null-homologous surface of genus $g$ there. More precisely, if knots $K_0$ and $K_1$ cobound a null-homologous annulus in
+$(S^3\times I)\#\CP$, from $K_0$ to $K_1$, then $\sct(K_1)\ge\sct(K_0)$. The proof extends $\sct$ to based links through an ``upward'' refinement $\scp$, establishes a
+cobordism inequality for it, and bounds it on the balanced torus links $T(2p,2p)_{p,p}$ using Ren's description of
+their Lee filtration. Combined with Nakamura's transfer lemma and computer calculations of $\sct$ on zero-surgery friends, this shows that
+the three open knots of Dunfield and Gong's Theorem~1.12, namely $16n68278$, $17nh_{0010647}$ and $18nh_{00098198}$,
+are not smoothly slice; together with Oliveira-Smith's proof that the fourth knot is slice, none of the four routes
+to an exotic $4$-sphere in that theorem remains open. We also show that $\sct$, and every invariant of
+the Dunfield--Lipshitz--Sch\"utz local equivalence class, vanishes on knots that are slice in a homotopy $4$-ball
+which becomes standard both after adding a $\CP$ summand and after adding a $\CPb$ summand, so these invariants cannot detect such exotic
+$4$-spheres. We complement the proofs with computations: $147$ knots with at most $15$ crossings on which our
+inequality is an obstruction while $\tau$, all Levine--Tristram signatures and the $s$-invariants over $\Q$, $\F_2$
+and $\F_3$ and Ren's $Sq^1$-refined $s$-invariant are not, $284$ knots for which the genus version improves the known genus
+bounds, tests on twisted Whitehead doubles, an independent reimplementation
+of the invariants, and a search for exotic $\nCP$ among Dunfield and Gong's $78{,}507$ zero-surgery friends, which
+found no candidate.
+\end{abstract}
+
+\maketitle
+\tableofcontents
+
+\input{sections/intro}
+\input{sections/prelim}
+\input{sections/upward}
+\input{sections/cobordism}
+\input{sections/torus}
+\input{sections/main}
+\input{sections/applications}
+\input{sections/computations}
+\input{sections/open}
+\appendix
+\input{sections/appendix}
+\input{sections/refs}
+
+\end{document}

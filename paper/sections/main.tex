@@ -1,0 +1,171 @@
+\section{Proofs of Theorems A and B}\label{sec:main}
+
+\subsection{The torus link at an exceptional sphere}
+\begin{lemma}\label{lem:orientation}
+Let $K$ bound a connected null-homologous surface $\Sigma$ of genus $g$ (a disk if $g=0$) in a punctured $\CP$ or
+$\CPb$, transverse to the exceptional sphere $E$ and meeting it in $p$ positive and $p$ negative points. Removing a
+tubular neighbourhood of $E$ leaves a connected surface $P\subset S^3\times[0,1]$ from a $2p$-component link $J$ to $K$,
+with $\chi(P)=1-2g-2p$. In $\CPb$, $J=T(2p,2p)_{p,p}$; in $\CP$, $J$ is its mirror. The same holds at each exceptional
+sphere of a punctured $\nCP$ or $\nCPb$.
+\end{lemma}
+
+\begin{proof}
+$\partial\nu(E)$ is $S^3$ with the Hopf fibration, and $\Sigma\cap\partial\nu(E)$ consists of $2p$ fibres, $p$ oriented
+each way. For the chirality, take $p=1$: the left-handed trefoil ($s=-2$) is the unknot with one crossing changed, a
+full twist on two algebraically cancelling strands \cite[Lemma 2.8]{Nak23}, so it is H-slice with $p=1$ in $\CP$ or
+$\CPb$; since $s<0$ the convention excludes $\CP$. There, $P\colon J\to K$ is connected, and the cobordism inequality for
+$s$ \cite{Ren24,BW08} gives $s(J)\le s(K)+1=-1$, so $J$ is the negative Hopf link $T(2,2)_{1,1}$ ($s=-1$), not the
+positive one ($s=+1$). For general $p$, $J$ consists of fibres of the same bundle, so it has the chirality of the case
+$p=1$. The same cobordism appears, reversed, in the proof of \cite[Cor.~1.4]{Ren24}.
+\end{proof}
+
+\subsection{Theorem A}
+\begin{theorem}\label{thm:n1}
+If a knot $K$ bounds a null-homologous disk in a punctured $\CP$, then $\sct(K)\ge0$.
+\end{theorem}
+
+\begin{proof}
+If the disk misses $E$, $K$ is slice and $\sct(K)=0$ \cite[Prop.~6.1]{DLS}. Otherwise mirror: $\Kb$ bounds a
+null-homologous disk in a punctured $\CPb$, meeting $E$ in $p\ge1$ points of each sign. By
+Lemma~\ref{lem:orientation} there is a connected planar $P\colon T\to\Kb$ with $T=T(2p,2p)_{p,p}$ and
+$\chi(P)=1-2p$. Apply Theorem~\ref{thm:cob} (upward) to $P$ reversed, $\Kb\to T$: it is connected, so (H1) and (H2)
+hold for every component $k$ of $T$, and reversing time together with the orientation of the surface keeps the
+orientations of both links. Hence, by Proposition~\ref{prop:torus},
+\[\scp(\Kb)\le\scp(T,k)-\chi(P)\le(1-2p)-(1-2p)=0.\]
+By Proposition~\ref{prop:knots}, $\scp(\Kb)=-\sct(K)$, so $\sct(K)\ge0$.
+\end{proof}
+
+\begin{remark}
+A counterexample would be a knot $K$ with a null-homologous disk in a punctured $\CP$ and $\sct(K)\le-2$. Since
+$s_\F(K)\ge0$ for every field \cite{Ren24} and $s_\Z(K)-2\le\sct(K)\le s_\Z(K)$ \cite{DLS}, it would need either
+$s_\Z(K)\le-2$ although every $s_\F(K)\ge0$, or $s_\Z(K)=0$ with the odd lift failing at $0$.
+\end{remark}
+
+\subsection{Split unions}
+\begin{lemma}\label{lem:kunneth}
+For a split diagram $D=D_1\sqcup D_2$ the odd complex satisfies $C_o(D)\cong C_o(D_1)\otimes_\Z C_o(D_2)$ by an
+isomorphism whose reduction mod $2$ is the standard K\"unneth isomorphism; the same holds for the reduced complex at a
+basepoint in $D_1$.
+\end{lemma}
+
+\begin{proof}
+This is \cite[Thm.~2.10]{DLS}, the special case of \cite[Thm.~6.7]{Put16} used there. Explicitly, identify
+$\Lambda^*(V_1\oplus V_2)=\Lambda^*V_1\otimes\Lambda^*V_2$ and, given type-X assignments $\varepsilon_1,\varepsilon_2$,
+use $\varepsilon_1$ on $D_1$-edges and $\varepsilon_2(e_2)\cdot(-1)^{|u|}\cdot g(u)^{[e_2\text{ a split}]}$ on
+$D_2$-edges at the $D_1$-vertex $u$, where $g(u)$ is $-1$ to the number of splits on a path from $0$ to $u$. This is a
+type-X assignment, and conjugating by $1\otimes(-1)^{|y|}$ on suitable $q$-levels gives the ordinary tensor product,
+by an isomorphism that is $\pm1$ on generators. Over $\Q$ the resulting K\"unneth formula for reduced odd homology was
+checked numerically on four split links.
+\end{proof}
+
+\emph{The unreduced version of Definition~B$^+$.} For a link $L$ without basepoint, let $D=D(L)$ carry Khovanov's
+quantum filtration without the shift of \S\ref{subsec:complexes}, let $C_o=C_o(L)$ be the whole odd complex, and let
+$f_u\colon C_o\otimes\F_2\to\gr D\otimes\F_2$ be the canonical identification. For $s\in\{s_o,s_{\bar o}\}$ and an
+integer $r\equiv|L|\pmod2$, call $r$ \emph{completely co-full for $(L,s)$} if there are a homomorphism
+$\psi\colon D^0\to\Z$ with $\psi(d(D^{-1}))=0$, $\psi(F_{r+2}D^0)=0$ and $\psi(s)=\pm1$, a homomorphism
+$\check a\colon C_o^{0,r}\to\Z$ vanishing on $d(C_o^{-1,r})$, and a functional $\rho$ on $\gr_rD^1\otimes\F_2$, such
+that $\psi|_{\gr_r}=\check a\circ f_u^{-1}+\rho\circ\delta$ on $\gr_rD^0\otimes\F_2$. Here $\psi|_{\gr_r}$ is the
+functional that $\psi$ induces on $F_rD^0/F_{r+2}D^0$, which exists because $\psi$ kills $F_{r+2}D^0$, reduced mod $2$.
+This is Definition~\ref{def:Bplus} with $(\Dt,\Ct,f,\tau)$ replaced by $(D,C_o,f_u,s)$.
+
+\begin{lemma}\label{lem:Twitness}
+Let $T=T(2p,2p)_{p,p}$ and $r_2=s(T)-1=-2p$. Then $r_2$ is completely co-full for $(T,s_o)$ and for $(T,s_{\bar o})$ in
+the unreduced sense; we write $(\psi_2,\check a_2,\rho_2)$ for the data.
+\end{lemma}
+
+\begin{proof}
+Steps (1)--(4) of the proof of Proposition~\ref{prop:torus}, without the restriction to $X_pD$, give $\psi_2$ vanishing on
+coboundaries and on $F_{s+1}D^0=F_{r_2+2}D^0$, with $\psi_2(s_o)=\pm1$. Condition (ii) follows from the algebra of
+Lemma~\ref{lem:lifting}, which does not use the reduction, with hypothesis $\Kh^{-1,s-1}(T;\F_2)=0$
+(Proposition~\ref{prop:vanish}). The same argument applies to $s_{\bar o}$, since both orientations
+realize $T(2p,2p)_{p,p}$ (proof of Proposition~\ref{prop:torus}).
+\end{proof}
+
+\begin{proposition}\label{prop:cK}
+For a link $L$ with component $k$ and $T=T(2p,2p)_{p,p}$, $\scp(L\sqcup T,k)\le\scp(L,k)-2p$.
+\end{proposition}
+
+\begin{proof}
+Reduced at $k\subset L$, the complexes of $L\sqcup T$ are tensor products of those of $L$ (reduced) and $T$
+(unreduced), with $q$-gradings adding (Lemma~\ref{lem:kunneth}): the filtration of $\Dt(L\sqcup T)$, shifted by one as in
+\S\ref{subsec:complexes}, is the tensor product of the shifted filtration on $\Dt(L)$ and the unshifted one on $D(T)$,
+and likewise for the odd complexes and $f=f_L\otimes f_u$. The canonical class is $\tau(L)\otimes s_T$, where $s_T\in
+\{s_o(T),s_{\bar o}(T)\}$ is the class of whichever orientation of $L\sqcup T$ restricts to the one giving $\tau(L)$;
+Rasmussen's labels of the circles of $T$ do not depend on $L$, because the diagram is split. Take a witness $(\psi_1,\check a_1,\rho_1)$ for $(L,k)$ at
+$r_1=\scp(L,k)$ and the unreduced witness $(\psi_2,\check a_2,\rho_2)$ for $T$ at $r_2=-2p$ (Lemma~\ref{lem:Twitness}).
+Put $\psi=\psi_1\otimes\psi_2$ on $\Dt^0(L)\otimes D^0(T)$ and $0$ on other summands of degree $0$; $\check a=\check
+a_1\otimes\check a_2$ on $\gr_{r_1}\otimes\gr_{r_2}$; and $\rho=\check a_1f_1^{-1}\otimes\rho_2+\rho_1\otimes\check
+a_2f_2^{-1}+\rho_1\otimes\rho_2\delta_2$. Then $\psi$ kills coboundaries; it vanishes on $F_{r_1+r_2+2}$, since a
+bidegree $(a,b)$ with $a+b\ge r_1+r_2+2$ and fixed parities forces $a\ge r_1+2$ or $b\ge r_2+2$;
+$\psi(\tau(L)\otimes s_T)=\pm1$; $\check a$ kills odd coboundaries; and on the top graded piece $\psi|_{\gr}=\check
+a\circ f^{-1}+\rho\circ\delta$ mod $2$, by bidegree, $\check a_if_i^{-1}\delta_i=0$ mod $2$ and $\delta_2^2=0$. So
+$r_1+r_2$ is completely co-full for $(L\sqcup T,k)$.
+\end{proof}
+
+\begin{remark}
+For each of $462$ knots $K$, our independent implementation found $\scp(K\sqcup T,K)=\scp(K)-2p$ for
+$T=T(2,2)_{1,1}$ ($p=1$) and for $T=T(4,4)_{2,2}$ ($p=2$), on both $K$ and its mirror, and the same equality when
+Proposition~\ref{prop:cK} is applied twice ($K\sqcup T(2,2)_{1,1}\sqcup T(2,2)_{1,1}$ and
+$K\sqcup T(2,2)_{1,1}\sqcup T(4,4)_{2,2}$). So Proposition~\ref{prop:cK} holds with equality in all these cases.
+\end{remark}
+
+\subsection{Theorem B}
+\begin{theorem}[one-way rule]\label{thm:relative}
+If knots $K_0$ and $K_1$ cobound a null-homologous annulus in $(S^3\times I)\#\CP$, from $K_0$ to $K_1$, then
+$\sct(K_1)\ge\sct(K_0)$. In particular, adding a negative generalized crossing (for example, changing a positive crossing to a
+negative one) never increases $\sct$.
+\end{theorem}
+
+\begin{proof}
+Mirror: $\Kb_0$ and $\Kb_1$ cobound a null-homologous annulus $A$ in $(S^3\times I)\#\CPb$. If $A$ misses $E$,
+Theorem~\ref{thm:cob} in both directions gives $\scp(\Kb_1)=\scp(\Kb_0)$. Otherwise $A$ meets $E$ in $p$ points of
+each sign; removing $\nu(E)$ and tubing $\partial\nu(E)$ to the incoming end gives a connected surface $\Sigma\subset
+S^3\times I$ from $\Kb_0\sqcup T$ to $\Kb_1$, with $T=T(2p,2p)_{p,p}$ (as in Lemma~\ref{lem:orientation}) and
+$\chi(\Sigma)=-2p$. Theorem~\ref{thm:cob} on $\Sigma$ reversed and Proposition~\ref{prop:cK} give
+$\scp(\Kb_1)\le\scp(\Kb_0\sqcup T,\Kb_0)+2p\le\scp(\Kb_0)$, and Proposition~\ref{prop:knots} turns this into
+$\sct(K_1)\ge\sct(K_0)$. Changing a positive crossing of $K$, or adding a negative generalized crossing, gives such an
+annulus from the new knot to $K$, as in \cite[Thm.~1.11]{MMSW}, of which this is the refined analogue.
+\end{proof}
+
+\begin{theorem}\label{thm:everyn}
+If $K$ is H-slice in a punctured $\nCP$, then $\sct(K)\ge0$. If $K$ is H-slice in a punctured $\nCPb$, then
+$\sct(\Kb)\ge0$.
+\end{theorem}
+
+\begin{proof}
+The second statement follows from the first by reversing orientation. For the first, mirror: $\Kb$ bounds a
+null-homologous disk in a punctured $\nCPb$ meeting the exceptional spheres $E_1,\dots,E_n$ in $p_i$ points of each
+sign; number them so that $p_i>0$ exactly for $i\le m$. Removing every $\nu(E_i)$ and tubing their boundaries to the
+incoming end gives a connected planar surface $P\subset S^3\times I$ (the spheres with $p_i=0$ contribute nothing) from the
+split union $T_1\sqcup\dots\sqcup T_m$, $T_i=T(2p_i,2p_i)_{p_i,p_i}$, to
+$\Kb$, with $\chi(P)=1-\sum2p_i$; compare \cite[proof of Cor.~1.4]{Ren24}. By Theorem~\ref{thm:cob} on $P$ reversed,
+then Proposition~\ref{prop:cK} applied $m-1$ times and Proposition~\ref{prop:torus},
+\[\scp(\Kb)\le\scp(T_1\sqcup\dots\sqcup T_m,k)-\chi(P)\le\Bigl(1-2p_1-\sum_{i\ge2}2p_i\Bigr)-\Bigl(1-\sum_i2p_i\Bigr)=0,\]
+with $k$ a component of $T_1$. Proposition~\ref{prop:knots} gives $\sct(K)\ge0$. If all $p_i=0$, $K$ is slice.
+\end{proof}
+
+\subsection{Surfaces of higher genus}
+\begin{theorem}\label{thm:genus}
+Let $g\ge0$.
+\begin{enumerate}[label=(\roman*)]
+\item If $K$ bounds a connected null-homologous surface of genus $g$ in a punctured $\nCP$, then $\sct(K)\ge-2g$. If it bounds
+one in a punctured $\nCPb$, then $\sct(\Kb)\ge-2g$.
+\item If knots $K_0$ and $K_1$ cobound a connected null-homologous surface of genus $g$ in $(S^3\times I)\#\CP$, from
+$K_0$ to $K_1$, then $\sct(K_1)\ge\sct(K_0)-2g$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) Repeat the proof of Theorem~\ref{thm:everyn} with a surface $\Sigma$ of genus $g$ in place of the disk. As $\Sigma$
+is null-homologous, it meets each $E_i$ in $p_i$ points of each sign. Removing every $\nu(E_i)$ and tubing
+their boundaries to the incoming end gives, by Lemma~\ref{lem:orientation}, a connected surface $P\subset S^3\times I$ from $T_1\sqcup\dots\sqcup T_m$ to $\Kb$ with
+$\chi(P)=1-2g-\sum2p_i$, and the same estimate gives $\scp(\Kb)\le2g$, so $\sct(K)\ge-2g$ by
+Proposition~\ref{prop:knots}. If all $p_i=0$, then $\Sigma$ lies in a $4$-ball bounded by our $S^3$, and
+$|\sct(K)|\le2g$ by Corollary~\ref{cor:choices}. (ii) Repeat the proof of Theorem~\ref{thm:relative}: the two surfaces
+there now have $\chi=-2g$ and $\chi=-2g-2p$, and the same two estimates give $\scp(\Kb_1)\le\scp(\Kb_0)+2g$.
+\end{proof}
+
+For $g=0$ this is Theorem~B. For Rasmussen's $s$, the corresponding bounds are known for every genus and every homology
+class \cite[Cor.~1.4]{Ren24}, and Ren proved the adjunction inequality for the even $Sq^1$-refinement $s_+^{Sq^1}$
+\cite{Ren25}. Theorem~\ref{thm:genus} is the corresponding statement for $\sct$ in the null-homologous case. For surfaces
+that are not null-homologous the argument meets unbalanced torus links and fails (Section~\ref{sec:open}).

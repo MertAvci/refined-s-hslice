@@ -1,0 +1,76 @@
+kind,key,r_found,error,seconds
+validation,17nh_0001844_0|DG r=1,1,,2
+validation,K15n25044_0|DG r=-4,4,,2
+validation,K11n34_0|DG r=0,0,,2
+validation,K13n866_0|DG r=-1,,,2
+validation,17nh_0002715_0|DG r=0,0,,4
+validation,16n180537_0|DG r=1,,,4
+validation,16n74539_0|DG r=-1,1,,5
+validation,17nh_0212095_0|DG r=-1,1,,5
+validation,19nh_000002588_0|DG r=-1,1,,3
+validation,18nh_00010270_0|DG r=0,0,,5
+validation,19nh_000003154_2|DG r=3,3 1,,3
+validation,19nh_000003570_2|DG r=-5,-5,,2
+validation,18nh_00610381_0|DG r=-1,1,,6
+validation,17nh_0212094_0|DG r=-1,1,,11
+validation,18nh_00166702_0|DG r=0,0,,12
+validation,19nh_000018991_0|DG r=0,,,6
+validation,19nh_000066841_0|DG r=1,1,,5
+validation,19nh_000066839_0|DG r=-1,1,,7
+validation,19nh_000076489_0|DG r=-1,1,,10
+validation,18nh_00610378_0|DG r=1,1,,15
+validation,19nh_000032808_0|DG r=0,0,,11
+validation,19nh_001336127_0|DG r=-1,1,,5
+validation,19nh_000177115_0|DG r=0,0,,10
+validation,17nh_0005263_1|DG r=0,0,,4
+refined,K13n1269|row 844|friend -2 side CP2bar|base #nCP2,1,,2
+validation,17nh_0010647_1|DG r=-1,1,,6
+refined,K13n1269|row 845|friend -2 side CP2bar|base #nCP2,1,,2
+validation,16n68278_0|DG r=1,1,,7
+validation,17nh_0010647_3|DG r=-1,1,,6
+refined,K15n128856|row 2076|friend -2 side CP2bar|base #nCP2,1,,3
+validation,19nh_000177116_1|DG r=0,0,,12
+refined,18nh_00004407|row 1298|friend -2 side CP2|base #nCP2bar,0,,5
+refined,K15n128856|row 2077|friend -2 side CP2bar|base #nCP2,1,,3
+refined,K15n61482|row 3136|friend -2 side CP2|base #nCP2bar,-1,,5
+validation,18nh_00098198_0|DG r=-1,,,10
+refined,K15n61482|row 3137|friend -2 side CP2|base #nCP2bar,-1,,5
+refined,17nh_0010647|row 4933|friend -2 side CP2|base #nCP2bar,1,,6
+refined,K15n61482|row 5826|friend -2 side CP2|base #nCP2bar,0,,5
+refined,16n471346|row 4584|friend -2 side CP2bar|base #nCP2,1,,7
+validation,19nh_002457201_0|DG r=0,0,,18
+refined,18nh_00016641|row 6903|friend -2 side CP2|base #nCP2bar,,,4
+refined,17nh_0023493|row 6497|friend -2 side CP2bar|base #nCP2,,,7
+refined,18nh_00041330|row 7180|friend -2 side CP2|base #nCP2bar,-2,,5
+refined,18nh_00028552|row 7066|friend -2 side CP2bar|base #nCP2,,,6
+refined,17nh_0005263|row 9750|friend -2 side CP2|base #nCP2bar,,,4
+refined,16n490161|row 7705|friend -2 side CP2|base #nCP2bar,-1,,7
+refined,16n68278|row 7753|friend -2 side CP2|base #nCP2bar,1,,7
+refined,18nh_00043004|row 8888|friend -2 side CP2|base #nCP2bar,,,8
+refined,17nh_0010647|row 9797|friend -2 side CP2|base #nCP2bar,1,,7
+refined,17nh_0042118|row 10027|friend -2 side CP2bar|base #nCP2,1,,7
+refined,18nh_00082100|row 7293|friend -2 side CP2bar|base #nCP2,-1,,10
+refined,17nh_0011272|row 11304|friend -2 side CP2bar|base #nCP2,1,,5
+refined,18nh_00082100|row 9047|friend -2 side CP2bar|base #nCP2,2,,10
+refined,17nh_0042117|row 11442|friend -2 side CP2bar|base #nCP2,1,,7
+refined,K14n6486|row 12481|friend -2 side CP2bar|base #nCP2,1,,4
+refined,18nh_00098198|row 10709|friend -2 side CP2|base #nCP2bar,1,,11
+refined,17nh_0038514|row 14257|friend -2 side CP2|base #nCP2bar,-2,,6
+refined,18nh_00010270|row 14619|friend -2 side CP2|base #nCP2bar,0,,6
+refined,18nh_00009190|row 15854|friend -2 side CP2bar|base #nCP2,2,,4
+refined,18nh_00040907|row 11895|friend -2 side CP2bar|base #nCP2,0,,11
+refined,18nh_00213863|row 13708|friend -2 side CP2|base #nCP2bar,-2,,13
+refined,18nh_00338061|row 12408|friend -2 side CP2|base #nCP2bar,-1,,16
+refined,18nh_00046805|row 17075|friend -2 side CP2bar|base #nCP2,2,,10
+refined,18nh_00453929|row 21479|friend -2 side CP2bar|base #nCP2,-2,,10
+refined,18nh_00314081|row 16258|friend -2 side CP2bar|base #nCP2,,,12
+refined,19nh_000085813|row 23719|friend -2 side CP2bar|base #nCP2,1,,12
+refined,17nh_0388202|row 20111|friend -2 side CP2|base #nCP2bar,2,,14
+refined,18nh_00245715|row 16178|friend -2 side CP2|base #nCP2bar,0,,17
+refined,19nh_000064399|row 26604|friend -2 side CP2bar|base #nCP2,,,8
+refined,19nh_000167815|row 36251|friend -2 side CP2|base #nCP2bar,-1,,11
+refined,19nh_000936021|row 52013|friend -2 side CP2bar|base #nCP2,-1,,9
+refined,19nh_000936022|row 55972|friend -2 side CP2|base #nCP2bar,1,,10
+refined,19nh_000064399|row 24622|friend -2 side CP2bar|base #nCP2,,,19
+refined,19nh_001443745|row 48684|friend -2 side CP2|base #nCP2bar,-1,,15
+refined,19nh_004301335|row 63773|friend -2 side CP2|base #nCP2bar,1,,16

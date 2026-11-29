@@ -11,12 +11,12 @@ sphere of a punctured $\nCP$ or $\nCPb$.
 
 \begin{proof}
 $\partial\nu(E)$ is $S^3$ with the Hopf fibration, and $\Sigma\cap\partial\nu(E)$ consists of $2p$ fibres, $p$ oriented
-each way. For the chirality, take $p=1$: the left-handed trefoil ($s=-2$) is the unknot with one crossing changed, a
-full twist on two algebraically cancelling strands \cite[Lemma 2.8]{Nak23}, so it is H-slice with $p=1$ in $\CP$ or
-$\CPb$; since $s<0$ the convention excludes $\CP$. There, $P\colon J\to K$ is connected, and the cobordism inequality for
-$s$ \cite{Ren24,BW08} gives $s(J)\le s(K)+1=-1$, so $J$ is the negative Hopf link $T(2,2)_{1,1}$ ($s=-1$), not the
-positive one ($s=+1$). For general $p$, $J$ consists of fibres of the same bundle, so it has the chirality of the case
-$p=1$. The same cobordism appears, reversed, in the proof of \cite[Cor.~1.4]{Ren24}.
+each way. In the boundary of the disk bundle of Euler number $e$, oriented as that boundary, two coherently oriented
+fibres have linking number $-1/e$. In $\CPb$ we have $e=E\cdot E=-1$, so two coherently oriented fibres form the
+positive Hopf link, the $2p$ fibres form $T(2p,2p)$ with $p$ strands reversed, and $J=T(2p,2p)_{p,p}$ at the incoming
+end of $P$; in $\CP$ everything is mirrored. This agrees with the left-handed trefoil being (strongly) H-slice in $\CPb$
+\cite[Lemma~2.8 with $\ell=0$]{Nak23}, \cite[\S6.1]{MMSW}, and with the proof of \cite[Cor.~1.4]{Ren24}, which states
+that the fibre link at the outgoing end in $\#^k\CP$ is $T(n,n)_{p,q}$; our statement is that one after reversal.
 \end{proof}
 
 \subsection{Theorem A}
@@ -37,7 +37,7 @@ By Proposition~\ref{prop:knots}, $\scp(\Kb)=-\sct(K)$, so $\sct(K)\ge0$.
 
 \begin{remark}
 A counterexample would be a knot $K$ with a null-homologous disk in a punctured $\CP$ and $\sct(K)\le-2$. Since
-$s_\F(K)\ge0$ for every field \cite{Ren24} and $s_\Z(K)-2\le\sct(K)\le s_\Z(K)$ \cite{DLS}, it would need either
+$s_\F(K)\ge0$ for every field \cite{Ren24} and $s_\Z(K)-2\le\sct(K)\le s_\Z(K)$ \cite[Thm.~6.3]{DLS}, it would need either
 $s_\Z(K)\le-2$ although every $s_\F(K)\ge0$, or $s_\Z(K)=0$ with the odd lift failing at $0$.
 \end{remark}
 
@@ -49,13 +49,9 @@ basepoint in $D_1$.
 \end{lemma}
 
 \begin{proof}
-This is \cite[Thm.~2.10]{DLS}, the special case of \cite[Thm.~6.7]{Put16} used there. Explicitly, identify
-$\Lambda^*(V_1\oplus V_2)=\Lambda^*V_1\otimes\Lambda^*V_2$ and, given type-X assignments $\varepsilon_1,\varepsilon_2$,
-use $\varepsilon_1$ on $D_1$-edges and $\varepsilon_2(e_2)\cdot(-1)^{|u|}\cdot g(u)^{[e_2\text{ a split}]}$ on
-$D_2$-edges at the $D_1$-vertex $u$, where $g(u)$ is $-1$ to the number of splits on a path from $0$ to $u$. This is a
-type-X assignment, and conjugating by $1\otimes(-1)^{|y|}$ on suitable $q$-levels gives the ordinary tensor product,
-by an isomorphism that is $\pm1$ on generators. Over $\Q$ the resulting K\"unneth formula for reduced odd homology was
-checked numerically on four split links.
+This is \cite[Thm.~2.10]{DLS}, the special case of \cite[Thm.~6.7]{Put16} used there. Its proof gives everything we
+use: the isomorphism, that its reduction mod $2$ is the K\"unneth isomorphism, and that it preserves the span of the
+wedges containing $Z_p$, which is the reduced complex.
 \end{proof}
 
 \emph{The unreduced version of Definition~B$^+$.} For a link $L$ without basepoint, let $D=D(L)$ carry Khovanov's
@@ -112,8 +108,9 @@ $K\sqcup T(2,2)_{1,1}\sqcup T(4,4)_{2,2}$). So Proposition~\ref{prop:cK} holds w
 \subsection{Theorem B}
 \begin{theorem}[one-way rule]\label{thm:relative}
 If knots $K_0$ and $K_1$ cobound a null-homologous annulus in $(S^3\times I)\#\CP$, from $K_0$ to $K_1$, then
-$\sct(K_1)\ge\sct(K_0)$. In particular, adding a negative generalized crossing (for example, changing a positive crossing to a
-negative one) never increases $\sct$.
+$\sct(K_1)\ge\sct(K_0)$. In particular, adding a negative generalized crossing (a positive full twist on $2k$ strands, $k$
+oriented each way, as in \cite{MMSW}; for example, changing a positive crossing to a negative one) never increases
+$\sct$.
 \end{theorem}
 
 \begin{proof}

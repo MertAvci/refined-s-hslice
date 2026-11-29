@@ -1,0 +1,20 @@
+X04 [-8, -8, -8] [(11, False, [-8, -8, -8], True, True)] 
+X24 [-4, -4, -4] [(11, False, [-4, -4, -4], True, True)] 
+X16 [-8, -8, -8] [(12, True, [-8, -8, -8], True, True), (11, False, [-8, -8, -8], True, True), (13, True, [-8, -8, -8], True, True)] 
+X05 [-8, -8, -8] [(12, True, [-8, -8, -8], True, True), (11, False, [-8, -8, -8], True, True), (13, True, [-8, -8, -8], True, True)] 
+X20 [-4, -4, -4] [(11, False, [-4, -4, -4], True, True), (11, True, [-4, -4, -4], True, True), (13, True, [-4, -4, -4], True, True)] 
+X21 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (12, True, [-4, -4, -4], True, True)] 
+X14 [-3, -3] [(13, True, [-3, -3], True, True), (11, False, [-3, -3], True, True), (13, True, [-3, -3], True, True)] 
+X27 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (13, True, [-4, -4, -4], True, True)] 
+X25 [1, 1] [(13, True, [1, 1], True, True), (11, False, [1, 1], True, True), (14, True, [1, 1], True, True)] 
+X02 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (14, True, [-4, -4, -4], True, True)] 
+X01 [-4, -4, -4] [(14, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (13, True, [-4, -4, -4], True, True)] 
+X15 [-4, -4, -4] [(14, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (13, True, [-4, -4, -4], True, True)] 
+{
+ "links": 12,
+ "diagrams": 32,
+ "agree_all_components": 32,
+ "combinatorially_different_from_original": 20,
+ "component_identity_confirmed": 32,
+ "errors": []
+}

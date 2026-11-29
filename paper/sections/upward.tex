@@ -1,0 +1,82 @@
+\section{The upward refinement}\label{sec:upward}
+
+For knots, the pair $(\sct(K),-\sct(\Kb))$ consists of a downward refinement of $s$ and an upward one, its mirror
+image. An argument of the kind used by Ren \cite{Ren24,Ren25} for adjunction-type bounds needs an upward refinement
+defined on links themselves, with the right value on balanced torus links. Ren \cite{Ren25} makes the same choice for
+the $\mathit{Sq}^1$-refinement and explicitly does not use the mirror-defined versions.
+
+Fix a based diagram $(D,p)$ of $L$ and write $B^0=d(\Dt^{-1})$. Let $r$ run over $\varepsilon(L)$.
+
+\begin{definition}[Definition B$^+$]\label{def:Bplus}
+$r$ is \emph{completely co-full} for $(D,p)$ if there are
+\begin{enumerate}[label=(\roman*)]
+\item a homomorphism $\varphi\colon\Dt^0\to\Z$ with $\varphi(B^0)=0$, $\varphi(F_{r+2}\Dt^0)=0$ and
+$\varphi(\tau)=\pm1$, and
+\item a homomorphism $\check a\colon\Ct^{0,r}\to\Z$ vanishing on the odd coboundaries $d(\Ct^{-1,r})$, such that the
+restriction of $\varphi$ to $\gr_r\Dt^0\otimes\F_2$ equals $\check a\circ f^{-1}+\rho\circ\delta$ for some functional
+$\rho$ on $\gr_r\Dt^1\otimes\F_2$, where $\delta$ is the graded differential.
+\end{enumerate}
+Put $\scp(D,p)=\min\{r: r\text{ completely co-full}\}$. Here the restriction of $\varphi$ to $\gr_r\Dt^0\otimes\F_2$
+is the functional that $\varphi$ induces on $F_r\Dt^0/F_{r+2}\Dt^0$, which exists because $\varphi$ kills
+$F_{r+2}\Dt^0$, reduced mod $2$.
+\end{definition}
+
+The minimum exists: for large $r$, $F_{r+2}\Dt^0=0$, and a $\varphi$ with $\varphi(B^0)=0$, $\varphi(\tau)=\pm1$
+exists because $[\tau]$ is part of a basis of the free group $H^0(\Dt)$; for small $r$, $F_{r+2}\Dt^0=\Dt^0$ forces
+$\varphi=0$.
+
+\begin{proposition}\label{prop:knots}
+For a knot $K$, $\scp(K)=-\sct(\Kb)$.
+\end{proposition}
+
+\begin{proof}
+By \cite[Prop.~3.12]{DLS}, the inverse of a reduced LEO triple $(C,D,f)$ is the dual triple
+\[(\operatorname{Hom}_\Z(C,\Z),\ \operatorname{Hom}_{\Z[h]}(D,\Z[h]),\ \bar f),\]
+and $K\mapsto$ (its reduced triple) is a
+homomorphism from the concordance group. The concordance inverse of $K$ is the mirror with reversed orientation, and the
+triple of a knot diagram does not see the string orientation. So the triple of $\Kb$ is locally equivalent to the
+dual of the triple of $K$, with $q\mapsto-q$, and $\sct$ is a local-equivalence invariant \cite[Lemma 4.11]{DLS}. We
+write out Definition~\ref{def:A} for the dual triple. A homogeneous $\Z[h]$-linear map $\Dt^0\to\Z[h]$ of degree $q$
+sends a basis element of degree $j$ to a multiple of $h^{-(j+q)/2}$, which vanishes unless $j\le -q$; at $h=1$ these
+are the functionals $\varphi$ with $\varphi(F_{-q+2}\Dt^0)=0$, and the cocycle condition is $\varphi(B^0)=0$. The
+condition $[z]=\pm\tau^*$ is $\varphi(\tau)=\pm1$, since $H^0(\Dt)=\Z[\tau]$ and $H^1(\Dt)=0$. The leading part of $z$
+is $\varphi$ restricted to degree $-q$ mod $2$; the odd cocycle of the dual is a functional on $\Ct^{0,-q}$ killing odd
+coboundaries; and the mod-$2$ condition becomes (ii), up to dual graded coboundaries $\rho\circ\delta$. With $r=-q$,
+$\sct(\Kb)=\max q=-\min r=-\scp(K)$.
+\end{proof}
+
+As a check, for the algebraic triples of \cite[Examples 4.13, 4.14]{DLS}, Definition~B$^+$ gives $\scp=2$, while
+\cite{DLS} compute $\sct=-2$ for the duals.
+
+Let $R_\Z(D,p)=\min\{r:\text{condition (i) holds}\}$, and let $\ell$ be the rational filtration level of $\tau$.
+
+\begin{lemma}\label{lem:sandwich}
+\begin{enumerate}[label=(\arabic*)]
+\item $\scp\in\{R_\Z,R_\Z+2\}$.
+\item $R_\Z=\min\{r:$ the image of $[\tau]$ in $H^0(\Dt/F_{r+2};\Z)$ is non-torsion and primitive modulo torsion$\}$.
+\item $\sct\le q^*\le\ell\le R_\Z\le\scp$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(1) At $R_\Z+2$, a witness $\varphi$ for $R_\Z$ vanishes in degree $R_\Z+2$, so $\check a=0$ works. (2) A $\varphi$ as
+in (i) is a $0$-cocycle of the dual of $Q=\Dt/F_{r+2}$, and $\varphi(\tau)$ is the Kronecker pairing; since $Q$ is a
+complex of finitely generated free groups, $H^0(Q^*)\to\operatorname{Hom}(H^0(Q),\Z)$ is onto. (3) Integral witnesses
+are rational ones, and over $\Q$ both anchors equal $\ell$.
+\end{proof}
+
+\begin{lemma}[dual lifting]\label{lem:lifting}
+If $\Kh_{\mathrm{red}}^{-1,R}(L;\F_2)=0$ at $R=R_\Z(D,p)$, then $\scp(D,p)=R$.
+\end{lemma}
+
+Here $\Kh_{\mathrm{red}}$ is reduced at the component of $p$, in the normalization $\Ct^{\bullet,R}\otimes\F_2\cong
+\gr_R\Dt\otimes\F_2$. Over $\F_2$ the reduced groups do not depend on the component \cite{Shu14}.
+
+\begin{proof}
+Condition (ii) asks that the class of $\varphi|_{\gr}$ in $H^0(\operatorname{Hom}(\Ct^{\bullet,R},\F_2))$ lift to
+$H^0(\operatorname{Hom}(\Ct^{\bullet,R},\Z))$; it is a cocycle because $\varphi$ kills $B^0$ and $F_{R+2}$. The
+obstruction lies in the $2$-torsion of $H^1(\operatorname{Hom}(\Ct^{\bullet,R},\Z))$, by the Bockstein sequence. By
+universal coefficients its torsion is the torsion of odd $\Kh_{\mathrm{red}}^{0,R}(L;\Z)$, and odd
+$\Kh_{\mathrm{red}}^{-1,R}(L;\F_2)$ contains $\operatorname{Tor}(\text{odd }\Kh_{\mathrm{red}}^{0,R}(L;\Z),\F_2)$. Odd
+and even Khovanov homology agree mod $2$, so the hypothesis kills the obstruction.
+\end{proof}

@@ -1,0 +1,144 @@
+\section{Cobordism inequalities}\label{sec:cobordism}
+
+\begin{theorem}\label{thm:cob}
+Let $\Sigma\subset[0,1]\times S^3$ be a smooth, compact, oriented, properly embedded surface with
+$\partial\Sigma=-(\{0\}\times L_0)\sqcup(\{1\}\times L_1)$. Let $k_i\subset L_i$ be components and $(D_i,p_i)$ based
+diagrams with $p_i\in k_i$. Assume
+\begin{itemize}
+\item[(H1)] every component of $\Sigma$ meets $L_0$, and
+\item[(H2)] $k_0$ and $k_1$ lie in the same component of $\Sigma$.
+\end{itemize}
+Then $\sct(D_1,p_1)\ge\sct(D_0,p_0)+\chi(\Sigma)$ and $\scp(D_1,p_1)\ge\scp(D_0,p_0)+\chi(\Sigma)$.
+\end{theorem}
+
+\begin{corollary}\label{cor:choices}
+$\sct(D,p)$ and $\scp(D,p)$ depend only on the oriented link and the component containing $p$; we write
+$\sct(L,k)$ and $\scp(L,k)$. For knots and a connected cobordism, $|\sct(K_1)-\sct(K_0)|\le-\chi(\Sigma)$, which is
+\cite[Lemma 6.10]{DLS}; and a crossing change changes $\sct(L,k)$ and $\scp(L,k)$ by at most $2$.
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{thm:cob} to product cobordisms in both directions. A crossing change is a saddle followed by the
+reverse of a saddle ($\chi=-2$), and every component of that cobordism meets both ends.
+\end{proof}
+
+Hypothesis (H1) cannot be dropped: for the birth of a split unknot, $U\to U\sqcup U$, the inequality fails by $2$.
+
+\subsection{Three lemmas}
+\begin{lemma}[planar based movies]\label{lem:A}
+Assume (H2). After $\Sigma$ is replaced by a surface with the same Euler characteristic, the same boundary and the same
+matching of components with boundary circles (so that (H1) and (H2) are unaffected), it is given by a movie of planar
+diagrams in $\mathbb{R}^2=S^2\smallsetminus\{\infty\}$, changing by Reidemeister moves, births, saddles, deaths and
+planar isotopies, from $(D_0,p_0)$ to $(D_1,p_1)$, with a basepoint carried from $p_0$ to $p_1$ such that no move happens
+in a small disk around the basepoint, the basepoint never lies on a crossing, no Morse critical point occurs on it, the
+circle through it never dies, and $\infty$ stays in that disk.
+\end{lemma}
+
+\begin{proof}[Sketch]
+By (H2) there is an embedded arc in $\Sigma$ from $(0,p_0)$ to $(1,p_1)$. It is homotopic rel endpoints, hence
+isotopic, to a monotone arc $t\mapsto(t,c(t))$, since double points of a generic homotopy of arcs in a
+$4$-manifold have negative expected dimension. Make $t|_\Sigma$ Morse and the projection generic by a $C^1$-small
+isotopy, which keeps the arc monotone and off the Morse points. The only remaining event at the basepoint is a strand
+passing over or under it; replace each by moves around the other side of $S^2$ \cite[proof of Prop.~3.4]{DLS}. This
+changes the surface by regluing a product piece. It keeps $\chi$, the boundary and the matching of components, but, as
+Dunfield, Lipshitz and Sch\"utz note, it may change the isotopy class of $\Sigma$; this is why the lemma replaces
+$\Sigma$ rather than isotoping it. Finally, put $\infty$ in a small disk that moves with the basepoint and that no other
+strand enters.
+
+The even complex, $X_p$ and the filtration do not refer to $\infty$; $\tau$ is defined by Rasmussen's rule, which does,
+but it does not depend on the position of $\infty$ (\S\ref{subsec:complexes}). Neither does the odd complex. Its
+ingredients are the circles of the resolutions, the arcs at the crossings with their arrows (obtained from the arrows
+at the crossings by local rotations), the maps for merges and splits \cite[\S1]{ORS13}, and the type of each face of the
+cube, which fixes the edge assignment. A face has type A or C according to whether its two composites anticommute or
+commute, which depends only on these data. The remaining faces are the ladybugs: a circle $Z$ and two arcs $A$, $B$
+whose endpoints alternate on $Z$. The arcs are disjoint, so they lie in the two different disks of $S^2\smallsetminus
+Z$. The two types are drawn in \cite[\S2]{SSS20}, after \cite[Fig.~2]{ORS13}, and both pictures follow this rule: let
+$\Delta$ be the disk containing $A$, orient $Z$ as $\partial\Delta$, and walk along $Z$ from the tail of $A$; the face
+has type X if the first endpoint of $B$ reached is its tail, and type Y if it is its head. The pictures show the outer
+arc running around the head of the inner one; every ladybug in the plane is of this kind after reversing both arcs if
+necessary. Reversing one arc exchanges X and Y \cite[proof of Lemma~2.3]{ORS13} and also reverses the outcome of the
+rule, so reversing both changes neither, and the rule gives the type of every ladybug. Using the other disk gives the
+same answer. That exchanges the roles of $A$ and $B$ and reverses the orientation of $Z$; if the tail of $B$ lies on the
+oriented arc of $Z$ from the tail to the head of $A$, then walking backwards from it reaches the tail of $A$ first, and
+otherwise the head. So the face types, and with them the odd complex and $f$, depend only on the diagram in the
+oriented sphere, and moving $\infty$ changes nothing. (Reflecting the sphere reverses the orientation of $Z$ and
+exchanges X and Y, as noted in \cite{SSS20}.)
+\end{proof}
+
+\begin{lemma}[maps]\label{lem:B}
+Each step of such a movie from $L$ to $L'$ induces:
+\begin{enumerate}[label=(\alph*)]
+\item the standard Bar-Natan map $\phi_D\colon D(L)\to D(L')$ (unit, counit, $m$, $\Delta$ for Morse moves; Bar-Natan's
+maps \cite{BN05,LS22} for Reidemeister moves), filtered of degree $\chi$ and commuting with $X_p$ exactly;
+\item the odd maps $\phi_C\colon C_o(L)\to C_o(L')$ of \cite[\S5]{SSS20}, of bidegree $(0,\chi)$, which preserve
+$C_o\cdot X$ and induce maps $\tilde\phi_C$ of the reduced odd complexes;
+\item a chain homotopy, homogeneous in $q$, between $f\circ(\tilde\phi_C\otimes\F_2)$ and $(\gr\tilde\phi_D\otimes\F_2)
+\circ f$ on the reduced complexes.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}[Sources]
+(a) is standard: $m$ and $\Delta$ are $A$-bimodule maps, units and counits act on other circles, and moves happen away
+from $p$. (b) and (c): the odd maps of \cite{SSS20} lift the maps on the even Burnside functors of \cite{LS14}, and
+``the induced map on the $\Z_2$ chain complex \dots{} agrees with the Khovanov map (up to chain homotopy)''
+\cite[Lemma 5.10]{SSS20}; for Reidemeister moves away from the basepoint they preserve the reduced subcomplex. The
+Khovanov map may be taken to be $\gr\phi_D\otimes\F_2$ because even Reidemeister maps of different constructions
+agree up to sign and homotopy by locality. $C\cdot X$ is a direct summand over $\Z$, complementary to the subcomplex
+on the augmentation kernel \cite{ORS13}, so the unreduced homotopy compresses to the reduced complexes.
+\end{proof}
+
+\begin{lemma}[the tracked class]\label{lem:C}
+Assume (H1) and let the movie be as in Lemma~\ref{lem:A}. Then $\phi_D[\tau(D_0,p_0)]=\pm[\tau(D_1,p_1)]$ in
+$H^0(\Dt(D_1))$.
+\end{lemma}
+
+\begin{proof}
+By the cobordism proposition of Lipshitz and Sarkar \cite[Prop.~3.5]{LS22}, the coefficient of the canonical
+generator of $o_1$ in the image of that of $o_0$ is a sum of units over the orientations of $\Sigma$ restricting to
+$o_0$ and $o_1$. Under (H1) an orientation of $\Sigma$ is determined by its restriction to $L_0$, so the sum has
+exactly one term, and at $h=1$ the coefficient is $\pm1$. Their basis $\{X,H-X\}$ needs $H$ inverted, but at $H=1$,
+$\{X,1-X\}$ is already a $\Z$-basis with structure constants $\pm1$. (For Reidemeister moves this also follows
+directly: the classes $[s_{o'}]$ are the joint eigenlines of the commuting idempotents $X_{q_c}$ at points outside the
+move, which a Reidemeister map preserves.) So $\phi_D[\tau_0]=\pm[s]$ with $s\in\{s_{o_1},s_{\bar o_1}\}$; since $\phi_D$
+commutes with $X_p$, $s$ carries $e_1$ at $p$, so $s=\tau_1$. Finally $\phi_D$ respects the splitting
+$D=X_pD\oplus(1-X_p)D$, and $H^0(\Dt)\to H^0(D)$ is injective.
+\end{proof}
+
+\subsection{Proof of Theorem~\ref{thm:cob}}
+\emph{Downward inequality.} Let $q=\sct(D_0,p_0)$ with witness $(z,\check a)$, take a movie as in
+Lemma~\ref{lem:A}, and put $z'=\tilde\phi_D(z)$, $\check a'=\tilde\phi_C(\check a)$. Then $z'$ is a cocycle in
+$F_{q+\chi}\Dt^0(D_1)$ with $[z']=\pm[\tau(D_1,p_1)]$ by Lemma~\ref{lem:C}; $\check a'$ is a cocycle in
+$\Ct^{0,q+\chi}(D_1)$; and, with $H$ the homotopy of Lemma~\ref{lem:B},
+$f(\tilde\phi_C\check a)-(\gr\tilde\phi_D)f(\check a)=\delta H\check a+H\delta\check a=\delta H\check a$. So the image
+of $z'$ in $\gr_{q+\chi}$ is $f(\check a')$ modulo coboundaries, and $q+\chi$ is completely reduced-full. It has the
+right parity because $\chi(\Sigma)\equiv|L_0|+|L_1|\pmod2$.
+
+\emph{Upward inequality.} Let $r_1=\scp(D_1,p_1)$ with witness $(\psi,\check a_1,\rho)$, and pull back:
+$\psi_0=\psi\circ\tilde\phi_D$ and $\check a_0=\check a_1\circ\tilde\phi_C$. Then $\psi_0$ vanishes on coboundaries and
+on $F_{r_1-\chi+2}$, and $\psi_0(\tau_0)=\pm1$ by Lemma~\ref{lem:C}. In degree $r_1-\chi$, $\psi_0|_{\gr}=\psi\circ g$
+with $g=\gr\tilde\phi_D\otimes\F_2$, and modulo $2$
+\[ \psi_0|_{\gr}-\check a_0\circ f^{-1}=\check a_1\circ f^{-1}\circ(\delta H+H\delta)\circ f^{-1}+(\rho\circ g)\circ\delta.\]
+The term with $\delta H$ vanishes because $\check a_1$ kills odd coboundaries, and the term with $H\delta$ has the
+allowed form. Hence $r_1-\chi$ is completely co-full for $(D_0,p_0)$. \qed
+
+\begin{remark}
+The mirror-defined number $-\sct(\overline L,\bar k)$ satisfies the opposite inequality (apply
+Theorem~\ref{thm:cob} to the mirror cobordism), but not the pull-back argument: a pulled-back functional need not
+vanish on the classes of the other orientations, because capping off a component identifies two orientations. This is
+why we work with $\scp$.
+\end{remark}
+
+\begin{remark}[inputs taken on trust]\label{rem:trust}
+The argument relies on three statements whose proofs in the sources are brief or sketched: (1) the two properties of
+the odd cobordism maps used in Lemma~\ref{lem:B}(b),(c), which \cite{SSS20} state with one-sentence proofs; (2) the
+cobordism proposition \cite[Prop.~3.5]{LS22}, whose proof is a sketch (the Reidemeister case is reproved above); and
+(3) for Section~\ref{sec:torus}, \cite[Thm.~2.1, Cor.~2.2]{Ren24} and the proof of \cite[Thm.~1.1]{Ren24} for $m=n$,
+with its one-sentence extension to characteristic $2$, and, for Proposition~\ref{prop:vanish}, the recursion
+$t_{n,n}\ge\min(A,B)$ and the bound (19) from the proof of \cite[Thm.~2.1]{Ren24} (see the proof of
+Proposition~\ref{prop:vanish}). That proof uses the elementary inequalities of \cite[Lemma~5.3]{Ren24}, a lemma whose
+proof Ren calls a sketch; we checked the ones used for $T(n,n)$, namely (16a), (16b), (16d) and (16f), by direct
+evaluation for all $n\le300$. Ren states Proposition~\ref{prop:vanish} as an easy consequence of his induction scheme
+\cite[proof of the proposition on $Sq^1$ for $T(n,n)_{p,q}$]{Ren25}, and his table of $\Kh(T(6,6))$ confirms the case
+$p=3$. Without Proposition~\ref{prop:vanish}, Lemma~\ref{lem:lifting} could not be applied when $R_\Z=s$ in
+Proposition~\ref{prop:torus}, and the method would only give $\sct\ge-2$.
+\end{remark}

@@ -1,0 +1,77 @@
+\section{Balanced torus links}\label{sec:torus}
+
+Let $T(n,n)$ be the positive torus link and $T=T(2p,2p)_{p,p}$ the link obtained by reversing $p$ of its components.
+Ren \cite[Thm.~1.1]{Ren24} computed $s(T)=1-2p$ over every field. The orientation shift is
+$\Kh^{h,q}(T)=\Kh^{h+2p^2,\,q+6p^2}(T(2p,2p))$, since reversing $p$ components makes the $2p^2$ crossings between the
+two groups negative.
+
+Ren uses the letter $q$ both for the quantum degree and for the smaller part of a partition $n=p+q$, $p\ge q>0$; we
+call quantum degrees $j$ when both occur. He puts $h_{\max}(T(n,n))=\lfloor n^2/2\rfloor$,
+$h_{\max}(T(n+1,n))=\lfloor n^2/2\rfloor+\lfloor n/2\rfloor$, $q_{n,n}(0)=n^2-2n$ and $q_{n,n}(h)=n^2+2\lceil
+h/2\rceil-2p$ for $2(p+1)(q-1)<h\le2pq$, and proves that $\Kh^{h,j}(T(n,n))=0$ for $j<q_{n,n}(h)$, that the Khovanov
+homology of $T(n,n)$ and of $T(n+1,n)$ vanishes above $h_{\max}$ \cite[Thm.~2.1]{Ren24}, and that
+$\Kh^{2pq,q_{n,n}(2pq)}(T(n,n))=\Z$ \cite[Cor.~2.2]{Ren24}. Let $t_{n,n}(h)$ be the smallest $j$ with
+$\Kh^{h,j}(T(n,n);\Z)\neq0$, or $+\infty$ if there is none (Ren's quantum infimum), let $t_{n,n-1}$ be the same for
+$T(n,n-1)$, and write $f[k](h)=f(h-k)$ and $f\{k\}(h)=f(h)+k$.
+
+\begin{proposition}\label{prop:vanish}
+For every $p\ge1$, $\Kh^{-1,*}(T;\Z)=0$. Hence, with $s=s(T)=1-2p$, $\Kh^{-1,s-1}(T;\F_2)=0$ and
+$\Kh_{\mathrm{red}}^{-1,s}(T;\F_2)=0$.
+\end{proposition}
+
+\begin{proof}
+By the orientation shift the claim is
+\[t_{2p,2p}(2p^2-1)=+\infty,\qquad\text{that is,}\qquad\Kh^{2p^2-1,*}(T(2p,2p);\Z)=0.\]
+Ren states this as an easy consequence of his induction scheme \cite[proof of the proposition on $Sq^1$ for
+$T(n,n)_{p,q}$]{Ren25}; we spell it out. For $p=1$, $\Kh^1(T(2,2))=0$. Let $p\ge2$ and $n=2p$, and assume the claim for
+smaller $p$. In the proof of \cite[Thm.~2.1]{Ren24}, a long exact sequence gives $t_{n,n}\ge\min(A,B)$ pointwise in $h$,
+with $A=t_{n-2,n-2}[2n-2]\{6n-8\}$ and $B=d^{\,n-2}_{n,n-1}\{1\}$, where $d^{\,i}_{n,n-1}$ is the quantum infimum for an
+intermediate diagram $D^{\,i}_{n,n-1}$ of his \S5. Ren bounds $B$ below by the minimum (19) of two families of terms:
+$t_{m,m-1}[\Sigma'(2i-2)]\{\Sigma'(6i-8)+n-1\}$ for $n-m=2r\ge0$, $m\ge2$, and
+$t_{m,m}[\Sigma'(2i-2)]\{\Sigma'(6i-8)+n-m\}$ for $n-m=2r>0$, where $\Sigma'$ is the sum over $i\in(m,n]$ with
+$i\equiv n\pmod2$. At $h=2p^2-1$ each of these functions is evaluated at $2s^2-1$ for some $1\le s\le p$:
+\begin{itemize}
+\item for $A$, $(2p^2-1)-(2n-2)=2(p-1)^2-1$;
+\item for the two families, $m=2(p-r)$ and $\Sigma'(2i-2)=2mr+2r^2$, so the argument is $2(p-r)^2-1$.
+\end{itemize}
+The terms $t_{2s,2s}(2s^2-1)$ with $s<p$, which occur in $A$ and in the second family, are $+\infty$ by induction. The
+terms $t_{2s,2s-1}(2s^2-1)$ of the first family are $+\infty$ because $2s^2-1>2s^2-s-1=h_{\max}(T(2s,2s-1))$, above
+which $\Kh(T(2s,2s-1))$ vanishes \cite[Thm.~2.1]{Ren24}. Hence $t_{2p,2p}(2p^2-1)=+\infty$, which after the shift is
+the claim. Mod $2$,
+$\Kh^{-1,s-1}(T;\F_2)=\Kh^{-1,s-1}(T;\Z)\otimes\F_2\oplus\operatorname{Tor}(\Kh^{0,s-1}(T;\Z),\F_2)=0$, since
+$\Kh^{0,s-1}(T;\Z)=\Z$ is \cite[Cor.~2.2]{Ren24} shifted. Over $\F_2$, $\Kh\cong\Kh_{\mathrm{red}}\otimes\F_2[X]/(X^2)$
+\cite{Shu14}, and in our normalization the reduced group in degree $(-1,s)$ is a summand of the unreduced group in
+degree $(-1,s-1)$.
+\end{proof}
+
+As a published check, Ren's table of $\Kh(T(6,6))$ has the whole column $h=17$ empty and $\Z$ at $(h,j)=(18,48)$:
+the case $p=3$.
+
+\begin{proposition}\label{prop:torus}
+For every basepoint, on any component, $\scp(T(2p,2p)_{p,p})\le 1-2p=s(T)$.
+\end{proposition}
+
+\begin{proof}
+Work first in the unreduced complex $D=D(T)$. The class $\tau$ is $s_o$ or $s_{\bar o}$; both orientations realize
+$T(2p,2p)_{p,p}$, and Ren's statements hold for ``any orientation that realizes $T(n,n)_{p,q}$''. The proof of
+\cite[Thm.~1.1]{Ren24} for $m=n$ shows that $[s_o]$ has filtration degree $q_{n,n}(2pq)$, which for $p=q$ is
+$6p^2-2p$, that is $s-1$ after the shift. Ren notes that the proof works over any field of characteristic $\neq2$ and,
+with Bar-Natan homology in place of Lee homology, in characteristic $2$; at $h=1$ our $D$ is Bar-Natan's theory, and
+in odd characteristic $X\mapsto2X-1$ is a filtered isomorphism to Lee's algebra rescaling canonical classes by
+units. Let $Q=D/F_{s+1}D$.
+\begin{enumerate}[label=(\arabic*)]
+\item $H^0(D/F_{s-1};\Z)=0$: its graded pieces have $H^0=\Kh^{0,q}(T;\Z)=0$ for $q<s-1$ \cite[Thm.~2.1]{Ren24}.
+\item $H^0(Q;\Z)\cong\Z$: it is a quotient of $\Kh^{0,s-1}(T;\Z)\cong\Z$ and is infinite, since $[\tau]\neq0$ in
+$H^0(Q;\Q)$.
+\item $[\tau]$ generates $H^0(Q;\Z)$: for every prime $\ell$ the image of $[\tau]$ in $H^0(Q;\F_\ell)$ is non-zero
+(its level over $\F_\ell$ is $s-1$), and $H^0(Q;\Z)\otimes\F_\ell\hookrightarrow H^0(Q;\F_\ell)$.
+\item By universal coefficients there is $\psi\colon D^0\to\Z$ vanishing on $B^0(D)$ and on $F_{s+1}D^0$ with
+$\psi(\tau)=\pm1$. Its restriction to $X_pD^0$ vanishes on $d(X_pD^{-1})$ and on $F_{s+1}D\cap X_pD=F_{s+2}\Dt$, so
+condition (i) holds at $r=s$ and $R_\Z(T)\le s$.
+\item If $R_\Z<s$ then $\scp\le R_\Z+2\le s$ by Lemma~\ref{lem:sandwich}. If $R_\Z=s$,
+Proposition~\ref{prop:vanish} and Lemma~\ref{lem:lifting} give $\scp=s$.\qedhere
+\end{enumerate}
+\end{proof}
+
+Our independent implementation (\S\ref{sec:independent}) computed $\scp(T(2,2)_{1,1})=-1$ and
+$\scp(T(4,4)_{2,2})=-3$ at every basepoint, so Proposition~\ref{prop:torus} holds with equality for $p=1,2$.

@@ -1,0 +1,2158 @@
+knot,crossings,s_Q,sc_K,minus_sc_mK,signs,unknotting_crossings,verdict
+K9n4,9,0,-2,0,+--+++---,-1 -2,neg: second 0 <= 0 ok (sharp)
+K10n13,10,-2,-2,0,+++-------,-5 -6,neg: second 0 <= 0 ok
+K10n3,10,0,-2,0,+--+----++,-1 -2 -6 -7,neg: second 0 <= 0 ok (sharp)
+K11n12,11,2,0,2,+--+--+++++,+6 +7,pos: first 0 >= 0 ok
+K11n138,11,0,0,2,+-----++++-,,no unknotting crossing in this diagram
+K11n19,11,-2,-4,-2,+--+++-----,,no unknotting crossing in this diagram
+K11n20,11,0,-2,0,+--+++-----,-1 -2,neg: second 0 <= 0 ok (sharp)
+K11n24,11,0,0,2,+++-----+++,,no unknotting crossing in this diagram
+K11n38,11,0,0,2,+++--++----,+5 +6,pos: first 0 >= 0 ok (sharp)
+K11n70,11,2,2,4,+++--++++--,,no unknotting crossing in this diagram
+K11n79,11,0,0,2,+++--++++--,,no unknotting crossing in this diagram
+K11n92,11,0,-2,0,+--+----+++,,no unknotting crossing in this diagram
+K11n96,11,0,0,2,+++--+++---,+5,pos: first 0 >= 0 ok (sharp)
+K12n10,12,0,-2,0,+--+--+++---,,no unknotting crossing in this diagram
+K12n118,12,0,-2,0,+++++-------,,no unknotting crossing in this diagram
+K12n119,12,2,2,4,+++--++++--+,,no unknotting crossing in this diagram
+K12n120,12,-4,-4,-2,+++---------,,no unknotting crossing in this diagram
+K12n124,12,0,-2,0,+++----+---+,-6,neg: second 0 <= 0 ok (sharp)
+K12n129,12,0,-2,0,+++--+-----+,-6,neg: second 0 <= 0 ok (sharp)
+K12n143,12,2,2,4,+---++++++-+,,no unknotting crossing in this diagram
+K12n198,12,0,0,2,+++--+--+--+,+11,pos: first 0 >= 0 ok (sharp)
+K12n199,12,-4,-4,-2,+++---------,,no unknotting crossing in this diagram
+K12n20,12,0,-2,0,+--+--++--+-,-1 -2,neg: second 0 <= 0 ok (sharp)
+K12n200,12,-2,-2,0,+++---------,,no unknotting crossing in this diagram
+K12n218,12,-2,-2,0,+++----++---,-11,neg: second 0 <= 0 ok
+K12n25,12,0,-2,0,+--+----++++,-6 -7,neg: second 0 <= 0 ok (sharp)
+K12n258,12,0,0,2,+++++------+,,no unknotting crossing in this diagram
+K12n260,12,-2,-2,0,+++---------,,no unknotting crossing in this diagram
+K12n265,12,0,0,2,+++----++--+,,no unknotting crossing in this diagram
+K12n273,12,2,2,4,+--++-+++++-,,no unknotting crossing in this diagram
+K12n282,12,-2,-2,0,+--+----++--,,no unknotting crossing in this diagram
+K12n310,12,2,0,2,+++++++-----,+1 +2,pos: first 0 >= 0 ok
+K12n314,12,0,-2,0,+--++--+-+--,,no unknotting crossing in this diagram
+K12n322,12,0,0,2,+++-+-++----,+6,pos: first 0 >= 0 ok (sharp)
+K12n336,12,-2,-4,-2,+----+++----,,no unknotting crossing in this diagram
+K12n346,12,2,0,2,+++++++-----,,no unknotting crossing in this diagram
+K12n351,12,0,0,2,+--+++----++,,no unknotting crossing in this diagram
+K12n352,12,0,0,2,+---++--++-+,+4,pos: first 0 >= 0 ok (sharp)
+K12n354,12,0,-2,0,+--+-+----++,,no unknotting crossing in this diagram
+K12n362,12,0,-2,0,+--+----+++-,-4,neg: second 0 <= 0 ok (sharp)
+K12n370,12,2,0,2,+++----+++++,+1 +2,pos: first 0 >= 0 ok
+K12n377,12,0,-2,0,+++--++-----,,no unknotting crossing in this diagram
+K12n403,12,-2,-4,-2,+------+--++,,no unknotting crossing in this diagram
+K12n41,12,0,-2,0,+--+++---++-,,no unknotting crossing in this diagram
+K12n423,12,0,-2,0,+----++-+--+,,no unknotting crossing in this diagram
+K12n438,12,2,2,4,+++-++--+++-,,no unknotting crossing in this diagram
+K12n442,12,0,0,2,+++-++--+++-,,no unknotting crossing in this diagram
+K12n449,12,0,0,2,+++-++----+-,,no unknotting crossing in this diagram
+K12n45,12,2,0,2,+--+++--++-+,,no unknotting crossing in this diagram
+K12n475,12,0,-2,0,+++++++-----,,no unknotting crossing in this diagram
+K12n483,12,0,0,2,+--++-+++-+-,+4 +6,pos: first 0 >= 0 ok (sharp)
+K12n499,12,-2,-2,0,+++------++-,-4 -5,neg: second 0 <= 0 ok
+K12n519,12,0,-2,0,+--++-----++,,no unknotting crossing in this diagram
+K12n523,12,-2,-2,0,+++---------,,no unknotting crossing in this diagram
+K12n54,12,-2,-4,-2,+--+------++,,no unknotting crossing in this diagram
+K12n549,12,4,2,4,++++-++-++-+,,no unknotting crossing in this diagram
+K12n630,12,0,0,2,+---++++-++-,,no unknotting crossing in this diagram
+K12n634,12,0,0,2,+---+--+-+++,,no unknotting crossing in this diagram
+K12n65,12,0,-2,0,+--+------++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K12n673,12,-2,-2,0,+++++-------,,no unknotting crossing in this diagram
+K12n7,12,0,-2,0,+--+++-++---,-1 -2,neg: second 0 <= 0 ok (sharp)
+K12n810,12,0,0,2,+++--+--+--+,,no unknotting crossing in this diagram
+K12n815,12,0,0,2,+--++++++---,,no unknotting crossing in this diagram
+K13n1001,13,2,2,4,+++---++--+++,,no unknotting crossing in this diagram
+K13n1002,13,0,0,2,+++--++++----,,no unknotting crossing in this diagram
+K13n1003,13,-4,-4,-2,+++----------,,no unknotting crossing in this diagram
+K13n1021,13,0,0,2,+++--++++----,,no unknotting crossing in this diagram
+K13n1034,13,0,0,2,+++-----+-+++,,no unknotting crossing in this diagram
+K13n1041,13,2,0,2,+++++-++--+--,,no unknotting crossing in this diagram
+K13n1107,13,-2,-4,-2,+--+++-------,,no unknotting crossing in this diagram
+K13n1128,13,0,-2,0,+----++++----,,no unknotting crossing in this diagram
+K13n113,13,0,-2,0,+--+++-----++,,no unknotting crossing in this diagram
+K13n1134,13,0,0,2,+---++++++---,,no unknotting crossing in this diagram
+K13n1223,13,0,0,2,+++------++-+,,no unknotting crossing in this diagram
+K13n1226,13,0,-2,0,+++--+++----+,,no unknotting crossing in this diagram
+K13n1237,13,4,4,6,+++--++++++--,,no unknotting crossing in this diagram
+K13n1238,13,2,2,4,+++--++++++--,,no unknotting crossing in this diagram
+K13n1269,13,0,0,2,+++----++++++,,no unknotting crossing in this diagram
+K13n1270,13,2,2,4,+++--++--++-+,,no unknotting crossing in this diagram
+K13n1276,13,0,0,2,+++--++--++--,+9,pos: first 0 >= 0 ok (sharp)
+K13n1279,13,0,-2,0,+++----++--+-,,no unknotting crossing in this diagram
+K13n1281,13,-2,-2,0,+++------+++-,,no unknotting crossing in this diagram
+K13n1296,13,0,0,2,+++--++--++--,+6,pos: first 0 >= 0 ok (sharp)
+K13n1297,13,4,4,6,+++--++++++--,,no unknotting crossing in this diagram
+K13n1298,13,2,2,4,+++--++++++--,,no unknotting crossing in this diagram
+K13n1307,13,-2,-2,0,+++--++-----+,,no unknotting crossing in this diagram
+K13n1330,13,0,-2,0,+++--+--++---,,no unknotting crossing in this diagram
+K13n1331,13,0,0,2,+++--++++++--,,no unknotting crossing in this diagram
+K13n1340,13,-2,-4,-2,+----+--+---+,,no unknotting crossing in this diagram
+K13n1345,13,-2,-4,-2,+--+++-------,,no unknotting crossing in this diagram
+K13n1354,13,0,0,2,+--++-+++---+,,no unknotting crossing in this diagram
+K13n1363,13,0,-2,0,+++++---++---,,no unknotting crossing in this diagram
+K13n1377,13,0,0,2,+++---++--+-+,,no unknotting crossing in this diagram
+K13n139,13,0,-2,0,+--+---++-++-,-12,neg: second 0 <= 0 ok (sharp)
+K13n140,13,4,2,4,+--+--+++++++,,no unknotting crossing in this diagram
+K13n1400,13,0,0,2,+--++-----+++,,no unknotting crossing in this diagram
+K13n141,13,2,0,2,+--+--+++++++,,no unknotting crossing in this diagram
+K13n1411,13,4,2,4,+++-+-+-+++++,,no unknotting crossing in this diagram
+K13n1435,13,-2,-2,0,+--+-++------,,no unknotting crossing in this diagram
+K13n1441,13,-2,-2,0,+--++-+------,,no unknotting crossing in this diagram
+K13n1469,13,0,0,2,+--+----+++++,,no unknotting crossing in this diagram
+K13n1488,13,2,0,2,+++++++-++---,+1 +2,pos: first 0 >= 0 ok
+K13n1495,13,2,2,4,++++--+-++++-,,no unknotting crossing in this diagram
+K13n1501,13,2,2,4,++++--+++--++,,no unknotting crossing in this diagram
+K13n1508,13,2,0,2,+--+-++-+++-+,,no unknotting crossing in this diagram
+K13n1526,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n1541,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n1545,13,-2,-4,-2,+--+--++-----,,no unknotting crossing in this diagram
+K13n1550,13,0,0,2,+--+++--+++--,,no unknotting crossing in this diagram
+K13n1576,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n158,13,0,-2,0,+--+++-------,,no unknotting crossing in this diagram
+K13n1588,13,0,-2,0,++++--+----++,,no unknotting crossing in this diagram
+K13n1589,13,2,0,2,++++--+----++,+1 +2,pos: first 0 >= 0 ok
+K13n159,13,2,0,2,+--+--++--+++,+12,pos: first 0 >= 0 ok
+K13n1617,13,-2,-4,-2,+--+------++-,,no unknotting crossing in this diagram
+K13n1618,13,0,-2,0,+--+--++++---,,no unknotting crossing in this diagram
+K13n1621,13,0,-2,0,+--+----+++++,,no unknotting crossing in this diagram
+K13n1629,13,0,-2,0,+--+----++--+,-5 -6,neg: second 0 <= 0 ok (sharp)
+K13n1639,13,-2,-2,0,+++--+++-----,,no unknotting crossing in this diagram
+K13n1646,13,0,-2,0,+++------++++,,no unknotting crossing in this diagram
+K13n1647,13,-2,-2,0,+++-----+----,-6,neg: second 0 <= 0 ok
+K13n1651,13,0,0,2,+-------+++++,,no unknotting crossing in this diagram
+K13n1687,13,0,-2,0,++++--+---+--,,no unknotting crossing in this diagram
+K13n1694,13,0,0,2,++++-+--+--+-,,no unknotting crossing in this diagram
+K13n1708,13,0,-2,0,+++----+--+++,-8 -9,neg: second 0 <= 0 ok (sharp)
+K13n1720,13,0,-2,0,+++----+++---,,no unknotting crossing in this diagram
+K13n173,13,0,-2,0,+--+++-----++,,no unknotting crossing in this diagram
+K13n1732,13,4,2,4,+++++++++---+,,no unknotting crossing in this diagram
+K13n1736,13,0,0,2,+++-------+++,,no unknotting crossing in this diagram
+K13n1739,13,2,0,2,+++--++--+++-,,no unknotting crossing in this diagram
+K13n1746,13,0,-2,0,+++----+----+,,no unknotting crossing in this diagram
+K13n1760,13,2,2,4,+++++----+-++,,no unknotting crossing in this diagram
+K13n1777,13,0,-2,0,+++------++--,,no unknotting crossing in this diagram
+K13n1780,13,0,-2,0,++++--+---+--,,no unknotting crossing in this diagram
+K13n1785,13,2,0,2,+++-++-+++---,+1 +2,pos: first 0 >= 0 ok
+K13n1799,13,2,0,2,+++++++------,,no unknotting crossing in this diagram
+K13n1816,13,0,-2,0,+----+-+--++-,,no unknotting crossing in this diagram
+K13n182,13,0,-2,0,+--+++-----++,,no unknotting crossing in this diagram
+K13n1833,13,-2,-2,0,+----++---+-+,-4 -11,neg: second 0 <= 0 ok
+K13n1840,13,2,0,2,+--+-++-+++-+,+5,pos: first 0 >= 0 ok
+K13n1861,13,0,-2,0,+---+---+++++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K13n1868,13,0,-2,0,+--+--++--+--,,no unknotting crossing in this diagram
+K13n1870,13,2,2,4,+---++++++-++,,no unknotting crossing in this diagram
+K13n1872,13,2,0,2,+--+-+++--+++,+3,pos: first 0 >= 0 ok
+K13n1873,13,0,0,2,+---++++---++,+4,pos: first 0 >= 0 ok (sharp)
+K13n1885,13,0,0,2,+---++--++-++,+11,pos: first 0 >= 0 ok (sharp)
+K13n1899,13,0,0,2,+----++---+++,,no unknotting crossing in this diagram
+K13n1915,13,-2,-2,0,+++++----+---,,no unknotting crossing in this diagram
+K13n192,13,-4,-6,-4,+--+++-------,,no unknotting crossing in this diagram
+K13n1923,13,0,-2,0,+++----++----,,no unknotting crossing in this diagram
+K13n1926,13,4,2,4,+++-++-++-+++,,no unknotting crossing in this diagram
+K13n193,13,-2,-4,-2,+--+++-------,,no unknotting crossing in this diagram
+K13n194,13,-2,-4,-2,+--+++-------,,no unknotting crossing in this diagram
+K13n1944,13,0,0,2,+++-++----+++,,no unknotting crossing in this diagram
+K13n1953,13,0,0,2,+++++++--+---,,no unknotting crossing in this diagram
+K13n1958,13,0,-2,0,+++-------++-,-3,neg: second 0 <= 0 ok (sharp)
+K13n1964,13,2,0,2,+++++++++----,+1 +2,pos: first 0 >= 0 ok
+K13n2002,13,-2,-4,-2,+--+--++-----,,no unknotting crossing in this diagram
+K13n2003,13,2,0,2,+--+++++--++-,,no unknotting crossing in this diagram
+K13n201,13,0,-2,0,+--+++-------,-1 -2,neg: second 0 <= 0 ok (sharp)
+K13n2014,13,0,-2,0,+---++-+--++-,,no unknotting crossing in this diagram
+K13n2032,13,0,0,2,+++--++++----,+8,pos: first 0 >= 0 ok (sharp)
+K13n2067,13,0,-2,0,+--+++++-----,-1 -2,neg: second 0 <= 0 ok (sharp)
+K13n2073,13,0,-2,0,+---++----+-+,-1 -2 -8 -9,neg: second 0 <= 0 ok (sharp)
+K13n2078,13,0,0,2,+---++++++---,,no unknotting crossing in this diagram
+K13n2093,13,0,0,2,+---++++++---,,no unknotting crossing in this diagram
+K13n210,13,2,0,2,+--+--+++++++,,no unknotting crossing in this diagram
+K13n2104,13,2,2,4,+++-++----+++,,no unknotting crossing in this diagram
+K13n2117,13,2,0,2,+++-++---++--,,no unknotting crossing in this diagram
+K13n2126,13,-4,-4,-2,+++----------,,no unknotting crossing in this diagram
+K13n2134,13,2,0,2,+++++++------,,no unknotting crossing in this diagram
+K13n2137,13,-2,-2,0,+++----+--+-+,-8,neg: second 0 <= 0 ok
+K13n2148,13,0,0,2,+++-++-++----,,no unknotting crossing in this diagram
+K13n215,13,0,-2,0,+--+--++--++-,,no unknotting crossing in this diagram
+K13n2156,13,0,0,2,+++++----+---,,no unknotting crossing in this diagram
+K13n2157,13,2,2,4,+++++----+++-,,no unknotting crossing in this diagram
+K13n2182,13,0,0,2,+---++++++---,,no unknotting crossing in this diagram
+K13n2206,13,0,0,2,+++++----+--+,+4,pos: first 0 >= 0 ok (sharp)
+K13n2210,13,0,0,2,+---++++++---,,no unknotting crossing in this diagram
+K13n2212,13,0,0,2,+---++++++---,,no unknotting crossing in this diagram
+K13n2222,13,0,0,2,+----++---+++,,no unknotting crossing in this diagram
+K13n2230,13,-2,-2,0,+-------++--+,,no unknotting crossing in this diagram
+K13n2233,13,0,0,2,+--+++++----+,,no unknotting crossing in this diagram
+K13n2237,13,0,-2,0,+--++---++---,-12,neg: second 0 <= 0 ok (sharp)
+K13n2239,13,2,2,4,+-----+++++++,,no unknotting crossing in this diagram
+K13n2240,13,0,0,2,+-----+++++++,,no unknotting crossing in this diagram
+K13n2272,13,-2,-4,-2,+---------+++,,no unknotting crossing in this diagram
+K13n2276,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n2280,13,2,0,2,+--++-+++--++,,no unknotting crossing in this diagram
+K13n2283,13,0,-2,0,+-------+++++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K13n2286,13,0,0,2,+--++---+++++,,no unknotting crossing in this diagram
+K13n2288,13,2,2,4,+++-++--+++-+,,no unknotting crossing in this diagram
+K13n2305,13,-2,-4,-2,+++--------++,,no unknotting crossing in this diagram
+K13n2337,13,0,0,2,+--++---+++-+,+4 +9,pos: first 0 >= 0 ok (sharp)
+K13n2338,13,0,0,2,+--++-++-++--,+6 +7,pos: first 0 >= 0 ok (sharp)
+K13n2415,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n2422,13,2,2,4,+---++++++++-,,no unknotting crossing in this diagram
+K13n2443,13,4,2,4,+++++++--+++-,,no unknotting crossing in this diagram
+K13n2458,13,2,0,2,+++-++-++---+,,no unknotting crossing in this diagram
+K13n2462,13,2,2,4,+++--++++++--,,no unknotting crossing in this diagram
+K13n2475,13,0,0,2,+--++++---+++,,no unknotting crossing in this diagram
+K13n2485,13,0,-2,0,+---++++-----,,no unknotting crossing in this diagram
+K13n250,13,-2,-2,0,+++---++-----,-8 -9,neg: second 0 <= 0 ok
+K13n2526,13,2,2,4,+---++++++++-,,no unknotting crossing in this diagram
+K13n2532,13,2,2,4,+---++++++++-,,no unknotting crossing in this diagram
+K13n2533,13,0,0,2,+---+++++--+-,,no unknotting crossing in this diagram
+K13n2538,13,0,0,2,+--++++--++--,+6,pos: first 0 >= 0 ok (sharp)
+K13n2557,13,2,2,4,+++-++-++++--,,no unknotting crossing in this diagram
+K13n2559,13,0,0,2,+++-++-++++--,,no unknotting crossing in this diagram
+K13n2565,13,4,4,6,+---++++++++-,,no unknotting crossing in this diagram
+K13n2566,13,2,2,4,+---++++++++-,,no unknotting crossing in this diagram
+K13n2599,13,0,0,2,+++++------++,,no unknotting crossing in this diagram
+K13n2618,13,-2,-2,0,+-----++++---,-5,neg: second 0 <= 0 ok
+K13n2621,13,2,2,4,+---++++++++-,,no unknotting crossing in this diagram
+K13n2622,13,-2,-2,0,+---+++++----,,no unknotting crossing in this diagram
+K13n2625,13,0,0,2,+---++++++++-,,no unknotting crossing in this diagram
+K13n2632,13,0,0,2,+-----++++++-,,no unknotting crossing in this diagram
+K13n2635,13,-2,-2,0,+--++-----+++,-6 -9,neg: second 0 <= 0 ok
+K13n2638,13,0,0,2,+++------++-+,,no unknotting crossing in this diagram
+K13n2640,13,0,0,2,+++++------+-,,no unknotting crossing in this diagram
+K13n2651,13,0,0,2,+---++++--++-,,no unknotting crossing in this diagram
+K13n2681,13,-2,-4,-2,+------+---++,,no unknotting crossing in this diagram
+K13n2683,13,0,0,2,+---+++++----,,no unknotting crossing in this diagram
+K13n2685,13,-4,-4,-2,+-----+++----,,no unknotting crossing in this diagram
+K13n269,13,2,2,4,+++-----+++++,,no unknotting crossing in this diagram
+K13n2719,13,-2,-2,0,+----+++-----,,no unknotting crossing in this diagram
+K13n273,13,0,0,2,+++-----+++++,,no unknotting crossing in this diagram
+K13n2733,13,2,2,4,+++--++--+++-,,no unknotting crossing in this diagram
+K13n2734,13,0,0,2,+++--++--++--,,no unknotting crossing in this diagram
+K13n2740,13,2,2,4,+--++++---+++,,no unknotting crossing in this diagram
+K13n2778,13,0,0,2,+--++++-----+,,no unknotting crossing in this diagram
+K13n2783,13,0,0,2,+++--++---++-,+5,pos: first 0 >= 0 ok (sharp)
+K13n2784,13,-2,-2,0,+++--++------,,no unknotting crossing in this diagram
+K13n2800,13,-2,-2,0,+--++-------+,,no unknotting crossing in this diagram
+K13n2815,13,0,0,2,+--++----++++,+9,pos: first 0 >= 0 ok (sharp)
+K13n2881,13,4,2,4,+++++++++----,,no unknotting crossing in this diagram
+K13n2922,13,-2,-4,-2,+--+------+++,,no unknotting crossing in this diagram
+K13n2923,13,2,0,2,+++++--++-+--,,no unknotting crossing in this diagram
+K13n2938,13,0,0,2,+------++-+++,,no unknotting crossing in this diagram
+K13n2995,13,-2,-2,0,+++++------+-,,no unknotting crossing in this diagram
+K13n3023,13,2,0,2,+++--++++---+,,no unknotting crossing in this diagram
+K13n3041,13,0,0,2,+-------+++++,+12,pos: first 0 >= 0 ok (sharp)
+K13n309,13,0,-2,0,+++++---++---,,no unknotting crossing in this diagram
+K13n3098,13,0,0,2,+++-++-+++---,+7,pos: first 0 >= 0 ok (sharp)
+K13n312,13,4,2,4,++++++++++---,,no unknotting crossing in this diagram
+K13n3149,13,-2,-2,0,+-----++++---,,no unknotting crossing in this diagram
+K13n318,13,0,0,2,+++--++--++--,,no unknotting crossing in this diagram
+K13n3183,13,0,0,2,+---++--++++-,+5,pos: first 0 >= 0 ok (sharp)
+K13n322,13,0,0,2,+++++----++--,,no unknotting crossing in this diagram
+K13n3232,13,0,0,2,+---++--++++-,,no unknotting crossing in this diagram
+K13n3234,13,0,0,2,+++++-----++-,+4,pos: first 0 >= 0 ok (sharp)
+K13n3238,13,-2,-2,0,+-------+++--,,no unknotting crossing in this diagram
+K13n3257,13,2,2,4,+--++--++-+++,,no unknotting crossing in this diagram
+K13n326,13,0,0,2,+++-----++++-,,no unknotting crossing in this diagram
+K13n3265,13,0,0,2,+++------++++,,no unknotting crossing in this diagram
+K13n3285,13,0,0,2,+---++-+++-+-,+4 +5,pos: first 0 >= 0 ok (sharp)
+K13n3297,13,2,2,4,+--++++++---+,,no unknotting crossing in this diagram
+K13n33,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n3301,13,0,0,2,+--++++-----+,,no unknotting crossing in this diagram
+K13n3315,13,-2,-2,0,+------+++---,,no unknotting crossing in this diagram
+K13n3343,13,0,0,2,+--++++-----+,,no unknotting crossing in this diagram
+K13n3371,13,0,0,2,+--+++++++--+,,no unknotting crossing in this diagram
+K13n339,13,2,2,4,+++----++-+++,,no unknotting crossing in this diagram
+K13n3393,13,-2,-4,-2,+++-----++---,,no unknotting crossing in this diagram
+K13n3413,13,0,0,2,+---++++---++,,no unknotting crossing in this diagram
+K13n3421,13,0,0,2,+---++++-++--,,no unknotting crossing in this diagram
+K13n3477,13,0,0,2,+++++--+----+,,no unknotting crossing in this diagram
+K13n348,13,0,0,2,+++----++--++,,no unknotting crossing in this diagram
+K13n3501,13,2,2,4,+-----++++++-,,no unknotting crossing in this diagram
+K13n3503,13,0,0,2,+-----++++++-,,no unknotting crossing in this diagram
+K13n3518,13,2,2,4,+-----++++++-,,no unknotting crossing in this diagram
+K13n3524,13,0,0,2,+-----++--+++,,no unknotting crossing in this diagram
+K13n3529,13,0,-2,0,+++------++-+,,no unknotting crossing in this diagram
+K13n3541,13,0,0,2,+---++++--++-,,no unknotting crossing in this diagram
+K13n3547,13,0,0,2,+--++++------,,no unknotting crossing in this diagram
+K13n3554,13,0,0,2,+---++--++++-,,no unknotting crossing in this diagram
+K13n3555,13,0,0,2,+++++------++,+12,pos: first 0 >= 0 ok (sharp)
+K13n3580,13,0,0,2,+++--++++--++,+11 +12,pos: first 0 >= 0 ok (sharp)
+K13n3661,13,-2,-2,0,+++-----++---,,no unknotting crossing in this diagram
+K13n3663,13,0,0,2,+++--++-++---,,no unknotting crossing in this diagram
+K13n3674,13,-2,-2,0,++++--++-----,-12,neg: second 0 <= 0 ok
+K13n3751,13,0,0,2,+++---++++---,+6,pos: first 0 >= 0 ok (sharp)
+K13n3764,13,-2,-2,0,+++--++-----+,,no unknotting crossing in this diagram
+K13n3768,13,0,0,2,+++--++----++,+6,pos: first 0 >= 0 ok (sharp)
+K13n3782,13,-2,-2,0,+++---+++----,,no unknotting crossing in this diagram
+K13n3811,13,2,2,4,+++---++++++-,,no unknotting crossing in this diagram
+K13n3843,13,-2,-2,0,+++--++-----+,,no unknotting crossing in this diagram
+K13n3844,13,0,0,2,+++-----++++-,+11,pos: first 0 >= 0 ok (sharp)
+K13n3853,13,2,2,4,+++--++++--++,,no unknotting crossing in this diagram
+K13n3855,13,0,0,2,+++--++----++,+11,pos: first 0 >= 0 ok (sharp)
+K13n3857,13,-2,-2,0,+++-----+++--,,no unknotting crossing in this diagram
+K13n3886,13,0,0,2,+++-----++++-,,no unknotting crossing in this diagram
+K13n3950,13,0,0,2,+++---+-+--++,,no unknotting crossing in this diagram
+K13n396,13,2,0,2,+++++----++-+,,no unknotting crossing in this diagram
+K13n397,13,-2,-2,0,+++--++------,,no unknotting crossing in this diagram
+K13n3975,13,0,0,2,+++++---+-+--,,no unknotting crossing in this diagram
+K13n3982,13,0,0,2,++--+---+-+++,,no unknotting crossing in this diagram
+K13n4,13,0,-2,0,+--+++-----++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K13n4004,13,0,0,2,+++----++-++-,+8,pos: first 0 >= 0 ok (sharp)
+K13n4010,13,0,-2,0,+++++++------,,no unknotting crossing in this diagram
+K13n4028,13,0,0,2,+-++--++--++-,,no unknotting crossing in this diagram
+K13n4036,13,0,0,2,++--+-++++---,,no unknotting crossing in this diagram
+K13n4058,13,0,0,2,+--++----++++,,no unknotting crossing in this diagram
+K13n4079,13,0,0,2,++--++--+--++,,no unknotting crossing in this diagram
+K13n413,13,2,2,4,+++----++++-+,,no unknotting crossing in this diagram
+K13n414,13,0,0,2,+++----++++-+,,no unknotting crossing in this diagram
+K13n4142,13,0,-2,0,+----++-+++--,,no unknotting crossing in this diagram
+K13n420,13,0,0,2,+++--++----++,,no unknotting crossing in this diagram
+K13n4258,13,0,0,2,+----+++--+++,,no unknotting crossing in this diagram
+K13n4317,13,0,0,2,+--+++--++--+,,no unknotting crossing in this diagram
+K13n4379,13,-2,-2,0,+----+++-----,,no unknotting crossing in this diagram
+K13n4396,13,0,0,2,+----+++++--+,,no unknotting crossing in this diagram
+K13n446,13,0,0,2,+++----++---+,,no unknotting crossing in this diagram
+K13n4479,13,0,-2,0,+++----+++---,-12,neg: second 0 <= 0 ok (sharp)
+K13n4539,13,2,0,2,+++++----++++,,no unknotting crossing in this diagram
+K13n4558,13,0,-2,0,+++--++++----,,no unknotting crossing in this diagram
+K13n4575,13,0,0,2,+----+--+++++,+8 +9,pos: first 0 >= 0 ok (sharp)
+K13n4595,13,0,0,2,+++++++--+---,,no unknotting crossing in this diagram
+K13n462,13,0,-2,0,+++--+------+,-6,neg: second 0 <= 0 ok (sharp)
+K13n467,13,0,-2,0,+++++++------,,no unknotting crossing in this diagram
+K13n468,13,-2,-2,0,+++--++------,,no unknotting crossing in this diagram
+K13n472,13,-2,-2,0,+++----+++---,-6,neg: second 0 <= 0 ok
+K13n4802,13,-2,-2,0,+--+++-------,,no unknotting crossing in this diagram
+K13n490,13,0,-2,0,+++----++----,-6,neg: second 0 <= 0 ok (sharp)
+K13n4968,13,0,-2,0,+-----+++++--,,no unknotting crossing in this diagram
+K13n500,13,-4,-4,-2,+++----------,,no unknotting crossing in this diagram
+K13n509,13,0,-2,0,+++++-----++-,,no unknotting crossing in this diagram
+K13n510,13,0,0,2,+++-----++++-,,no unknotting crossing in this diagram
+K13n517,13,2,2,4,+++----+++++-,,no unknotting crossing in this diagram
+K13n524,13,0,0,2,+++----++--++,,no unknotting crossing in this diagram
+K13n543,13,0,0,2,+++--++-++---,,no unknotting crossing in this diagram
+K13n547,13,0,0,2,+++++---++---,,no unknotting crossing in this diagram
+K13n554,13,-2,-2,0,+++--+-----++,-6,neg: second 0 <= 0 ok
+K13n560,13,0,0,2,+---++++---++,,no unknotting crossing in this diagram
+K13n567,13,0,0,2,+-------+++++,,no unknotting crossing in this diagram
+K13n571,13,-2,-2,0,+---++++-----,,no unknotting crossing in this diagram
+K13n574,13,0,0,2,+-------+++++,,no unknotting crossing in this diagram
+K13n586,13,0,0,2,+++-------+++,,no unknotting crossing in this diagram
+K13n60,13,-2,-4,-2,+--+------++-,,no unknotting crossing in this diagram
+K13n61,13,4,2,4,+--+--+++++++,,no unknotting crossing in this diagram
+K13n628,13,0,0,2,++++++----+--,,no unknotting crossing in this diagram
+K13n7,13,0,-2,0,+--+--+----++,-9 -10,neg: second 0 <= 0 ok (sharp)
+K13n700,13,0,0,2,+++-------+++,,no unknotting crossing in this diagram
+K13n715,13,0,0,2,+++---++++---,,no unknotting crossing in this diagram
+K13n780,13,0,0,2,+++------++-+,,no unknotting crossing in this diagram
+K13n789,13,-2,-2,0,+++---++-----,-12,neg: second 0 <= 0 ok
+K13n790,13,0,0,2,+++----++---+,+12,pos: first 0 >= 0 ok (sharp)
+K13n821,13,2,2,4,+++--++++--++,,no unknotting crossing in this diagram
+K13n827,13,0,0,2,+++--+----+++,,no unknotting crossing in this diagram
+K13n83,13,0,-2,0,+--+++++-----,,no unknotting crossing in this diagram
+K13n857,13,2,2,4,+++---++--+++,,no unknotting crossing in this diagram
+K13n90,13,-2,-4,-2,+--+++-------,,no unknotting crossing in this diagram
+K13n901,13,0,-2,0,+++--+------+,,no unknotting crossing in this diagram
+K13n911,13,0,0,2,+++--++++----,,no unknotting crossing in this diagram
+K13n912,13,2,2,4,+++--++++----,,no unknotting crossing in this diagram
+K13n93,13,2,0,2,+--+++-++++--,,no unknotting crossing in this diagram
+K13n948,13,0,-2,0,+++------++--,,no unknotting crossing in this diagram
+K13n975,13,0,-2,0,+++++--------,,no unknotting crossing in this diagram
+K13n985,13,0,0,2,+++++-----++-,,no unknotting crossing in this diagram
+K13n99,13,2,0,2,+--+++++++---,,no unknotting crossing in this diagram
+K14n10001,14,0,-2,0,+--+++++++----,,no unknotting crossing in this diagram
+K14n10005,14,0,0,2,+--++---+--+++,+8,pos: first 0 >= 0 ok (sharp)
+K14n10035,14,-2,-4,-2,+-------++--+-,,no unknotting crossing in this diagram
+K14n10053,14,2,0,2,+--++-+++++---,,no unknotting crossing in this diagram
+K14n10059,14,0,-2,0,+----+---+++++,,no unknotting crossing in this diagram
+K14n10061,14,0,0,2,+----+++---+++,,no unknotting crossing in this diagram
+K14n10070,14,0,-2,0,+----+++-++---,,no unknotting crossing in this diagram
+K14n10075,14,0,0,2,+--++-+++++---,+8,pos: first 0 >= 0 ok (sharp)
+K14n10081,14,0,-2,0,+--++---+--+++,,no unknotting crossing in this diagram
+K14n10083,14,0,0,2,+-----++++++-+,,no unknotting crossing in this diagram
+K14n1009,14,-2,-4,-2,+--+++-----++-,,no unknotting crossing in this diagram
+K14n10093,14,2,2,4,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n101,14,2,0,2,+--+--+++--+++,+6 +7,pos: first 0 >= 0 ok
+K14n1010,14,2,0,2,+--+++---++++-,,no unknotting crossing in this diagram
+K14n10103,14,0,-2,0,+-----++--++++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n10108,14,-2,-2,0,+----+-----+++,,no unknotting crossing in this diagram
+K14n1011,14,0,-2,0,+--+++-----++-,,no unknotting crossing in this diagram
+K14n10116,14,0,0,2,+--++++++-+---,,no unknotting crossing in this diagram
+K14n10131,14,2,2,4,+--++-++--++++,,no unknotting crossing in this diagram
+K14n10133,14,0,0,2,+--++-++--++++,,no unknotting crossing in this diagram
+K14n10140,14,0,-2,0,+-----++--++++,-3 -4,neg: second 0 <= 0 ok (sharp)
+K14n10158,14,-4,-6,-4,+----+++------,,no unknotting crossing in this diagram
+K14n10159,14,2,2,4,+--++-+++++---,,no unknotting crossing in this diagram
+K14n10164,14,-2,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n10185,14,-2,-2,0,+-----++---+++,,no unknotting crossing in this diagram
+K14n10186,14,0,0,2,+-----++++-+++,,no unknotting crossing in this diagram
+K14n10190,14,2,0,2,+--+++++---+++,,no unknotting crossing in this diagram
+K14n10198,14,-2,-4,-2,+----+++------,,no unknotting crossing in this diagram
+K14n1020,14,0,-2,0,+--+++----++-+,,no unknotting crossing in this diagram
+K14n1021,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n10210,14,0,0,2,+--++-+++++---,+6 +7,pos: first 0 >= 0 ok (sharp)
+K14n1022,14,4,2,4,+--+++--++++-+,,no unknotting crossing in this diagram
+K14n10225,14,0,0,2,+++-++----+-++,,no unknotting crossing in this diagram
+K14n10226,14,0,0,2,+++-++--+++---,,no unknotting crossing in this diagram
+K14n1023,14,2,0,2,+--+++--++++-+,,no unknotting crossing in this diagram
+K14n1025,14,0,-2,0,+--+++---++++-,,no unknotting crossing in this diagram
+K14n10260,14,2,2,4,+++-+-++++----,,no unknotting crossing in this diagram
+K14n10270,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n10272,14,-2,-4,-2,++++--+-------,,no unknotting crossing in this diagram
+K14n10326,14,0,-2,0,+++-----++-++-,,no unknotting crossing in this diagram
+K14n10331,14,0,0,2,+++--+++-----+,,no unknotting crossing in this diagram
+K14n10359,14,4,2,4,+++--++++--+++,,no unknotting crossing in this diagram
+K14n10391,14,2,2,4,+++-++-++-+--+,,no unknotting crossing in this diagram
+K14n10407,14,-2,-4,-2,+--++--+-+----,,no unknotting crossing in this diagram
+K14n10410,14,0,0,2,+--+++----++++,,no unknotting crossing in this diagram
+K14n10411,14,0,0,2,+--+--+--+-+++,+9,pos: first 0 >= 0 ok (sharp)
+K14n10421,14,0,-2,0,+--+---+-+-++-,,no unknotting crossing in this diagram
+K14n1043,14,2,0,2,+--+++--++---+,,no unknotting crossing in this diagram
+K14n10431,14,0,0,2,+------++++++-,,no unknotting crossing in this diagram
+K14n10439,14,0,0,2,+--++++--++--+,,no unknotting crossing in this diagram
+K14n10441,14,0,0,2,+--+--+--+-+++,,no unknotting crossing in this diagram
+K14n10449,14,0,-2,0,+--++-----+-++,,no unknotting crossing in this diagram
+K14n10459,14,2,2,4,+--++-+++++-++,,no unknotting crossing in this diagram
+K14n10460,14,-2,-2,0,+--++----++---,-6 -7,neg: second 0 <= 0 ok
+K14n10464,14,0,0,2,+--++-+++++---,+9,pos: first 0 >= 0 ok (sharp)
+K14n10506,14,-2,-2,0,+--++-++--+---,,no unknotting crossing in this diagram
+K14n10509,14,0,0,2,+--+-+++---++-,,no unknotting crossing in this diagram
+K14n10511,14,-2,-4,-2,+--+++-------+,,no unknotting crossing in this diagram
+K14n1055,14,0,-2,0,+--+++--++---+,,no unknotting crossing in this diagram
+K14n1062,14,0,-2,0,+--+++----++-+,,no unknotting crossing in this diagram
+K14n10695,14,2,0,2,+--+++++++---+,,no unknotting crossing in this diagram
+K14n10700,14,-2,-4,-2,+------++----+,,no unknotting crossing in this diagram
+K14n10707,14,-2,-4,-2,+------+--++--,,no unknotting crossing in this diagram
+K14n10719,14,0,0,2,+--++++-+++---,,no unknotting crossing in this diagram
+K14n10730,14,0,-2,0,+----+----++++,,no unknotting crossing in this diagram
+K14n10733,14,0,-2,0,+--+---+++-+--,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n10739,14,2,2,4,+--++++----+++,,no unknotting crossing in this diagram
+K14n10750,14,0,0,2,+---++++-----+,,no unknotting crossing in this diagram
+K14n10755,14,-2,-4,-2,+--+-+------++,,no unknotting crossing in this diagram
+K14n10756,14,0,0,2,+---++--++++-+,,no unknotting crossing in this diagram
+K14n10758,14,0,-2,0,+--+-+------++,,no unknotting crossing in this diagram
+K14n10769,14,0,-2,0,+--++-----+-++,-7,neg: second 0 <= 0 ok (sharp)
+K14n10778,14,2,2,4,+--++-+++-+-++,,no unknotting crossing in this diagram
+K14n1078,14,0,-2,0,+--+++--++----,,no unknotting crossing in this diagram
+K14n10782,14,0,0,2,+---++--++++-+,+4,pos: first 0 >= 0 ok (sharp)
+K14n10789,14,-2,-4,-2,+--+----++--+-,,no unknotting crossing in this diagram
+K14n1079,14,0,-2,0,+--+--++++--+-,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n10801,14,0,0,2,+--+++----+++-,,no unknotting crossing in this diagram
+K14n10805,14,-2,-4,-2,+----++++-----,,no unknotting crossing in this diagram
+K14n10806,14,0,0,2,+--++-++-++---,,no unknotting crossing in this diagram
+K14n10811,14,-2,-2,0,+--+--+--+++--,,no unknotting crossing in this diagram
+K14n10812,14,0,0,2,+--+--+--+++++,+6,pos: first 0 >= 0 ok (sharp)
+K14n10843,14,2,0,2,+++++---+-+++-,,no unknotting crossing in this diagram
+K14n10851,14,2,0,2,+++++--+---+++,,no unknotting crossing in this diagram
+K14n10855,14,4,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n10859,14,2,0,2,+++----+++++++,+1 +2,pos: first 0 >= 0 ok
+K14n10886,14,-2,-2,0,+++----+--+--+,,no unknotting crossing in this diagram
+K14n10893,14,2,0,2,+++++++-----++,+1 +2,pos: first 0 >= 0 ok
+K14n10897,14,-2,-4,-2,+++--++-------,,no unknotting crossing in this diagram
+K14n10900,14,-2,-4,-2,+++----++-----,,no unknotting crossing in this diagram
+K14n10915,14,0,0,2,+++--++-----++,,no unknotting crossing in this diagram
+K14n1093,14,-4,-6,-4,+--+--------++,,no unknotting crossing in this diagram
+K14n10937,14,0,-2,0,+++-++-----++-,,no unknotting crossing in this diagram
+K14n1094,14,-2,-4,-2,+--+--------++,,no unknotting crossing in this diagram
+K14n10940,14,2,0,2,+++++++----++-,,no unknotting crossing in this diagram
+K14n10955,14,2,2,4,+++-++-++++---,,no unknotting crossing in this diagram
+K14n10980,14,2,0,2,+++++++-++----,,no unknotting crossing in this diagram
+K14n10982,14,2,0,2,+++++++-----++,,no unknotting crossing in this diagram
+K14n11016,14,2,2,4,+++-----++++++,,no unknotting crossing in this diagram
+K14n11028,14,2,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n11065,14,-2,-2,0,+--++++---+---,,no unknotting crossing in this diagram
+K14n11066,14,2,2,4,+--++++-+++++-,,no unknotting crossing in this diagram
+K14n11069,14,0,-2,0,+--+++-+-----+,,no unknotting crossing in this diagram
+K14n11078,14,0,0,2,+--++---++++++,,no unknotting crossing in this diagram
+K14n11081,14,0,0,2,+--++++---++++,,no unknotting crossing in this diagram
+K14n11084,14,0,0,2,+--+--+---++++,,no unknotting crossing in this diagram
+K14n11092,14,0,0,2,+----++++--+++,,no unknotting crossing in this diagram
+K14n11100,14,-2,-4,-2,+--+++------+-,,no unknotting crossing in this diagram
+K14n11106,14,-2,-2,0,+-----++-----+,,no unknotting crossing in this diagram
+K14n11107,14,0,0,2,+-----++++++-+,+6,pos: first 0 >= 0 ok (sharp)
+K14n11110,14,0,0,2,+---+--+++++--,,no unknotting crossing in this diagram
+K14n11121,14,-2,-2,0,+--++++------+,,no unknotting crossing in this diagram
+K14n11122,14,0,0,2,+--++++----+++,,no unknotting crossing in this diagram
+K14n11126,14,-2,-2,0,+--++-+++-+---,,no unknotting crossing in this diagram
+K14n11140,14,0,-2,0,+--++------+++,,no unknotting crossing in this diagram
+K14n11142,14,2,2,4,+--++-++++-++-,,no unknotting crossing in this diagram
+K14n11173,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n11196,14,0,-2,0,+++----++---++,,no unknotting crossing in this diagram
+K14n11228,14,4,2,4,+++++++-++--+-,,no unknotting crossing in this diagram
+K14n11237,14,0,0,2,+++-++---++---,+5,pos: first 0 >= 0 ok (sharp)
+K14n11238,14,0,0,2,+++-+-+++-----,+6,pos: first 0 >= 0 ok (sharp)
+K14n1125,14,0,-2,0,+--+--++------,,no unknotting crossing in this diagram
+K14n1126,14,-2,-4,-2,+--+----++--+-,,no unknotting crossing in this diagram
+K14n11265,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n11311,14,0,0,2,+++----++---++,+12,pos: first 0 >= 0 ok (sharp)
+K14n11315,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n1132,14,0,-2,0,+--+----++--++,-1 -2 -10,neg: second 0 <= 0 ok (sharp)
+K14n11331,14,0,-2,0,++++--+-++----,,no unknotting crossing in this diagram
+K14n11344,14,0,-2,0,+++----++----+,,no unknotting crossing in this diagram
+K14n1135,14,0,0,2,+--+--++--++-+,,no unknotting crossing in this diagram
+K14n11353,14,-2,-2,0,+++----++-----,-13,neg: second 0 <= 0 ok
+K14n11354,14,2,2,4,+++-++-++++---,,no unknotting crossing in this diagram
+K14n11361,14,0,0,2,+++----++++--+,,no unknotting crossing in this diagram
+K14n11366,14,0,0,2,+++++------+++,,no unknotting crossing in this diagram
+K14n1137,14,2,0,2,+--+--++++---+,,no unknotting crossing in this diagram
+K14n11403,14,0,0,2,+------+++-+++,,no unknotting crossing in this diagram
+K14n11404,14,0,0,2,+--+--+---++++,,no unknotting crossing in this diagram
+K14n11422,14,0,0,2,+---++++++---+,,no unknotting crossing in this diagram
+K14n11423,14,0,0,2,+-----++++---+,,no unknotting crossing in this diagram
+K14n11427,14,-2,-4,-2,+--+++------+-,,no unknotting crossing in this diagram
+K14n11430,14,-2,-2,0,+---++++-----+,,no unknotting crossing in this diagram
+K14n11433,14,0,0,2,+---+--+++++--,,no unknotting crossing in this diagram
+K14n11443,14,0,0,2,+---+++++--+--,,no unknotting crossing in this diagram
+K14n11444,14,-4,-4,-2,+---+--++--+--,,no unknotting crossing in this diagram
+K14n11447,14,-2,-2,0,+---+--++--+-+,-10,neg: second 0 <= 0 ok
+K14n11449,14,0,0,2,+---+++++--+-+,,no unknotting crossing in this diagram
+K14n1145,14,0,-2,0,+--+------+++-,,no unknotting crossing in this diagram
+K14n11452,14,0,0,2,+-----++++++-+,,no unknotting crossing in this diagram
+K14n11453,14,-2,-2,0,+-----++++----,-10,neg: second 0 <= 0 ok
+K14n11455,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n11459,14,2,2,4,+--++++--+++++,,no unknotting crossing in this diagram
+K14n11468,14,0,0,2,+----++-++++-+,+6,pos: first 0 >= 0 ok (sharp)
+K14n11494,14,2,0,2,+++-++-+++--+-,,no unknotting crossing in this diagram
+K14n115,14,0,0,2,+--+++-----+++,,no unknotting crossing in this diagram
+K14n11504,14,2,0,2,+++++++-----++,+1 +2,pos: first 0 >= 0 ok
+K14n11513,14,4,2,4,+++-++-+++--++,,no unknotting crossing in this diagram
+K14n11525,14,0,0,2,+++--+++++----,,no unknotting crossing in this diagram
+K14n11535,14,2,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n11536,14,2,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n11551,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n1156,14,0,-2,0,+--+----++--++,-1 -2 -7,neg: second 0 <= 0 ok (sharp)
+K14n11568,14,2,2,4,+++------+++++,,no unknotting crossing in this diagram
+K14n11569,14,0,0,2,+++------+++++,,no unknotting crossing in this diagram
+K14n1157,14,-4,-6,-4,+--+--------++,,no unknotting crossing in this diagram
+K14n1158,14,-2,-4,-2,+--+--------++,,no unknotting crossing in this diagram
+K14n11586,14,0,0,2,+--+--++++--++,,no unknotting crossing in this diagram
+K14n11610,14,2,2,4,+--++---++++++,,no unknotting crossing in this diagram
+K14n11611,14,0,0,2,+--++---++++++,,no unknotting crossing in this diagram
+K14n11614,14,2,2,4,+--++++----+++,,no unknotting crossing in this diagram
+K14n11629,14,0,0,2,+--++-+++-+---,+6,pos: first 0 >= 0 ok (sharp)
+K14n11631,14,2,2,4,+--++-+++-+++-,,no unknotting crossing in this diagram
+K14n11642,14,-2,-2,0,+--++++------+,,no unknotting crossing in this diagram
+K14n11665,14,-4,-4,-2,+++-++--------,,no unknotting crossing in this diagram
+K14n11666,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n1169,14,2,0,2,+--+----+++++-,,no unknotting crossing in this diagram
+K14n11691,14,-2,-2,0,+--+--+---+++-,-13,neg: second 0 <= 0 ok
+K14n11695,14,0,-2,0,+-----+-+++-+-,,no unknotting crossing in this diagram
+K14n11697,14,0,-2,0,+-----++++--+-,,no unknotting crossing in this diagram
+K14n11700,14,-2,-2,0,+--++----++---,,no unknotting crossing in this diagram
+K14n11705,14,-2,-2,0,+-----++++----,,no unknotting crossing in this diagram
+K14n11716,14,-2,-2,0,+---+--++--+-+,,no unknotting crossing in this diagram
+K14n11717,14,0,0,2,+---+--+++++-+,+13,pos: first 0 >= 0 ok (sharp)
+K14n11721,14,-2,-4,-2,+--++--+-----+,,no unknotting crossing in this diagram
+K14n11729,14,0,0,2,+--+--+--++++-,+6,pos: first 0 >= 0 ok (sharp)
+K14n11734,14,0,0,2,+--++-+++-+--+,+4,pos: first 0 >= 0 ok (sharp)
+K14n1175,14,0,-2,0,+--+--++-----+,,no unknotting crossing in this diagram
+K14n11751,14,0,0,2,+----+++-+++-+,,no unknotting crossing in this diagram
+K14n11762,14,0,0,2,+-------++++++,,no unknotting crossing in this diagram
+K14n11768,14,0,0,2,+--++----++++-,,no unknotting crossing in this diagram
+K14n11770,14,2,2,4,+--++-++++--++,,no unknotting crossing in this diagram
+K14n11775,14,0,0,2,+--++-++++----,,no unknotting crossing in this diagram
+K14n11807,14,4,4,6,+++-++--+++++-,,no unknotting crossing in this diagram
+K14n11811,14,2,2,4,+++-++--+++++-,,no unknotting crossing in this diagram
+K14n11815,14,2,2,4,+++-++--+++++-,,no unknotting crossing in this diagram
+K14n11819,14,0,0,2,+++-++--+++++-,,no unknotting crossing in this diagram
+K14n11848,14,-2,-4,-2,+--++---+----+,,no unknotting crossing in this diagram
+K14n11850,14,2,2,4,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n11852,14,0,-2,0,+--++---+----+,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n11871,14,0,-2,0,+-----++--++++,-8,neg: second 0 <= 0 ok (sharp)
+K14n11874,14,0,0,2,+--++-++----++,,no unknotting crossing in this diagram
+K14n11875,14,0,0,2,+--+++------++,,no unknotting crossing in this diagram
+K14n11892,14,2,2,4,+++-++----+++-,,no unknotting crossing in this diagram
+K14n11896,14,0,0,2,+++-++----+++-,+4 +5,pos: first 0 >= 0 ok (sharp)
+K14n11903,14,4,4,6,+++++++----+++,,no unknotting crossing in this diagram
+K14n11906,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n1192,14,0,0,2,+--+---++--+++,,no unknotting crossing in this diagram
+K14n1193,14,0,-2,0,+--+--------++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n11938,14,-2,-2,0,+++------++---,,no unknotting crossing in this diagram
+K14n11984,14,0,-2,0,+----+++++----,,no unknotting crossing in this diagram
+K14n11993,14,-2,-2,0,+---+--++-+---,-5,neg: second 0 <= 0 ok
+K14n12004,14,-4,-4,-2,+-----++-----+,,no unknotting crossing in this diagram
+K14n12007,14,0,0,2,+--+--+--+-+++,,no unknotting crossing in this diagram
+K14n12009,14,0,0,2,+--++++----+++,,no unknotting crossing in this diagram
+K14n12016,14,0,0,2,+------++++++-,,no unknotting crossing in this diagram
+K14n12018,14,-2,-2,0,+--+--+--+-++-,,no unknotting crossing in this diagram
+K14n12020,14,-2,-2,0,+--+-+-----++-,,no unknotting crossing in this diagram
+K14n12033,14,0,0,2,+---+++++-----,,no unknotting crossing in this diagram
+K14n12038,14,2,2,4,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n1205,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n12055,14,-2,-2,0,+++-++------+-,,no unknotting crossing in this diagram
+K14n12059,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n12061,14,0,0,2,+++-++------+-,,no unknotting crossing in this diagram
+K14n12092,14,0,0,2,+++----++++---,,no unknotting crossing in this diagram
+K14n12131,14,-2,-4,-2,+------+++----,,no unknotting crossing in this diagram
+K14n12139,14,-2,-2,0,+----+-+++----,,no unknotting crossing in this diagram
+K14n12140,14,0,-2,0,+------+++--++,-6,neg: second 0 <= 0 ok (sharp)
+K14n12145,14,2,2,4,+---++++++++-+,,no unknotting crossing in this diagram
+K14n12157,14,0,0,2,+---+++++++---,,no unknotting crossing in this diagram
+K14n12162,14,0,-2,0,+---+++++-----,,no unknotting crossing in this diagram
+K14n12172,14,-2,-2,0,+--+--+----+-+,-4,neg: second 0 <= 0 ok
+K14n12179,14,-2,-4,-2,+----+++-----+,,no unknotting crossing in this diagram
+K14n12181,14,2,2,4,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n12188,14,0,-2,0,+----+++--++--,,no unknotting crossing in this diagram
+K14n12205,14,-2,-4,-2,+++++++-------,,no unknotting crossing in this diagram
+K14n12208,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n12233,14,2,2,4,+++++++------+,,no unknotting crossing in this diagram
+K14n12250,14,0,0,2,+--++++---+--+,,no unknotting crossing in this diagram
+K14n12255,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n12265,14,0,0,2,+---++++++---+,+4,pos: first 0 >= 0 ok (sharp)
+K14n12276,14,0,0,2,+--+--+---++++,+6,pos: first 0 >= 0 ok (sharp)
+K14n12283,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n1231,14,0,-2,0,+--+--+--++-+-,,no unknotting crossing in this diagram
+K14n12322,14,0,0,2,+++-++-----++-,,no unknotting crossing in this diagram
+K14n12383,14,-2,-2,0,+-----+++++---,,no unknotting crossing in this diagram
+K14n12393,14,-2,-2,0,+---+++++-----,,no unknotting crossing in this diagram
+K14n12407,14,2,2,4,+--++++--++-++,,no unknotting crossing in this diagram
+K14n12423,14,2,2,4,+--++++--+++++,,no unknotting crossing in this diagram
+K14n1243,14,0,0,2,++++++--+-----,,no unknotting crossing in this diagram
+K14n12432,14,2,0,2,++++--+-++++--,+1 +2,pos: first 0 >= 0 ok
+K14n12439,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n12440,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n12458,14,0,0,2,+++-++-----++-,,no unknotting crossing in this diagram
+K14n12469,14,-4,-4,-2,+++--------++-,,no unknotting crossing in this diagram
+K14n12473,14,-2,-2,0,+++--------++-,,no unknotting crossing in this diagram
+K14n12477,14,0,-2,0,++++--+-------,,no unknotting crossing in this diagram
+K14n125,14,0,-2,0,+--+----++--++,,no unknotting crossing in this diagram
+K14n12515,14,0,0,2,+---+--++++---,,no unknotting crossing in this diagram
+K14n12516,14,-2,-2,0,+---+--++----+,,no unknotting crossing in this diagram
+K14n12518,14,0,-2,0,+---+++++-----,,no unknotting crossing in this diagram
+K14n12524,14,0,0,2,+---+++++++---,,no unknotting crossing in this diagram
+K14n12529,14,2,2,4,+--++++----+++,,no unknotting crossing in this diagram
+K14n12531,14,0,0,2,+--++++----++-,,no unknotting crossing in this diagram
+K14n12532,14,-2,-2,0,+--+--+----+++,,no unknotting crossing in this diagram
+K14n12540,14,-4,-4,-2,+--+--+----++-,,no unknotting crossing in this diagram
+K14n12552,14,0,0,2,+++------++++-,,no unknotting crossing in this diagram
+K14n12553,14,-2,-2,0,+++------++++-,,no unknotting crossing in this diagram
+K14n12562,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n12578,14,0,0,2,+---++-+++---+,,no unknotting crossing in this diagram
+K14n1258,14,0,0,2,+++-----+--+++,,no unknotting crossing in this diagram
+K14n12606,14,4,4,6,+--++++-+++++-,,no unknotting crossing in this diagram
+K14n12607,14,2,2,4,+--++++-+++++-,,no unknotting crossing in this diagram
+K14n12609,14,0,0,2,+--++++-+++++-,,no unknotting crossing in this diagram
+K14n1261,14,0,0,2,+++---++---+++,,no unknotting crossing in this diagram
+K14n12610,14,2,2,4,+--++---++++++,,no unknotting crossing in this diagram
+K14n12630,14,-2,-2,0,+-----+--++-+-,,no unknotting crossing in this diagram
+K14n12646,14,2,2,4,+++++++--++--+,,no unknotting crossing in this diagram
+K14n12670,14,0,0,2,+----+++++---+,,no unknotting crossing in this diagram
+K14n12671,14,2,2,4,+----+++++++--,,no unknotting crossing in this diagram
+K14n12676,14,0,0,2,+--+++++----+-,,no unknotting crossing in this diagram
+K14n12712,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n12713,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n12736,14,0,0,2,+++------++++-,,no unknotting crossing in this diagram
+K14n12745,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n12753,14,0,0,2,+++--+++++----,,no unknotting crossing in this diagram
+K14n1277,14,0,0,2,+++---++--++-+,,no unknotting crossing in this diagram
+K14n12789,14,0,0,2,+--++---+++++-,,no unknotting crossing in this diagram
+K14n12800,14,0,0,2,+--++---+++++-,,no unknotting crossing in this diagram
+K14n12807,14,0,-2,0,+--++-----+++-,,no unknotting crossing in this diagram
+K14n12808,14,0,0,2,+----+++++---+,,no unknotting crossing in this diagram
+K14n12816,14,0,0,2,+---+--++-+++-,,no unknotting crossing in this diagram
+K14n12823,14,0,0,2,+---+--++-+++-,,no unknotting crossing in this diagram
+K14n12826,14,-2,-2,0,+---+--++-+++-,-9,neg: second 0 <= 0 ok
+K14n12838,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n12845,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n12846,14,-2,-2,0,+++--------++-,,no unknotting crossing in this diagram
+K14n12856,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n12907,14,0,0,2,+--++---+++++-,,no unknotting crossing in this diagram
+K14n12910,14,2,2,4,+--++++-+++++-,,no unknotting crossing in this diagram
+K14n12924,14,-2,-4,-2,+--++-------++,,no unknotting crossing in this diagram
+K14n12929,14,0,-2,0,+--++-------++,,no unknotting crossing in this diagram
+K14n12932,14,-4,-4,-2,+---+--++---+-,,no unknotting crossing in this diagram
+K14n12935,14,-2,-2,0,+---+--++---+-,,no unknotting crossing in this diagram
+K14n1294,14,0,0,2,+++---++++----,+8 +9,pos: first 0 >= 0 ok (sharp)
+K14n12941,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n12942,14,-2,-2,0,+++-----------,,no unknotting crossing in this diagram
+K14n12943,14,2,2,4,+++-++-+++++--,,no unknotting crossing in this diagram
+K14n12949,14,0,0,2,+++++++--++---,,no unknotting crossing in this diagram
+K14n12951,14,0,0,2,+++++++------+,,no unknotting crossing in this diagram
+K14n12957,14,0,0,2,+++++++--++---,,no unknotting crossing in this diagram
+K14n12958,14,0,0,2,+++------++--+,,no unknotting crossing in this diagram
+K14n12965,14,-2,-2,0,+--++---++--+-,,no unknotting crossing in this diagram
+K14n12977,14,0,0,2,+--++---+++++-,+4,pos: first 0 >= 0 ok (sharp)
+K14n12984,14,-2,-4,-2,+--+-----++---,,no unknotting crossing in this diagram
+K14n12991,14,0,0,2,+--++----++-++,,no unknotting crossing in this diagram
+K14n12992,14,0,0,2,+--++---+++++-,,no unknotting crossing in this diagram
+K14n13044,14,2,2,4,+---+++++++++-,,no unknotting crossing in this diagram
+K14n13050,14,2,2,4,+---+--++++++-,,no unknotting crossing in this diagram
+K14n13051,14,0,0,2,+---+--++++++-,,no unknotting crossing in this diagram
+K14n13057,14,2,2,4,+---+++++++++-,,no unknotting crossing in this diagram
+K14n13059,14,2,2,4,+--++++--+++++,,no unknotting crossing in this diagram
+K14n13061,14,0,0,2,+---+++++--++-,+5,pos: first 0 >= 0 ok (sharp)
+K14n13066,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n13076,14,2,0,2,+--++---++++-+,+8 +9,pos: first 0 >= 0 ok
+K14n13081,14,2,2,4,+---+--++++++-,,no unknotting crossing in this diagram
+K14n13082,14,0,0,2,+---+--++++++-,,no unknotting crossing in this diagram
+K14n13085,14,0,0,2,+---+--++--+++,,no unknotting crossing in this diagram
+K14n13086,14,2,2,4,+---+++++++++-,,no unknotting crossing in this diagram
+K14n13088,14,0,0,2,+---+++++++++-,,no unknotting crossing in this diagram
+K14n13090,14,-2,-2,0,+---+--++--++-,-5,neg: second 0 <= 0 ok
+K14n13099,14,0,0,2,+--++---++++-+,+13,pos: first 0 >= 0 ok (sharp)
+K14n13119,14,0,-2,0,+--+++--+---+-,-9,neg: second 0 <= 0 ok (sharp)
+K14n13121,14,0,0,2,+--++---++++--,,no unknotting crossing in this diagram
+K14n13160,14,-2,-2,0,+----+---+++--,,no unknotting crossing in this diagram
+K14n13166,14,-2,-4,-2,+----++++-----,,no unknotting crossing in this diagram
+K14n13173,14,-2,-4,-2,+----+++-----+,,no unknotting crossing in this diagram
+K14n13179,14,0,0,2,+--++-++++----,,no unknotting crossing in this diagram
+K14n13185,14,2,0,2,+--++---+++-++,,no unknotting crossing in this diagram
+K14n132,14,0,0,2,+--+++----++-+,,no unknotting crossing in this diagram
+K14n13207,14,-2,-2,0,+++----++-----,,no unknotting crossing in this diagram
+K14n13209,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n13228,14,0,0,2,+--++-++---+++,,no unknotting crossing in this diagram
+K14n13240,14,0,0,2,+--++-++---+++,+6,pos: first 0 >= 0 ok (sharp)
+K14n13241,14,-2,-2,0,+--++-++-----+,,no unknotting crossing in this diagram
+K14n13247,14,0,0,2,+--++-++++----,,no unknotting crossing in this diagram
+K14n13248,14,2,2,4,+--++++--+++++,,no unknotting crossing in this diagram
+K14n13256,14,0,-2,0,+--++------+++,,no unknotting crossing in this diagram
+K14n13261,14,0,0,2,+--++-++++----,,no unknotting crossing in this diagram
+K14n13275,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n133,14,0,-2,0,+--+--+++----+,,no unknotting crossing in this diagram
+K14n13327,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n13328,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n13333,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n13354,14,0,0,2,+--++-++-+-+-+,,no unknotting crossing in this diagram
+K14n13355,14,2,2,4,+--++-++-+-+++,,no unknotting crossing in this diagram
+K14n13369,14,0,-2,0,+--++++-----+-,,no unknotting crossing in this diagram
+K14n13372,14,0,0,2,+--++++-----++,,no unknotting crossing in this diagram
+K14n13397,14,0,0,2,+--++-++--++-+,,no unknotting crossing in this diagram
+K14n13402,14,2,2,4,+--++-++--++++,,no unknotting crossing in this diagram
+K14n13404,14,0,0,2,+--++-++-+---+,,no unknotting crossing in this diagram
+K14n13432,14,0,0,2,+--++-++-+--++,,no unknotting crossing in this diagram
+K14n13454,14,2,2,4,+--++-++-+-+++,,no unknotting crossing in this diagram
+K14n13456,14,2,2,4,+--++-++--++++,,no unknotting crossing in this diagram
+K14n1346,14,0,0,2,+++-----+++--+,,no unknotting crossing in this diagram
+K14n13469,14,0,0,2,+--++-++--++--,,no unknotting crossing in this diagram
+K14n13515,14,2,0,2,+++++------+++,,no unknotting crossing in this diagram
+K14n13543,14,-2,-2,0,+--+-----+++++,-4 -5,neg: second 0 <= 0 ok
+K14n13544,14,0,0,2,+--++-++++---+,,no unknotting crossing in this diagram
+K14n13555,14,0,0,2,+++++++----+--,,no unknotting crossing in this diagram
+K14n1356,14,-2,-2,0,+++-----++--+-,,no unknotting crossing in this diagram
+K14n13587,14,-2,-2,0,+--++-+++----+,,no unknotting crossing in this diagram
+K14n13603,14,0,0,2,+--+++++--+--+,,no unknotting crossing in this diagram
+K14n13611,14,0,0,2,+-------++++++,,no unknotting crossing in this diagram
+K14n13631,14,0,0,2,+----+++--++++,,no unknotting crossing in this diagram
+K14n13645,14,-2,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n13647,14,2,2,4,+++++++--+++--,,no unknotting crossing in this diagram
+K14n13652,14,0,0,2,+++++++--+++--,,no unknotting crossing in this diagram
+K14n13753,14,2,0,2,++++-++-++---+,,no unknotting crossing in this diagram
+K14n13757,14,4,2,4,++++-++-++---+,,no unknotting crossing in this diagram
+K14n13786,14,0,-2,0,+--+-+--+-+-+-,,no unknotting crossing in this diagram
+K14n13808,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n1386,14,2,2,4,+++---++++++--,,no unknotting crossing in this diagram
+K14n13873,14,4,2,4,++++-++-++++-+,,no unknotting crossing in this diagram
+K14n139,14,0,-2,0,+--+++--+----+,,no unknotting crossing in this diagram
+K14n13933,14,0,0,2,+++----++-++++,+12 +13,pos: first 0 >= 0 ok (sharp)
+K14n13985,14,0,-2,0,+--+------++++,,no unknotting crossing in this diagram
+K14n14009,14,0,0,2,+--+------++++,,no unknotting crossing in this diagram
+K14n14020,14,2,0,2,+--++++--+-++-,,no unknotting crossing in this diagram
+K14n14026,14,2,0,2,++++----++++++,,no unknotting crossing in this diagram
+K14n14062,14,0,-2,0,+--++++--+-+--,,no unknotting crossing in this diagram
+K14n14092,14,4,2,4,++++----++++++,,no unknotting crossing in this diagram
+K14n14094,14,2,0,2,++++----++++++,,no unknotting crossing in this diagram
+K14n14103,14,-2,-4,-2,+--++----+-+--,,no unknotting crossing in this diagram
+K14n14107,14,0,-2,0,+--++----+-+--,,no unknotting crossing in this diagram
+K14n14108,14,2,0,2,++++----+++--+,,no unknotting crossing in this diagram
+K14n14126,14,0,0,2,+-----++---+++,,no unknotting crossing in this diagram
+K14n14132,14,-2,-4,-2,+-------+++---,,no unknotting crossing in this diagram
+K14n14134,14,0,-2,0,+--+++--+++---,,no unknotting crossing in this diagram
+K14n14141,14,0,0,2,+-----++++-++-,,no unknotting crossing in this diagram
+K14n14173,14,0,-2,0,+----+-++--+-+,,no unknotting crossing in this diagram
+K14n14194,14,0,0,2,+-----+--+-+++,,no unknotting crossing in this diagram
+K14n14205,14,0,-2,0,+----+++++----,,no unknotting crossing in this diagram
+K14n14215,14,0,-2,0,+--+++++-----+,,no unknotting crossing in this diagram
+K14n1424,14,0,0,2,+++---++++++--,,no unknotting crossing in this diagram
+K14n14257,14,2,2,4,+++-+-++++----,,no unknotting crossing in this diagram
+K14n14262,14,0,0,2,+++-+-++++----,,no unknotting crossing in this diagram
+K14n14339,14,-2,-4,-2,+----+-----+++,,no unknotting crossing in this diagram
+K14n14342,14,0,-2,0,+----+++++----,,no unknotting crossing in this diagram
+K14n14351,14,0,0,2,+++--++---++-+,,no unknotting crossing in this diagram
+K14n14390,14,0,0,2,+++-++-+++----,+7,pos: first 0 >= 0 ok (sharp)
+K14n14396,14,0,-2,0,+++--++----+--,,no unknotting crossing in this diagram
+K14n14411,14,-4,-6,-4,+------+++----,,no unknotting crossing in this diagram
+K14n14412,14,2,2,4,+--++++-+++---,,no unknotting crossing in this diagram
+K14n14416,14,-2,-4,-2,+------+++----,,no unknotting crossing in this diagram
+K14n14425,14,4,2,4,+++++-+-+++-++,,no unknotting crossing in this diagram
+K14n14433,14,0,-2,0,+++------+++++,,no unknotting crossing in this diagram
+K14n14449,14,4,2,4,+++++++++-----,,no unknotting crossing in this diagram
+K14n14453,14,2,0,2,+++++++++-----,,no unknotting crossing in this diagram
+K14n14455,14,0,0,2,+++++-++---+--,,no unknotting crossing in this diagram
+K14n14470,14,2,2,4,+--+++++----++,,no unknotting crossing in this diagram
+K14n14478,14,0,0,2,+--+++++----++,,no unknotting crossing in this diagram
+K14n14482,14,-2,-2,0,+---++----++-+,,no unknotting crossing in this diagram
+K14n1451,14,0,0,2,+++---+++++---,,no unknotting crossing in this diagram
+K14n14523,14,0,0,2,+++-++---++-++,+4,pos: first 0 >= 0 ok (sharp)
+K14n14542,14,-2,-4,-2,+++----++-----,,no unknotting crossing in this diagram
+K14n14549,14,0,-2,0,+++----++-----,,no unknotting crossing in this diagram
+K14n1455,14,0,0,2,++++++-------+,,no unknotting crossing in this diagram
+K14n14587,14,0,0,2,+---++----++-+,+4,pos: first 0 >= 0 ok (sharp)
+K14n146,14,4,2,4,+--+--++++++++,,no unknotting crossing in this diagram
+K14n14630,14,0,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n14635,14,0,0,2,+++------+++++,+9 +10,pos: first 0 >= 0 ok (sharp)
+K14n14642,14,4,4,6,+++++++----+++,,no unknotting crossing in this diagram
+K14n14643,14,2,0,2,+--+++++++----,,no unknotting crossing in this diagram
+K14n14652,14,0,-2,0,+--+-++--+--+-,,no unknotting crossing in this diagram
+K14n14656,14,-2,-4,-2,+------++-+--+,,no unknotting crossing in this diagram
+K14n14686,14,-2,-4,-2,+-------++++--,,no unknotting crossing in this diagram
+K14n1469,14,0,0,2,+++---+++++---,,no unknotting crossing in this diagram
+K14n147,14,-2,-4,-2,+--+--++--+---,,no unknotting crossing in this diagram
+K14n14701,14,2,2,4,+--+++++----++,,no unknotting crossing in this diagram
+K14n14721,14,2,2,4,+----++-++++++,,no unknotting crossing in this diagram
+K14n14729,14,4,2,4,+++---+-++++++,,no unknotting crossing in this diagram
+K14n14737,14,6,4,6,++++-++-++-+++,,no unknotting crossing in this diagram
+K14n14766,14,0,0,2,+---++--++-+++,,no unknotting crossing in this diagram
+K14n14779,14,0,0,2,+---++++--++-+,,no unknotting crossing in this diagram
+K14n1479,14,0,0,2,+++-----+++--+,,no unknotting crossing in this diagram
+K14n14806,14,-4,-4,-2,+---+--------+,,no unknotting crossing in this diagram
+K14n14823,14,2,0,2,+++------+++++,,no unknotting crossing in this diagram
+K14n14825,14,4,2,4,+++++++++--++-,,no unknotting crossing in this diagram
+K14n14859,14,-4,-6,-4,+--------+--++,,no unknotting crossing in this diagram
+K14n14868,14,2,2,4,+++++-+-+++---,,no unknotting crossing in this diagram
+K14n14875,14,0,0,2,+++-++++------,,no unknotting crossing in this diagram
+K14n14885,14,0,0,2,+---++--++++-+,+5,pos: first 0 >= 0 ok (sharp)
+K14n14886,14,0,0,2,+---++++++---+,,no unknotting crossing in this diagram
+K14n14914,14,0,0,2,+-----++++---+,,no unknotting crossing in this diagram
+K14n14920,14,0,0,2,+---+--+++++--,,no unknotting crossing in this diagram
+K14n14959,14,0,-2,0,+++------++--+,,no unknotting crossing in this diagram
+K14n14993,14,0,-2,0,+++--++----+--,-9 -10,neg: second 0 <= 0 ok (sharp)
+K14n15010,14,0,0,2,+-----++++---+,,no unknotting crossing in this diagram
+K14n15013,14,0,0,2,+---+--+++++--,,no unknotting crossing in this diagram
+K14n15079,14,0,-2,0,+++------++-++,,no unknotting crossing in this diagram
+K14n15087,14,0,0,2,+---++++--++--,,no unknotting crossing in this diagram
+K14n15107,14,0,-2,0,+----++++-+--+,,no unknotting crossing in this diagram
+K14n15110,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n15190,14,0,-2,0,+++------++-++,,no unknotting crossing in this diagram
+K14n15206,14,-2,-4,-2,+----++---+--+,,no unknotting crossing in this diagram
+K14n15209,14,0,-2,0,+-------+++++-,,no unknotting crossing in this diagram
+K14n15259,14,-2,-4,-2,+----++---+---,,no unknotting crossing in this diagram
+K14n1526,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n15263,14,4,2,4,+++-+++-+++--+,,no unknotting crossing in this diagram
+K14n15282,14,2,0,2,+--+++++++----,,no unknotting crossing in this diagram
+K14n15295,14,0,0,2,+++++------+-+,,no unknotting crossing in this diagram
+K14n15356,14,0,0,2,+---++-+++++--,,no unknotting crossing in this diagram
+K14n15363,14,0,-2,0,+--++--+++-+--,,no unknotting crossing in this diagram
+K14n15378,14,2,2,4,+++---++--++++,,no unknotting crossing in this diagram
+K14n15380,14,0,0,2,+++---++--++++,+7,pos: first 0 >= 0 ok (sharp)
+K14n15410,14,4,4,6,++++-+++---+++,,no unknotting crossing in this diagram
+K14n15412,14,2,2,4,++++-+++---+++,,no unknotting crossing in this diagram
+K14n15422,14,0,-2,0,+----+++++----,,no unknotting crossing in this diagram
+K14n15426,14,-2,-4,-2,+++---------++,,no unknotting crossing in this diagram
+K14n15440,14,0,0,2,+++-++----+++-,,no unknotting crossing in this diagram
+K14n15446,14,2,2,4,+++-++----+++-,,no unknotting crossing in this diagram
+K14n15453,14,2,2,4,+++-+-++++----,,no unknotting crossing in this diagram
+K14n15458,14,0,0,2,++++-+-------+,,no unknotting crossing in this diagram
+K14n15461,14,0,-2,0,+++--++----++-,,no unknotting crossing in this diagram
+K14n15468,14,0,0,2,+++----++-+--+,,no unknotting crossing in this diagram
+K14n15493,14,0,-2,0,+-----++++--++,,no unknotting crossing in this diagram
+K14n15530,14,0,0,2,+--++--++-+--+,,no unknotting crossing in this diagram
+K14n15554,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n15560,14,0,0,2,+++-+---++----,,no unknotting crossing in this diagram
+K14n15584,14,0,-2,0,+--++--+++-+--,,no unknotting crossing in this diagram
+K14n156,14,0,-2,0,+--+--++--++--,,no unknotting crossing in this diagram
+K14n1561,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n15618,14,0,-2,0,+---+-+---++++,,no unknotting crossing in this diagram
+K14n15620,14,2,2,4,+---+-+++++--+,,no unknotting crossing in this diagram
+K14n15629,14,0,-2,0,+--+++--++--+-,,no unknotting crossing in this diagram
+K14n15632,14,0,-2,0,+--+++++-----+,,no unknotting crossing in this diagram
+K14n15635,14,0,0,2,+++++--++--+--,,no unknotting crossing in this diagram
+K14n1567,14,0,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n1568,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n15682,14,0,-2,0,+--+++++----+-,,no unknotting crossing in this diagram
+K14n15683,14,-2,-2,0,+-------++---+,,no unknotting crossing in this diagram
+K14n1572,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n15722,14,2,2,4,+++++++----+++,,no unknotting crossing in this diagram
+K14n15725,14,2,2,4,+---++++++++-+,,no unknotting crossing in this diagram
+K14n15729,14,0,-2,0,+------++-+--+,,no unknotting crossing in this diagram
+K14n15758,14,0,-2,0,+-------++++--,,no unknotting crossing in this diagram
+K14n15767,14,0,0,2,+--++++----++-,,no unknotting crossing in this diagram
+K14n15785,14,2,2,4,+++-++++--+++-,,no unknotting crossing in this diagram
+K14n15787,14,-2,-2,0,+++-+--+------,,no unknotting crossing in this diagram
+K14n1581,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n15814,14,0,0,2,+--+++--+--+-+,,no unknotting crossing in this diagram
+K14n15877,14,-2,-2,0,+--++---+++-+-,,no unknotting crossing in this diagram
+K14n15883,14,4,2,4,++++-++-+++--+,,no unknotting crossing in this diagram
+K14n15885,14,0,0,2,+++------+++++,+1 +2,pos: first 0 >= 0 ok (sharp)
+K14n15911,14,0,0,2,+++-++++------,,no unknotting crossing in this diagram
+K14n15927,14,2,0,2,+--+++++++----,,no unknotting crossing in this diagram
+K14n15931,14,0,0,2,+--++--++--+++,,no unknotting crossing in this diagram
+K14n15933,14,2,2,4,+--++++++----+,,no unknotting crossing in this diagram
+K14n15955,14,0,-2,0,+--++++--+-+--,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n15976,14,0,0,2,+--++---+++-+-,+4 +8,pos: first 0 >= 0 ok (sharp)
+K14n16005,14,2,2,4,+++-++++--+++-,,no unknotting crossing in this diagram
+K14n16006,14,0,0,2,+++-++++--+---,,no unknotting crossing in this diagram
+K14n16059,14,-2,-2,0,+----++-++---+,,no unknotting crossing in this diagram
+K14n16072,14,-2,-4,-2,+++------++---,,no unknotting crossing in this diagram
+K14n16120,14,0,0,2,+++-++-----++-,+5,pos: first 0 >= 0 ok (sharp)
+K14n16138,14,0,0,2,+----++-++-+-+,,no unknotting crossing in this diagram
+K14n16179,14,4,4,6,+++-++++--+++-,,no unknotting crossing in this diagram
+K14n16183,14,2,2,4,+++-++++--+++-,,no unknotting crossing in this diagram
+K14n16184,14,-2,-2,0,+++-++++------,,no unknotting crossing in this diagram
+K14n162,14,0,-2,0,+--+++----++--,,no unknotting crossing in this diagram
+K14n1621,14,-2,-2,0,+++-------++--,,no unknotting crossing in this diagram
+K14n1623,14,0,0,2,+++----++-+++-,,no unknotting crossing in this diagram
+K14n16250,14,-2,-2,0,+--+--+++----+,,no unknotting crossing in this diagram
+K14n16273,14,0,0,2,+--++++------+,,no unknotting crossing in this diagram
+K14n16281,14,2,2,4,+--++-+++++-++,,no unknotting crossing in this diagram
+K14n16284,14,2,2,4,+--++++-++++--,,no unknotting crossing in this diagram
+K14n16285,14,0,0,2,+--++---++++-+,,no unknotting crossing in this diagram
+K14n16289,14,0,0,2,+++++--+++----,+7,pos: first 0 >= 0 ok (sharp)
+K14n16306,14,0,0,2,+++--++--++--+,,no unknotting crossing in this diagram
+K14n16316,14,0,0,2,+++------+++++,,no unknotting crossing in this diagram
+K14n16319,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n16320,14,0,0,2,+++--++--+++--,+1 +2,pos: first 0 >= 0 ok (sharp)
+K14n16322,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n1633,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n16339,14,0,0,2,+--++---++++--,,no unknotting crossing in this diagram
+K14n16344,14,2,2,4,+--++-++++++-+,,no unknotting crossing in this diagram
+K14n1635,14,0,0,2,+++-----+++++-,,no unknotting crossing in this diagram
+K14n16351,14,0,0,2,+++-++----+++-,+10,pos: first 0 >= 0 ok (sharp)
+K14n16387,14,2,2,4,+++-++++---++-,,no unknotting crossing in this diagram
+K14n16410,14,-2,-2,0,+++---++--+---,-5,neg: second 0 <= 0 ok
+K14n16424,14,-2,-2,0,+++-+-+-------,,no unknotting crossing in this diagram
+K14n16464,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n16497,14,0,0,2,+++-++++------,,no unknotting crossing in this diagram
+K14n16502,14,2,0,2,+--+++--++-++-,,no unknotting crossing in this diagram
+K14n16530,14,0,-2,0,+++----++--+--,,no unknotting crossing in this diagram
+K14n1654,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n16554,14,-2,-2,0,+++---++------,,no unknotting crossing in this diagram
+K14n16597,14,0,0,2,+---+++--++-+-,,no unknotting crossing in this diagram
+K14n1660,14,0,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n16601,14,2,0,2,+++------+++++,,no unknotting crossing in this diagram
+K14n16607,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n16617,14,-2,-4,-2,+-------+++--+,,no unknotting crossing in this diagram
+K14n16625,14,2,2,4,+---+++++++++-,,no unknotting crossing in this diagram
+K14n16631,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n16636,14,0,0,2,+++-++++------,,no unknotting crossing in this diagram
+K14n16637,14,-4,-4,-2,+++---++------,,no unknotting crossing in this diagram
+K14n16647,14,0,0,2,+--++--++---++,,no unknotting crossing in this diagram
+K14n16686,14,0,0,2,+--++--+++--+-,,no unknotting crossing in this diagram
+K14n16699,14,2,2,4,+--++-++--++++,,no unknotting crossing in this diagram
+K14n16717,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n16728,14,0,0,2,+++--++----+++,,no unknotting crossing in this diagram
+K14n16730,14,0,0,2,+--++-----++++,+13,pos: first 0 >= 0 ok (sharp)
+K14n16740,14,-2,-4,-2,+----++--++---,,no unknotting crossing in this diagram
+K14n1675,14,0,-2,0,+++--+--+++---,-6,neg: second 0 <= 0 ok (sharp)
+K14n16769,14,0,-2,0,+----++--++++-,,no unknotting crossing in this diagram
+K14n16787,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n16819,14,0,0,2,+---+--++++-+-,,no unknotting crossing in this diagram
+K14n16823,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n16861,14,-2,-4,-2,+----+---+++--,,no unknotting crossing in this diagram
+K14n16874,14,0,-2,0,+++-------++-+,,no unknotting crossing in this diagram
+K14n16875,14,2,2,4,+++++-+++----+,,no unknotting crossing in this diagram
+K14n16877,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n1690,14,0,0,2,+++--+--+++++-,,no unknotting crossing in this diagram
+K14n16912,14,2,2,4,+--++++++--+++,,no unknotting crossing in this diagram
+K14n16913,14,2,2,4,+--+++--+--+++,,no unknotting crossing in this diagram
+K14n16919,14,-2,-4,-2,+--------+++-+,,no unknotting crossing in this diagram
+K14n16958,14,0,0,2,+---+--++++++-,,no unknotting crossing in this diagram
+K14n16961,14,0,0,2,+---++--+++++-,,no unknotting crossing in this diagram
+K14n16982,14,0,-2,0,+--+++++----+-,,no unknotting crossing in this diagram
+K14n16993,14,-2,-2,0,+----++--+++-+,-7,neg: second 0 <= 0 ok
+K14n16999,14,0,0,2,+----+++++++++,,no unknotting crossing in this diagram
+K14n17070,14,0,0,2,+++--++---+++-,,no unknotting crossing in this diagram
+K14n17084,14,0,0,2,+++------++++-,,no unknotting crossing in this diagram
+K14n17096,14,0,-2,0,++++----+--+--,,no unknotting crossing in this diagram
+K14n17130,14,0,0,2,+------++-++++,,no unknotting crossing in this diagram
+K14n17159,14,6,4,6,+++++--++++-++,,no unknotting crossing in this diagram
+K14n17163,14,0,0,2,+----+++++++++,+12 +13,pos: first 0 >= 0 ok (sharp)
+K14n1718,14,2,0,2,+++++---++++--,,no unknotting crossing in this diagram
+K14n17184,14,0,-2,0,+++---+++----+,,no unknotting crossing in this diagram
+K14n17186,14,0,-2,0,+++---++--++--,,no unknotting crossing in this diagram
+K14n17206,14,0,0,2,+++--+-+++----,,no unknotting crossing in this diagram
+K14n17209,14,0,-2,0,+---+--++---++,,no unknotting crossing in this diagram
+K14n17211,14,-2,-2,0,+---+-+-----++,,no unknotting crossing in this diagram
+K14n17212,14,2,2,4,+---++++-++++-,,no unknotting crossing in this diagram
+K14n17221,14,2,2,4,+--+----++++++,,no unknotting crossing in this diagram
+K14n1723,14,2,0,2,+++++--++++---,,no unknotting crossing in this diagram
+K14n17230,14,0,0,2,+-----++++-+++,+11,pos: first 0 >= 0 ok (sharp)
+K14n17231,14,0,-2,0,+-----+++-++--,,no unknotting crossing in this diagram
+K14n17232,14,0,-2,0,+-----++--+++-,,no unknotting crossing in this diagram
+K14n1724,14,0,0,2,+++--++-++----,,no unknotting crossing in this diagram
+K14n17244,14,0,0,2,+----+-+++--++,,no unknotting crossing in this diagram
+K14n17262,14,0,-2,0,+---+--++++---,,no unknotting crossing in this diagram
+K14n17271,14,0,0,2,+--++--++---++,,no unknotting crossing in this diagram
+K14n17301,14,0,-2,0,+---+--++---++,,no unknotting crossing in this diagram
+K14n17317,14,0,0,2,+--+++-----+++,,no unknotting crossing in this diagram
+K14n17366,14,0,-2,0,+-----+++--+++,,no unknotting crossing in this diagram
+K14n17369,14,0,-2,0,+--+-----++++-,,no unknotting crossing in this diagram
+K14n17389,14,0,-2,0,+++---------++,-5 -6,neg: second 0 <= 0 ok (sharp)
+K14n17403,14,0,-2,0,+-----+++++---,,no unknotting crossing in this diagram
+K14n17418,14,-2,-4,-2,+--+-----+++--,,no unknotting crossing in this diagram
+K14n17425,14,-2,-4,-2,+++-------++--,,no unknotting crossing in this diagram
+K14n17441,14,2,0,2,+++--++-++--++,+1 +2,pos: first 0 >= 0 ok
+K14n17443,14,0,-2,0,+++-----++----,,no unknotting crossing in this diagram
+K14n17447,14,0,-2,0,+----+-++---++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n17470,14,0,-2,0,+---++++--+---,,no unknotting crossing in this diagram
+K14n17472,14,-2,-2,0,+---+--+++---+,-11 -12,neg: second 0 <= 0 ok
+K14n17496,14,0,0,2,+---++++-++--+,,no unknotting crossing in this diagram
+K14n1750,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n1751,14,0,0,2,+++--++-++--+-,,no unknotting crossing in this diagram
+K14n17514,14,2,0,2,+--+-++-+++--+,,no unknotting crossing in this diagram
+K14n17518,14,0,0,2,+---++---+++++,+13,pos: first 0 >= 0 ok (sharp)
+K14n17536,14,0,-2,0,+--+-++-+++---,,no unknotting crossing in this diagram
+K14n17546,14,0,-2,0,+----++-+--+++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n17552,14,0,0,2,+--++--+-++++-,+9,pos: first 0 >= 0 ok (sharp)
+K14n17577,14,0,-2,0,+++--++-++----,,no unknotting crossing in this diagram
+K14n1759,14,0,0,2,+++++---++--+-,,no unknotting crossing in this diagram
+K14n17597,14,0,0,2,+--+++++-++---,,no unknotting crossing in this diagram
+K14n17600,14,0,-2,0,+-------+++++-,,no unknotting crossing in this diagram
+K14n1762,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n17627,14,0,-2,0,+-------+++++-,,no unknotting crossing in this diagram
+K14n17672,14,0,0,2,+---++++-++---,,no unknotting crossing in this diagram
+K14n17706,14,2,2,4,+---+--+-+++++,,no unknotting crossing in this diagram
+K14n17707,14,0,0,2,+---+--+-+++++,,no unknotting crossing in this diagram
+K14n17757,14,0,-2,0,+---+++++-----,,no unknotting crossing in this diagram
+K14n1776,14,2,2,4,+++--++-++-++-,,no unknotting crossing in this diagram
+K14n17775,14,0,0,2,+---+--+-++++-,+4,pos: first 0 >= 0 ok (sharp)
+K14n17789,14,2,2,4,+--+++++-+++--,,no unknotting crossing in this diagram
+K14n17803,14,-2,-2,0,+-------+-+++-,,no unknotting crossing in this diagram
+K14n17826,14,0,-2,0,+---+--++--+-+,,no unknotting crossing in this diagram
+K14n17832,14,-2,-2,0,+--+--++---++-,,no unknotting crossing in this diagram
+K14n17873,14,0,0,2,+--+++------++,,no unknotting crossing in this diagram
+K14n17890,14,2,0,2,+++-++++++----,,no unknotting crossing in this diagram
+K14n17895,14,-2,-2,0,+--+--------++,,no unknotting crossing in this diagram
+K14n18049,14,0,0,2,++++-----+--++,,no unknotting crossing in this diagram
+K14n1805,14,0,0,2,+++----+--+-++,,no unknotting crossing in this diagram
+K14n1806,14,-2,-2,0,+++----++---+-,,no unknotting crossing in this diagram
+K14n18062,14,0,-2,0,+--+----++--++,,no unknotting crossing in this diagram
+K14n1807,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n1808,14,2,2,4,+++--++++++-+-,,no unknotting crossing in this diagram
+K14n181,14,0,-2,0,+--+-------+++,-7,neg: second 0 <= 0 ok (sharp)
+K14n18103,14,0,0,2,+++-+++------+,,no unknotting crossing in this diagram
+K14n1814,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n18145,14,0,-2,0,+---++--++---+,,no unknotting crossing in this diagram
+K14n18191,14,0,0,2,+---+--++++---,,no unknotting crossing in this diagram
+K14n18235,14,0,-2,0,+----++++---++,,no unknotting crossing in this diagram
+K14n18263,14,0,-2,0,+--++--++---++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n18318,14,-2,-2,0,+---+--++-+-+-,,no unknotting crossing in this diagram
+K14n18321,14,0,0,2,+---+--++-+++-,,no unknotting crossing in this diagram
+K14n18323,14,0,0,2,+---+--++-+++-,,no unknotting crossing in this diagram
+K14n18326,14,0,0,2,+---+--++-+++-,,no unknotting crossing in this diagram
+K14n18327,14,-2,-2,0,+---+--++-++--,,no unknotting crossing in this diagram
+K14n18329,14,0,0,2,+--+++++++----,,no unknotting crossing in this diagram
+K14n1833,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n1839,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n184,14,0,-2,0,+--+-----++--+,-7,neg: second 0 <= 0 ok (sharp)
+K14n18408,14,2,2,4,+---+++++++++-,,no unknotting crossing in this diagram
+K14n18414,14,0,0,2,+++-++--++--+-,+5,pos: first 0 >= 0 ok (sharp)
+K14n18425,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n1844,14,4,4,6,+++--++++--+++,,no unknotting crossing in this diagram
+K14n1845,14,2,2,4,+++--++++--+++,,no unknotting crossing in this diagram
+K14n18458,14,2,2,4,+++-++++++----,,no unknotting crossing in this diagram
+K14n18473,14,0,-2,0,+++--------+++,,no unknotting crossing in this diagram
+K14n18479,14,0,-2,0,+--+--++-++---,,no unknotting crossing in this diagram
+K14n18486,14,0,0,2,+++-++++------,,no unknotting crossing in this diagram
+K14n1853,14,0,0,2,+++--++++----+,,no unknotting crossing in this diagram
+K14n18542,14,-2,-2,0,+---+--++++---,,no unknotting crossing in this diagram
+K14n18560,14,2,2,4,+---+--++++++-,,no unknotting crossing in this diagram
+K14n18567,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n18579,14,0,0,2,+---+--+++++--,,no unknotting crossing in this diagram
+K14n1862,14,2,2,4,+++--++++---++,,no unknotting crossing in this diagram
+K14n1864,14,0,0,2,+++-----+++++-,,no unknotting crossing in this diagram
+K14n18668,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n18673,14,0,0,2,+++-++++------,,no unknotting crossing in this diagram
+K14n18707,14,0,0,2,+++---++++----,,no unknotting crossing in this diagram
+K14n18723,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n18747,14,0,0,2,+----+++++++--,,no unknotting crossing in this diagram
+K14n18750,14,2,2,4,+--++-++-+-+++,,no unknotting crossing in this diagram
+K14n18826,14,-2,-4,-2,+-----+++----+,,no unknotting crossing in this diagram
+K14n18830,14,-4,-6,-4,+-----++--+---,,no unknotting crossing in this diagram
+K14n18835,14,-2,-4,-2,+-----++--++--,,no unknotting crossing in this diagram
+K14n18843,14,2,2,4,++++++--++++--,,no unknotting crossing in this diagram
+K14n18844,14,2,0,2,+++---++++--++,+1 +2,pos: first 0 >= 0 ok
+K14n18849,14,0,0,2,+--+++--+++---,,no unknotting crossing in this diagram
+K14n18870,14,0,-2,0,+-----+++++---,,no unknotting crossing in this diagram
+K14n18892,14,0,-2,0,+--++--+-++---,,no unknotting crossing in this diagram
+K14n18915,14,0,0,2,+++--++---+--+,,no unknotting crossing in this diagram
+K14n1895,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n18969,14,0,0,2,+---+--+-++++-,,no unknotting crossing in this diagram
+K14n18979,14,2,0,2,+-----++++++++,,no unknotting crossing in this diagram
+K14n18981,14,0,-2,0,+--+++----++--,-13,neg: second 0 <= 0 ok (sharp)
+K14n18984,14,-2,-2,0,+---+--+---++-,,no unknotting crossing in this diagram
+K14n1899,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n18994,14,0,-2,0,+++---++++----,,no unknotting crossing in this diagram
+K14n1900,14,2,2,4,+++----++++-++,,no unknotting crossing in this diagram
+K14n19001,14,0,-2,0,+++-----++---+,,no unknotting crossing in this diagram
+K14n19005,14,2,2,4,+--+++++--++-+,,no unknotting crossing in this diagram
+K14n1901,14,0,0,2,+++--++-++-+--,,no unknotting crossing in this diagram
+K14n19035,14,0,0,2,+--++--+-++++-,,no unknotting crossing in this diagram
+K14n1905,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n19050,14,0,-2,0,+---++++----++,,no unknotting crossing in this diagram
+K14n19057,14,-2,-2,0,+--++--+---+++,,no unknotting crossing in this diagram
+K14n19071,14,0,0,2,+--++--++++--+,+10,pos: first 0 >= 0 ok (sharp)
+K14n1908,14,0,0,2,+++--++-++---+,+9,pos: first 0 >= 0 ok (sharp)
+K14n1910,14,0,0,2,+++--++--+++--,+9,pos: first 0 >= 0 ok (sharp)
+K14n1916,14,0,-2,0,+++----+++----,-6,neg: second 0 <= 0 ok (sharp)
+K14n19171,14,0,0,2,+++--++---++--,,no unknotting crossing in this diagram
+K14n19175,14,-2,-2,0,+++-------++--,,no unknotting crossing in this diagram
+K14n19178,14,0,-2,0,+++-----++--++,,no unknotting crossing in this diagram
+K14n19186,14,0,-2,0,+----++-+++---,,no unknotting crossing in this diagram
+K14n19195,14,2,2,4,+---++++-++++-,,no unknotting crossing in this diagram
+K14n19202,14,0,0,2,+---++++-++++-,,no unknotting crossing in this diagram
+K14n19224,14,-2,-2,0,+---+--+---++-,,no unknotting crossing in this diagram
+K14n19235,14,0,0,2,+---+--+-+++++,,no unknotting crossing in this diagram
+K14n19236,14,2,2,4,+---++++-+++++,,no unknotting crossing in this diagram
+K14n19238,14,0,0,2,+---+--+---+++,,no unknotting crossing in this diagram
+K14n19265,14,0,-2,0,+----++-+++---,,no unknotting crossing in this diagram
+K14n19280,14,0,0,2,+---+--+-++++-,,no unknotting crossing in this diagram
+K14n19287,14,0,-2,0,+---+++++----+,,no unknotting crossing in this diagram
+K14n1929,14,0,-2,0,+++----++++---,-6,neg: second 0 <= 0 ok (sharp)
+K14n19311,14,0,0,2,+---+--++++++-,,no unknotting crossing in this diagram
+K14n19313,14,0,0,2,+---++++---++-,,no unknotting crossing in this diagram
+K14n19315,14,2,2,4,+---+++++++++-,,no unknotting crossing in this diagram
+K14n19330,14,0,-2,0,+-----+++++-+-,,no unknotting crossing in this diagram
+K14n19336,14,2,2,4,+---+--+-+++++,,no unknotting crossing in this diagram
+K14n19362,14,2,2,4,+--++--+-+++++,,no unknotting crossing in this diagram
+K14n19367,14,0,0,2,+--++--+---+++,,no unknotting crossing in this diagram
+K14n19369,14,0,0,2,+--++--++++--+,,no unknotting crossing in this diagram
+K14n1941,14,2,0,2,+++--+---++-++,,no unknotting crossing in this diagram
+K14n19426,14,0,0,2,+---+--+++-++-,,no unknotting crossing in this diagram
+K14n19463,14,-2,-2,0,+---+----+-++-,,no unknotting crossing in this diagram
+K14n19481,14,2,2,4,+---+++--+-+++,,no unknotting crossing in this diagram
+K14n19482,14,0,0,2,+---+++--+-+++,,no unknotting crossing in this diagram
+K14n19518,14,0,0,2,+---+--+++-++-,,no unknotting crossing in this diagram
+K14n1952,14,2,2,4,+++--++-++++--,,no unknotting crossing in this diagram
+K14n19583,14,2,2,4,+---+--+++-+++,,no unknotting crossing in this diagram
+K14n19631,14,0,0,2,+---+----+-+++,,no unknotting crossing in this diagram
+K14n19632,14,0,0,2,+---+++--+-+++,+6,pos: first 0 >= 0 ok (sharp)
+K14n19677,14,0,0,2,+++++-++-----+,,no unknotting crossing in this diagram
+K14n19734,14,0,0,2,+-----++-++-++,,no unknotting crossing in this diagram
+K14n1976,14,-2,-4,-2,+++++---------,,no unknotting crossing in this diagram
+K14n19802,14,-2,-2,0,+++--+----+-++,-4,neg: second 0 <= 0 ok
+K14n1983,14,0,0,2,+++--++-++++--,,no unknotting crossing in this diagram
+K14n19843,14,0,0,2,+++--+++--+-++,,no unknotting crossing in this diagram
+K14n19867,14,0,0,2,+---+--++--+++,,no unknotting crossing in this diagram
+K14n1991,14,0,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n2007,14,0,0,2,+++--++---++--,,no unknotting crossing in this diagram
+K14n20079,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n20094,14,4,2,4,++--+-++++++++,,no unknotting crossing in this diagram
+K14n20129,14,-2,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n2014,14,4,4,6,+++--++++++--+,,no unknotting crossing in this diagram
+K14n2015,14,2,2,4,+++--++++++--+,,no unknotting crossing in this diagram
+K14n20152,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n2016,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n2017,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n20176,14,-4,-4,-2,+++++---------,,no unknotting crossing in this diagram
+K14n20179,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n20195,14,0,0,2,+++++----++---,,no unknotting crossing in this diagram
+K14n20200,14,0,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n20203,14,0,0,2,+++++----++---,,no unknotting crossing in this diagram
+K14n20213,14,0,0,2,+++++-------++,,no unknotting crossing in this diagram
+K14n20218,14,0,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n20220,14,0,0,2,+++++--++-----,,no unknotting crossing in this diagram
+K14n20243,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n20263,14,-2,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n20272,14,0,-2,0,+----+++++---+,,no unknotting crossing in this diagram
+K14n20278,14,0,-2,0,+----+++-+++--,,no unknotting crossing in this diagram
+K14n20288,14,0,-2,0,+----+++++--+-,,no unknotting crossing in this diagram
+K14n20294,14,0,-2,0,+----+++---+++,,no unknotting crossing in this diagram
+K14n2032,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n2033,14,0,0,2,+++--++++----+,,no unknotting crossing in this diagram
+K14n20337,14,-2,-2,0,+----+--+--++-,,no unknotting crossing in this diagram
+K14n2034,14,2,2,4,+++--++++----+,,no unknotting crossing in this diagram
+K14n20347,14,-2,-2,0,+----++-----++,,no unknotting crossing in this diagram
+K14n2035,14,0,0,2,+++--++----+++,,no unknotting crossing in this diagram
+K14n2036,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n20360,14,0,0,2,+++++-++--+---,,no unknotting crossing in this diagram
+K14n20416,14,0,0,2,+++++-++----+-,,no unknotting crossing in this diagram
+K14n20421,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n20435,14,-4,-4,-2,+++++---------,,no unknotting crossing in this diagram
+K14n20438,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n20461,14,2,2,4,+++--++++--+++,,no unknotting crossing in this diagram
+K14n20465,14,-2,-2,0,+++++-++------,,no unknotting crossing in this diagram
+K14n20490,14,2,2,4,+++---+++++++-,,no unknotting crossing in this diagram
+K14n20497,14,-2,-2,0,+++++-++------,,no unknotting crossing in this diagram
+K14n20499,14,2,2,4,+++--++-++++--,,no unknotting crossing in this diagram
+K14n20516,14,2,2,4,+++--++-++-+-+,,no unknotting crossing in this diagram
+K14n20521,14,2,2,4,+++----++-++++,,no unknotting crossing in this diagram
+K14n20528,14,2,2,4,+++--++-++--++,,no unknotting crossing in this diagram
+K14n20536,14,0,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n20541,14,2,2,4,+++---++--++++,,no unknotting crossing in this diagram
+K14n20562,14,0,-2,0,++--+-++--++--,,no unknotting crossing in this diagram
+K14n20575,14,0,-2,0,++--+-++--++--,,no unknotting crossing in this diagram
+K14n206,14,2,0,2,+--+----++++++,,no unknotting crossing in this diagram
+K14n20636,14,0,0,2,+++++-++----+-,,no unknotting crossing in this diagram
+K14n20664,14,-2,-2,0,+++++-++------,,no unknotting crossing in this diagram
+K14n20674,14,0,0,2,+++++---++--+-,,no unknotting crossing in this diagram
+K14n20683,14,-2,-2,0,+++++---++----,,no unknotting crossing in this diagram
+K14n2069,14,-2,-4,-2,+++----+-----+,,no unknotting crossing in this diagram
+K14n20695,14,0,-2,0,++--+---+++---,,no unknotting crossing in this diagram
+K14n20699,14,0,-2,0,++--+-++----+-,,no unknotting crossing in this diagram
+K14n20704,14,0,0,2,++--+--++-+-++,,no unknotting crossing in this diagram
+K14n20739,14,0,0,2,+++---+--+-++-,+6 +11,pos: first 0 >= 0 ok (sharp)
+K14n20744,14,0,0,2,+++-----++++-+,+11,pos: first 0 >= 0 ok (sharp)
+K14n2075,14,0,-2,0,+++----+-----+,-6,neg: second 0 <= 0 ok (sharp)
+K14n20803,14,0,0,2,+++--++--+--+-,+6 +12,pos: first 0 >= 0 ok (sharp)
+K14n20817,14,0,0,2,+++--++-++--+-,+12,pos: first 0 >= 0 ok (sharp)
+K14n2084,14,2,0,2,+++----++-++-+,,no unknotting crossing in this diagram
+K14n20902,14,0,-2,0,++--+---+--++-,,no unknotting crossing in this diagram
+K14n20904,14,0,0,2,++--+-+-++-+-+,,no unknotting crossing in this diagram
+K14n20907,14,0,-2,0,++--+-+--+--+-,,no unknotting crossing in this diagram
+K14n20910,14,0,-2,0,+----+---+++++,,no unknotting crossing in this diagram
+K14n20919,14,0,-2,0,+----+-+++++--,,no unknotting crossing in this diagram
+K14n2093,14,0,0,2,+++----++++++-,,no unknotting crossing in this diagram
+K14n20949,14,0,0,2,++--+-+++-++--,+10 +11,pos: first 0 >= 0 ok (sharp)
+K14n20951,14,-2,-2,0,+-++--++------,,no unknotting crossing in this diagram
+K14n20986,14,2,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n21006,14,-4,-6,-4,+----+++------,,no unknotting crossing in this diagram
+K14n21015,14,2,0,2,+-+-+++++---++,,no unknotting crossing in this diagram
+K14n21017,14,-2,-4,-2,+-+-+--++-----,,no unknotting crossing in this diagram
+K14n21019,14,2,0,2,++-+----++++++,,no unknotting crossing in this diagram
+K14n21021,14,2,0,2,++--+---++++++,+8,pos: first 0 >= 0 ok
+K14n21039,14,-2,-2,0,+-++--------++,-8,neg: second 0 <= 0 ok
+K14n21043,14,0,0,2,++--+---++++--,,no unknotting crossing in this diagram
+K14n21047,14,0,-2,0,+-+-+++++-----,,no unknotting crossing in this diagram
+K14n21056,14,-4,-4,-2,+-++----------,,no unknotting crossing in this diagram
+K14n21084,14,0,0,2,+--++--+-++--+,,no unknotting crossing in this diagram
+K14n2114,14,0,0,2,+++----+++---+,,no unknotting crossing in this diagram
+K14n21170,14,0,0,2,+--++-+--++--+,,no unknotting crossing in this diagram
+K14n21245,14,0,0,2,+-++--++---++-,,no unknotting crossing in this diagram
+K14n21261,14,2,2,4,++--+---++++++,,no unknotting crossing in this diagram
+K14n21266,14,-4,-6,-4,+----+++------,,no unknotting crossing in this diagram
+K14n21281,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n21296,14,-4,-4,-2,+-++----------,,no unknotting crossing in this diagram
+K14n21303,14,2,0,2,+++++----+-+++,,no unknotting crossing in this diagram
+K14n21309,14,0,0,2,+++--++++-----,+8,pos: first 0 >= 0 ok (sharp)
+K14n21338,14,0,0,2,+++++---------,,no unknotting crossing in this diagram
+K14n21342,14,2,2,4,+++++----++--+,,no unknotting crossing in this diagram
+K14n21363,14,0,0,2,+++++----++--+,,no unknotting crossing in this diagram
+K14n21393,14,2,2,4,++--+++++---++,,no unknotting crossing in this diagram
+K14n21397,14,2,2,4,++--+---++++++,,no unknotting crossing in this diagram
+K14n21421,14,0,0,2,+-+-++++-----+,,no unknotting crossing in this diagram
+K14n21434,14,-2,-2,0,+--+++-------+,,no unknotting crossing in this diagram
+K14n21450,14,0,0,2,+--++-++-++--+,,no unknotting crossing in this diagram
+K14n21467,14,0,0,2,+++--+--+++--+,,no unknotting crossing in this diagram
+K14n21493,14,0,-2,0,+--++----++--+,-8,neg: second 0 <= 0 ok (sharp)
+K14n2150,14,0,0,2,+++--+++----++,+6,pos: first 0 >= 0 ok (sharp)
+K14n21544,14,0,0,2,+++-----+++++-,,no unknotting crossing in this diagram
+K14n2156,14,-2,-4,-2,+++--+-------+,,no unknotting crossing in this diagram
+K14n21572,14,0,0,2,+-++-++----+++,,no unknotting crossing in this diagram
+K14n21573,14,0,-2,0,+-+-+--++-+---,-12 -13,neg: second 0 <= 0 ok (sharp)
+K14n21577,14,0,0,2,++--+--++-+-++,+12 +13,pos: first 0 >= 0 ok (sharp)
+K14n21587,14,0,0,2,+++----++-++-+,,no unknotting crossing in this diagram
+K14n21616,14,0,0,2,+-+-++--++++--,,no unknotting crossing in this diagram
+K14n21619,14,0,0,2,+-+-++---+++--,,no unknotting crossing in this diagram
+K14n2162,14,0,-2,0,+++--+-------+,-6,neg: second 0 <= 0 ok (sharp)
+K14n2171,14,0,-2,0,+++--+-----+++,-6,neg: second 0 <= 0 ok (sharp)
+K14n21730,14,0,0,2,+----++++++--+,,no unknotting crossing in this diagram
+K14n21733,14,0,0,2,+----+--++++++,,no unknotting crossing in this diagram
+K14n2179,14,0,-2,0,+++++--+----+-,,no unknotting crossing in this diagram
+K14n21791,14,-2,-4,-2,+++--++-------,,no unknotting crossing in this diagram
+K14n21792,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n21803,14,-4,-6,-4,+----+++------,,no unknotting crossing in this diagram
+K14n21844,14,-2,-2,0,+-++----++----,,no unknotting crossing in this diagram
+K14n2185,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n2187,14,-2,-2,0,+++-----++----,,no unknotting crossing in this diagram
+K14n21873,14,0,-2,0,+-------++++++,,no unknotting crossing in this diagram
+K14n2188,14,0,0,2,+++-----++-+++,,no unknotting crossing in this diagram
+K14n21930,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n21980,14,2,0,2,+++++++++-----,,no unknotting crossing in this diagram
+K14n22010,14,0,0,2,+----+--++++++,,no unknotting crossing in this diagram
+K14n22039,14,0,0,2,+-++-++-++-+--,,no unknotting crossing in this diagram
+K14n22057,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n22069,14,-2,-4,-2,+++--++-------,,no unknotting crossing in this diagram
+K14n2207,14,0,0,2,+++--++-++---+,,no unknotting crossing in this diagram
+K14n22070,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n22092,14,0,0,2,+-++--++--+-++,,no unknotting crossing in this diagram
+K14n22098,14,0,0,2,+-----+++++-++,+6 +12 +13,pos: first 0 >= 0 ok (sharp)
+K14n2213,14,0,0,2,+++++---++---+,,no unknotting crossing in this diagram
+K14n2215,14,2,2,4,+++--++-++++--,,no unknotting crossing in this diagram
+K14n2216,14,4,4,6,+++--+++++++--,,no unknotting crossing in this diagram
+K14n22163,14,2,2,4,+--+++--++++++,,no unknotting crossing in this diagram
+K14n22169,14,-2,-2,0,+----++++-----,,no unknotting crossing in this diagram
+K14n2217,14,0,0,2,+++--++++--+--,,no unknotting crossing in this diagram
+K14n22180,14,0,0,2,+++--+---++++-,+9,pos: first 0 >= 0 ok (sharp)
+K14n22188,14,0,0,2,+--++++++----+,,no unknotting crossing in this diagram
+K14n22198,14,2,2,4,+----+--++++++,,no unknotting crossing in this diagram
+K14n222,14,2,0,2,+--+--+++--+++,,no unknotting crossing in this diagram
+K14n22220,14,-2,-2,0,+----+----+++-,,no unknotting crossing in this diagram
+K14n22236,14,0,0,2,+----+----++++,,no unknotting crossing in this diagram
+K14n22259,14,0,0,2,+----+--++++++,,no unknotting crossing in this diagram
+K14n22262,14,0,0,2,+----++++++--+,,no unknotting crossing in this diagram
+K14n22265,14,-2,-2,0,++++++--+-----,,no unknotting crossing in this diagram
+K14n22268,14,-2,-2,0,+--++++++-----,,no unknotting crossing in this diagram
+K14n223,14,-2,-4,-2,+--+--++----+-,,no unknotting crossing in this diagram
+K14n2230,14,0,0,2,+++----+++++--,,no unknotting crossing in this diagram
+K14n22300,14,0,0,2,+-++-+----++++,+12 +13,pos: first 0 >= 0 ok (sharp)
+K14n22306,14,0,0,2,+----+--++++++,+12 +13,pos: first 0 >= 0 ok (sharp)
+K14n2235,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n22357,14,2,0,2,+--++++++++---,+3 +4,pos: first 0 >= 0 ok
+K14n224,14,0,-2,0,+--+--++----+-,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n2241,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n22443,14,2,0,2,+--++++++++---,,no unknotting crossing in this diagram
+K14n22446,14,4,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n22488,14,0,-2,0,+--++--+++----,-5,neg: second 0 <= 0 ok (sharp)
+K14n2249,14,2,2,4,+++--++++--++-,,no unknotting crossing in this diagram
+K14n22532,14,0,-2,0,+++++---++----,,no unknotting crossing in this diagram
+K14n2257,14,0,0,2,+++--++---+++-,,no unknotting crossing in this diagram
+K14n22572,14,0,-2,0,+++--++-++----,,no unknotting crossing in this diagram
+K14n22607,14,0,0,2,+-++-+-++++---,,no unknotting crossing in this diagram
+K14n2268,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n22689,14,0,-2,0,++--++++------,,no unknotting crossing in this diagram
+K14n22723,14,0,0,2,+----+++++++--,,no unknotting crossing in this diagram
+K14n22744,14,0,0,2,++--+-++--++-+,,no unknotting crossing in this diagram
+K14n22862,14,0,0,2,+----++--++++-,+6,pos: first 0 >= 0 ok (sharp)
+K14n22875,14,-2,-2,0,+----+++------,,no unknotting crossing in this diagram
+K14n22886,14,-2,-2,0,+----+++------,,no unknotting crossing in this diagram
+K14n2290,14,0,0,2,+++--++----+++,+13,pos: first 0 >= 0 ok (sharp)
+K14n22902,14,0,-2,0,+++++----+--+-,-13,neg: second 0 <= 0 ok (sharp)
+K14n22971,14,2,0,2,+++--++-++-++-,,no unknotting crossing in this diagram
+K14n22981,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n230,14,0,-2,0,+--+----++++--,,no unknotting crossing in this diagram
+K14n23104,14,-2,-2,0,+--++++-------,,no unknotting crossing in this diagram
+K14n23106,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n23117,14,0,0,2,+++--++++++---,,no unknotting crossing in this diagram
+K14n2317,14,0,-2,0,+++----++---++,-6,neg: second 0 <= 0 ok (sharp)
+K14n23175,14,0,0,2,+--++++----+++,,no unknotting crossing in this diagram
+K14n23236,14,-4,-4,-2,++-+----------,,no unknotting crossing in this diagram
+K14n2325,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n23258,14,2,2,4,+-++--++--+++-,,no unknotting crossing in this diagram
+K14n2329,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n2332,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n23328,14,0,0,2,+-++-+--++--++,,no unknotting crossing in this diagram
+K14n23348,14,0,-2,0,+++----++++---,-13,neg: second 0 <= 0 ok (sharp)
+K14n2335,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n23383,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n23413,14,0,-2,0,+--++-++--+---,-12 -13,neg: second 0 <= 0 ok (sharp)
+K14n23446,14,2,2,4,+++--+--+--+++,,no unknotting crossing in this diagram
+K14n23448,14,2,2,4,+--+++--+--+++,,no unknotting crossing in this diagram
+K14n23455,14,0,0,2,+++--+--+--+++,,no unknotting crossing in this diagram
+K14n23457,14,0,0,2,+--+++--+--+++,,no unknotting crossing in this diagram
+K14n23462,14,0,0,2,+++--++++----+,,no unknotting crossing in this diagram
+K14n23464,14,0,0,2,+--++++++----+,,no unknotting crossing in this diagram
+K14n23481,14,-2,-2,0,+++--++++-----,,no unknotting crossing in this diagram
+K14n23484,14,-2,-2,0,+--++++++-----,,no unknotting crossing in this diagram
+K14n23505,14,2,2,4,+----+--++++++,,no unknotting crossing in this diagram
+K14n23510,14,2,2,4,+++--+--++++++,,no unknotting crossing in this diagram
+K14n23511,14,0,0,2,+++--+--+----+,,no unknotting crossing in this diagram
+K14n23514,14,2,2,4,+--+++--++++++,,no unknotting crossing in this diagram
+K14n23515,14,0,0,2,+--+++--+----+,,no unknotting crossing in this diagram
+K14n23524,14,-2,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n23526,14,2,2,4,+--++++++++---,,no unknotting crossing in this diagram
+K14n23533,14,2,2,4,+----+--++++++,,no unknotting crossing in this diagram
+K14n23542,14,0,0,2,+++--+--+++--+,,no unknotting crossing in this diagram
+K14n23549,14,0,0,2,+--+++--+++--+,+5 +10,pos: first 0 >= 0 ok (sharp)
+K14n23551,14,0,0,2,+++--+--++++--,,no unknotting crossing in this diagram
+K14n23559,14,0,0,2,+----+--++++++,,no unknotting crossing in this diagram
+K14n23576,14,-2,-2,0,+++--+--+-----,,no unknotting crossing in this diagram
+K14n23580,14,-2,-2,0,+--+++--+-----,,no unknotting crossing in this diagram
+K14n23586,14,0,0,2,+--++++++++---,,no unknotting crossing in this diagram
+K14n23592,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n23617,14,0,0,2,+----++++++--+,,no unknotting crossing in this diagram
+K14n23624,14,-4,-6,-4,+----+++------,,no unknotting crossing in this diagram
+K14n2366,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n23663,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n23682,14,0,0,2,+-++--+++++---,,no unknotting crossing in this diagram
+K14n23689,14,0,0,2,+-----+++++-++,+6,pos: first 0 >= 0 ok (sharp)
+K14n2369,14,0,-2,0,+++++----++---,,no unknotting crossing in this diagram
+K14n23699,14,0,0,2,+++++--+-----+,,no unknotting crossing in this diagram
+K14n23731,14,2,0,2,+++----+++++++,,no unknotting crossing in this diagram
+K14n2374,14,0,0,2,+++--+++----++,+6,pos: first 0 >= 0 ok (sharp)
+K14n23745,14,2,0,2,+++++++--++---,,no unknotting crossing in this diagram
+K14n23756,14,2,2,4,+++--+---+++++,,no unknotting crossing in this diagram
+K14n23762,14,0,0,2,++++++-----+++,,no unknotting crossing in this diagram
+K14n23764,14,0,0,2,+++--+---+++++,,no unknotting crossing in this diagram
+K14n23775,14,0,0,2,+-++--++-++-+-,,no unknotting crossing in this diagram
+K14n23800,14,-4,-4,-2,++-+----------,,no unknotting crossing in this diagram
+K14n23819,14,0,0,2,+----+---+++++,,no unknotting crossing in this diagram
+K14n23887,14,-2,-2,0,+--+++----++--,,no unknotting crossing in this diagram
+K14n23906,14,0,0,2,+----++--+++++,+5 +6,pos: first 0 >= 0 ok (sharp)
+K14n23920,14,0,0,2,+++--++--+++--,,no unknotting crossing in this diagram
+K14n23970,14,0,-2,0,+++----++--++-,,no unknotting crossing in this diagram
+K14n24010,14,2,0,2,+++++-----++++,,no unknotting crossing in this diagram
+K14n24011,14,-4,-4,-2,+------+--++--,,no unknotting crossing in this diagram
+K14n24027,14,0,-2,0,+--+++++++----,,no unknotting crossing in this diagram
+K14n24090,14,0,0,2,+-++-+----++++,,no unknotting crossing in this diagram
+K14n24096,14,0,0,2,+----+++--++++,,no unknotting crossing in this diagram
+K14n24098,14,0,0,2,+-++-+++++----,,no unknotting crossing in this diagram
+K14n24102,14,0,0,2,+----+++--++++,,no unknotting crossing in this diagram
+K14n2411,14,-2,-4,-2,+--+----+++---,,no unknotting crossing in this diagram
+K14n2412,14,0,0,2,+---++++-++---,,no unknotting crossing in this diagram
+K14n2413,14,2,2,4,+---++++-++++-,,no unknotting crossing in this diagram
+K14n2414,14,0,-2,0,+--+-----++++-,,no unknotting crossing in this diagram
+K14n24157,14,0,-2,0,++--++-+--++--,,no unknotting crossing in this diagram
+K14n2416,14,-2,-2,0,+---++++------,,no unknotting crossing in this diagram
+K14n2417,14,4,4,6,+---++++++-+++,,no unknotting crossing in this diagram
+K14n2418,14,2,2,4,+---++++++-+++,,no unknotting crossing in this diagram
+K14n24190,14,2,0,2,+++++++----++-,,no unknotting crossing in this diagram
+K14n2421,14,0,-2,0,+--+----++--++,,no unknotting crossing in this diagram
+K14n24228,14,0,-2,0,++--+-----++++,,no unknotting crossing in this diagram
+K14n24239,14,0,-2,0,++-+-+++++----,,no unknotting crossing in this diagram
+K14n24275,14,2,0,2,++-+-+++++---+,,no unknotting crossing in this diagram
+K14n24282,14,0,-2,0,++-+-+++++----,,no unknotting crossing in this diagram
+K14n24296,14,2,0,2,++-+-+++++---+,,no unknotting crossing in this diagram
+K14n243,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n2434,14,0,0,2,+---++-----+++,,no unknotting crossing in this diagram
+K14n24374,14,4,4,6,++-+-+++--++++,,no unknotting crossing in this diagram
+K14n2444,14,0,0,2,+---++++---++-,,no unknotting crossing in this diagram
+K14n2446,14,0,-2,0,+--+----+++++-,,no unknotting crossing in this diagram
+K14n2447,14,0,0,2,+---++++-++---,,no unknotting crossing in this diagram
+K14n2448,14,4,4,6,+---++++++++-+,,no unknotting crossing in this diagram
+K14n24482,14,0,0,2,+-++--++++----,+3,pos: first 0 >= 0 ok (sharp)
+K14n2449,14,2,2,4,+---++++++++-+,,no unknotting crossing in this diagram
+K14n24491,14,2,2,4,+++++-+--++---,,no unknotting crossing in this diagram
+K14n2452,14,0,0,2,+---++++++---+,,no unknotting crossing in this diagram
+K14n24528,14,2,0,2,++--+++++++---,+10,pos: first 0 >= 0 ok
+K14n24542,14,2,2,4,+++++---+++---,,no unknotting crossing in this diagram
+K14n24580,14,0,0,2,++--+++--++---,,no unknotting crossing in this diagram
+K14n24621,14,0,0,2,+-++-+++-+----,+2,pos: first 0 >= 0 ok (sharp)
+K14n24691,14,2,2,4,+----+++++++++,,no unknotting crossing in this diagram
+K14n2470,14,0,0,2,+-------++++++,,no unknotting crossing in this diagram
+K14n2493,14,-2,-2,0,+---++++------,,no unknotting crossing in this diagram
+K14n2495,14,-2,-4,-2,+--+-------+++,,no unknotting crossing in this diagram
+K14n24955,14,2,2,4,++++++--++--++,,no unknotting crossing in this diagram
+K14n2497,14,2,2,4,+---++++-++++-,,no unknotting crossing in this diagram
+K14n2498,14,0,-2,0,+--+-----++++-,,no unknotting crossing in this diagram
+K14n24981,14,2,0,2,+-++-+-++-+++-,,no unknotting crossing in this diagram
+K14n2499,14,4,4,6,+---+++++++++-,,no unknotting crossing in this diagram
+K14n25006,14,0,0,2,+-++-+-++---++,+0 +5,pos: first 0 >= 0 ok (sharp)
+K14n2502,14,0,-2,0,+--+----++--++,,no unknotting crossing in this diagram
+K14n25051,14,0,-2,0,+-++-++-----++,,no unknotting crossing in this diagram
+K14n25056,14,0,0,2,+----++---++++,,no unknotting crossing in this diagram
+K14n25075,14,-2,-2,0,+----++-----++,,no unknotting crossing in this diagram
+K14n25115,14,0,0,2,+----++++--+++,,no unknotting crossing in this diagram
+K14n25199,14,-2,-4,-2,+---------++++,,no unknotting crossing in this diagram
+K14n25207,14,-2,-2,0,+----+++++----,,no unknotting crossing in this diagram
+K14n25227,14,2,0,2,+-++-++-++--++,,no unknotting crossing in this diagram
+K14n2532,14,2,0,2,+++---++++--++,,no unknotting crossing in this diagram
+K14n25327,14,2,2,4,+--++++++---++,,no unknotting crossing in this diagram
+K14n25466,14,0,-2,0,+-----++--++++,,no unknotting crossing in this diagram
+K14n255,14,0,0,2,+--+++--++++--,,no unknotting crossing in this diagram
+K14n2550,14,4,4,6,++++++----++++,,no unknotting crossing in this diagram
+K14n2551,14,2,0,2,+++++-++++----,+1 +2,pos: first 0 >= 0 ok
+K14n2554,14,0,0,2,+++--+----++++,+1 +2,pos: first 0 >= 0 ok (sharp)
+K14n2555,14,0,-2,0,+++---++++----,,no unknotting crossing in this diagram
+K14n25554,14,0,0,2,++--+---+++-+-,,no unknotting crossing in this diagram
+K14n25580,14,0,-2,0,+++-------+++-,,no unknotting crossing in this diagram
+K14n256,14,0,-2,0,+--+--++--+++-,,no unknotting crossing in this diagram
+K14n25727,14,2,0,2,++++++++++----,,no unknotting crossing in this diagram
+K14n2573,14,0,0,2,+++--+----++++,,no unknotting crossing in this diagram
+K14n25806,14,-2,-2,0,+----++----++-,,no unknotting crossing in this diagram
+K14n25830,14,0,-2,0,+--+++++++----,,no unknotting crossing in this diagram
+K14n25834,14,2,0,2,+++---++-+++++,,no unknotting crossing in this diagram
+K14n25842,14,0,0,2,+--++++++----+,,no unknotting crossing in this diagram
+K14n25850,14,0,0,2,+-++----++--+-,,no unknotting crossing in this diagram
+K14n25854,14,-2,-2,0,+-++----++----,,no unknotting crossing in this diagram
+K14n25930,14,2,0,2,++++++++++----,,no unknotting crossing in this diagram
+K14n25946,14,0,0,2,++++++++----+-,,no unknotting crossing in this diagram
+K14n25975,14,0,-2,0,+++++---++----,,no unknotting crossing in this diagram
+K14n25980,14,0,-2,0,++--+--+++----,,no unknotting crossing in this diagram
+K14n26016,14,0,-2,0,+----+++--+-++,,no unknotting crossing in this diagram
+K14n26036,14,0,0,2,+----++--+++++,,no unknotting crossing in this diagram
+K14n26039,14,0,-2,0,++--+----++--+,-7 -8,neg: second 0 <= 0 ok (sharp)
+K14n26041,14,-2,-2,0,++--+--++-----,,no unknotting crossing in this diagram
+K14n26082,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n26133,14,0,0,2,+++--+--+--++-,,no unknotting crossing in this diagram
+K14n26140,14,0,0,2,+-++--+++++---,,no unknotting crossing in this diagram
+K14n2615,14,0,0,2,+++++-++------,,no unknotting crossing in this diagram
+K14n26152,14,0,0,2,+--++--++++---,,no unknotting crossing in this diagram
+K14n26311,14,0,-2,0,+----+++++--+-,,no unknotting crossing in this diagram
+K14n26402,14,0,0,2,+--++--++--++-,,no unknotting crossing in this diagram
+K14n2641,14,2,2,4,+++---++++++--,,no unknotting crossing in this diagram
+K14n26557,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n26608,14,0,-2,0,++--+++-++----,,no unknotting crossing in this diagram
+K14n26609,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n26616,14,2,0,2,++--+++-++---+,+13,pos: first 0 >= 0 ok
+K14n26707,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n26842,14,0,0,2,+----+--++++-+,,no unknotting crossing in this diagram
+K14n2686,14,-2,-2,0,+++-------+--+,,no unknotting crossing in this diagram
+K14n26988,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n27078,14,0,-2,0,+--++++++-----,,no unknotting crossing in this diagram
+K14n2730,14,0,0,2,+++--+----++++,,no unknotting crossing in this diagram
+K14n275,14,0,0,2,+--+---++++++-,+7,pos: first 0 >= 0 ok (sharp)
+K14n2753,14,4,4,6,+++++----+++++,,no unknotting crossing in this diagram
+K14n2754,14,2,2,4,+++++----+++++,,no unknotting crossing in this diagram
+K14n2800,14,2,2,4,+++----++-++++,,no unknotting crossing in this diagram
+K14n281,14,2,0,2,+--+----++++++,,no unknotting crossing in this diagram
+K14n285,14,2,0,2,+--+--++---+++,+7,pos: first 0 >= 0 ok
+K14n2856,14,0,0,2,+++-----++++--,,no unknotting crossing in this diagram
+K14n2894,14,0,0,2,+++---++----++,,no unknotting crossing in this diagram
+K14n2910,14,0,0,2,+++----++-+-++,,no unknotting crossing in this diagram
+K14n2926,14,0,0,2,+++--+-+---+++,,no unknotting crossing in this diagram
+K14n2933,14,0,0,2,++++++-+------,,no unknotting crossing in this diagram
+K14n2952,14,0,0,2,+++-----++++--,,no unknotting crossing in this diagram
+K14n2975,14,2,2,4,+++--++---++++,,no unknotting crossing in this diagram
+K14n2978,14,0,-2,0,+++----+---+++,,no unknotting crossing in this diagram
+K14n3027,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n3028,14,0,0,2,+++---++-++--+,,no unknotting crossing in this diagram
+K14n3029,14,2,2,4,+++----++++-++,,no unknotting crossing in this diagram
+K14n303,14,0,0,2,+--+--++--++++,+7,pos: first 0 >= 0 ok (sharp)
+K14n3038,14,0,-2,0,+++-----++++--,,no unknotting crossing in this diagram
+K14n3043,14,0,-2,0,+++--+----+++-,,no unknotting crossing in this diagram
+K14n3051,14,0,0,2,+++++-+-++----,,no unknotting crossing in this diagram
+K14n3058,14,0,0,2,+++---+-++++--,,no unknotting crossing in this diagram
+K14n3077,14,0,0,2,+++---++++---+,+6,pos: first 0 >= 0 ok (sharp)
+K14n3080,14,0,0,2,+++++-++-----+,,no unknotting crossing in this diagram
+K14n3082,14,0,-2,0,+++--+------++,,no unknotting crossing in this diagram
+K14n3101,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n3104,14,0,-2,0,+++++----++---,,no unknotting crossing in this diagram
+K14n3108,14,2,2,4,+++++++++-----,,no unknotting crossing in this diagram
+K14n3115,14,0,0,2,+++--++----+++,+12 +13,pos: first 0 >= 0 ok (sharp)
+K14n312,14,0,0,2,+--+++--+++---,,no unknotting crossing in this diagram
+K14n3148,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n3154,14,2,2,4,+++--+--+--+++,,no unknotting crossing in this diagram
+K14n3156,14,2,2,4,+++++----+++++,,no unknotting crossing in this diagram
+K14n3157,14,0,0,2,+++--+--+--+++,,no unknotting crossing in this diagram
+K14n3160,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n3163,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n3164,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n318,14,2,0,2,+--+--+++++--+,+6 +7,pos: first 0 >= 0 ok
+K14n3200,14,2,2,4,+++--++++-++--,,no unknotting crossing in this diagram
+K14n324,14,4,2,4,+--+--++++++++,,no unknotting crossing in this diagram
+K14n3251,14,-2,-2,0,+++++-----+---,,no unknotting crossing in this diagram
+K14n3255,14,0,0,2,+++----++++--+,+9 +10,pos: first 0 >= 0 ok (sharp)
+K14n326,14,0,0,2,+--+++--+++---,,no unknotting crossing in this diagram
+K14n3275,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n3276,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n3277,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n3296,14,0,0,2,+++--++--+-++-,,no unknotting crossing in this diagram
+K14n33,14,2,0,2,+--+++---+++++,,no unknotting crossing in this diagram
+K14n3311,14,0,-2,0,+++--++-----++,,no unknotting crossing in this diagram
+K14n3329,14,0,0,2,+++++-++------,,no unknotting crossing in this diagram
+K14n335,14,0,-2,0,+--+--+++----+,,no unknotting crossing in this diagram
+K14n3357,14,0,0,2,+++--+++----++,+13,pos: first 0 >= 0 ok (sharp)
+K14n3366,14,0,0,2,+++--+++----++,,no unknotting crossing in this diagram
+K14n3394,14,0,0,2,+++--++---++--,,no unknotting crossing in this diagram
+K14n341,14,0,-2,0,+--+++--+----+,,no unknotting crossing in this diagram
+K14n342,14,-2,-4,-2,+--+--++-----+,,no unknotting crossing in this diagram
+K14n3435,14,0,0,2,+++++---+++---,,no unknotting crossing in this diagram
+K14n3439,14,0,0,2,+++----+++-++-,,no unknotting crossing in this diagram
+K14n3442,14,2,2,4,+++--++---++++,,no unknotting crossing in this diagram
+K14n3446,14,0,0,2,+++--+++--++--,,no unknotting crossing in this diagram
+K14n350,14,0,-2,0,+--+--++--++--,,no unknotting crossing in this diagram
+K14n3510,14,0,0,2,+++---+-++++--,,no unknotting crossing in this diagram
+K14n3518,14,0,0,2,+++--+--+--+-+,,no unknotting crossing in this diagram
+K14n3522,14,2,2,4,+++--++++--++-,,no unknotting crossing in this diagram
+K14n3541,14,0,0,2,+++--+++-+--+-,+7,pos: first 0 >= 0 ok (sharp)
+K14n356,14,0,-2,0,+--+++----++--,,no unknotting crossing in this diagram
+K14n3561,14,0,-2,0,+++----+--++--,,no unknotting crossing in this diagram
+K14n3572,14,0,0,2,+++----+++++--,,no unknotting crossing in this diagram
+K14n3577,14,2,2,4,+++--++++-++--,,no unknotting crossing in this diagram
+K14n36,14,2,0,2,+--+--+--+++++,+9 +10,pos: first 0 >= 0 ok
+K14n3604,14,4,4,6,+++--++++++--+,,no unknotting crossing in this diagram
+K14n3606,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n3607,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n3608,14,-2,-2,0,+++--+--+----+,,no unknotting crossing in this diagram
+K14n3609,14,0,0,2,+++--+--+----+,+13,pos: first 0 >= 0 ok (sharp)
+K14n3621,14,0,0,2,+++++-++-+----,,no unknotting crossing in this diagram
+K14n3636,14,0,-2,0,+++----+--+--+,,no unknotting crossing in this diagram
+K14n3639,14,0,-2,0,+++------++++-,,no unknotting crossing in this diagram
+K14n3658,14,0,0,2,+++---+++--++-,,no unknotting crossing in this diagram
+K14n3702,14,2,2,4,+++--++++--+++,,no unknotting crossing in this diagram
+K14n3703,14,-2,-2,0,+++--------+-+,,no unknotting crossing in this diagram
+K14n3706,14,2,2,4,+++--+--+--+++,,no unknotting crossing in this diagram
+K14n3707,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n3709,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n3710,14,0,0,2,+++--+--+--++-,+11,pos: first 0 >= 0 ok (sharp)
+K14n3765,14,0,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n377,14,0,-2,0,+--+----+--+++,,no unknotting crossing in this diagram
+K14n3792,14,-2,-4,-2,+++------+---+,,no unknotting crossing in this diagram
+K14n3795,14,0,-2,0,+++------+---+,,no unknotting crossing in this diagram
+K14n3811,14,2,0,2,+++---++-++--+,,no unknotting crossing in this diagram
+K14n3814,14,0,-2,0,+++----+---+-+,,no unknotting crossing in this diagram
+K14n3821,14,2,2,4,+++----++-++++,,no unknotting crossing in this diagram
+K14n3856,14,2,0,2,+++++-----++-+,,no unknotting crossing in this diagram
+K14n3864,14,0,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n3870,14,0,-2,0,+++--++-----++,,no unknotting crossing in this diagram
+K14n391,14,2,0,2,+--+---+++++--,+7,pos: first 0 >= 0 ok
+K14n3928,14,-4,-4,-2,+++----++-----,,no unknotting crossing in this diagram
+K14n3929,14,-2,-2,0,+++----++-----,,no unknotting crossing in this diagram
+K14n3930,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n3936,14,0,0,2,+++----+++++--,,no unknotting crossing in this diagram
+K14n3947,14,2,0,2,+++--+-++--+-+,+11,pos: first 0 >= 0 ok
+K14n3967,14,2,0,2,+++--+-++--+-+,,no unknotting crossing in this diagram
+K14n3981,14,2,2,4,+++--++++++--+,,no unknotting crossing in this diagram
+K14n3983,14,0,0,2,+++----++--++-,,no unknotting crossing in this diagram
+K14n3984,14,-2,-2,0,+++----++-----,-13,neg: second 0 <= 0 ok
+K14n399,14,0,-2,0,+--+--+++++---,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n4013,14,0,0,2,+++--+--++-++-,,no unknotting crossing in this diagram
+K14n4020,14,0,0,2,+++++--++--+--,,no unknotting crossing in this diagram
+K14n4021,14,-2,-2,0,+++----++--+--,,no unknotting crossing in this diagram
+K14n4034,14,0,0,2,+++--+++---++-,,no unknotting crossing in this diagram
+K14n4050,14,0,-2,0,+++--+-++----+,,no unknotting crossing in this diagram
+K14n4056,14,0,-2,0,+++--+-------+,,no unknotting crossing in this diagram
+K14n4063,14,0,0,2,+++----+++--++,+12,pos: first 0 >= 0 ok (sharp)
+K14n4097,14,0,0,2,+++--+++--+--+,+10,pos: first 0 >= 0 ok (sharp)
+K14n4120,14,0,-2,0,+++++----++---,,no unknotting crossing in this diagram
+K14n4123,14,2,0,2,+++++++---++--,,no unknotting crossing in this diagram
+K14n4128,14,0,0,2,+++------++++-,,no unknotting crossing in this diagram
+K14n4131,14,-2,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n4150,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n4151,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n4152,14,2,2,4,+++--+--+--+++,,no unknotting crossing in this diagram
+K14n4154,14,0,0,2,+++--+--+--++-,+11,pos: first 0 >= 0 ok (sharp)
+K14n4161,14,0,0,2,+++----+++++--,+11,pos: first 0 >= 0 ok (sharp)
+K14n417,14,2,0,2,+--+++--++-+-+,,no unknotting crossing in this diagram
+K14n4171,14,-2,-4,-2,+++--+-------+,,no unknotting crossing in this diagram
+K14n4174,14,0,-2,0,+++--+-------+,,no unknotting crossing in this diagram
+K14n4179,14,0,-2,0,+++------++---,,no unknotting crossing in this diagram
+K14n4187,14,0,-2,0,+++---++-++---,,no unknotting crossing in this diagram
+K14n4205,14,2,0,2,+++++--++-++--,,no unknotting crossing in this diagram
+K14n4207,14,-2,-2,0,+++----++-----,,no unknotting crossing in this diagram
+K14n4232,14,0,0,2,+++--+--+---++,,no unknotting crossing in this diagram
+K14n4301,14,2,0,2,+++---++-+++--,+11,pos: first 0 >= 0 ok
+K14n4333,14,2,2,4,+++--+++++++--,,no unknotting crossing in this diagram
+K14n4368,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n4371,14,-2,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n438,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n439,14,0,-2,0,+--+++---++---,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n4390,14,-2,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n4429,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n443,14,-2,-4,-2,+--+++---++---,,no unknotting crossing in this diagram
+K14n4432,14,0,-2,0,+++++------++-,,no unknotting crossing in this diagram
+K14n446,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n449,14,2,0,2,+--+++-++++---,,no unknotting crossing in this diagram
+K14n4506,14,0,0,2,+++++++------+,,no unknotting crossing in this diagram
+K14n4515,14,0,-2,0,+++-----++--++,,no unknotting crossing in this diagram
+K14n4520,14,2,0,2,+----+-+++++++,+10 +11,pos: first 0 >= 0 ok
+K14n4539,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n4549,14,0,-2,0,+--+++--++---+,,no unknotting crossing in this diagram
+K14n4555,14,0,-2,0,+--+++---+++--,,no unknotting crossing in this diagram
+K14n4558,14,-2,-4,-2,+----++----+--,,no unknotting crossing in this diagram
+K14n4559,14,0,-2,0,+----++----+++,-7,neg: second 0 <= 0 ok (sharp)
+K14n4570,14,2,0,2,+--+++---++++-,,no unknotting crossing in this diagram
+K14n4577,14,0,-2,0,+--+++-----++-,,no unknotting crossing in this diagram
+K14n4583,14,0,-2,0,+--+++--++----,,no unknotting crossing in this diagram
+K14n4586,14,0,-2,0,+--+++--++---+,,no unknotting crossing in this diagram
+K14n4590,14,-2,-4,-2,+----+--++----,,no unknotting crossing in this diagram
+K14n4593,14,-2,-4,-2,+--+++++------,,no unknotting crossing in this diagram
+K14n4595,14,0,-2,0,+----+--+++---,,no unknotting crossing in this diagram
+K14n4597,14,2,0,2,+----+--+++++-,,no unknotting crossing in this diagram
+K14n4601,14,0,-2,0,+----+--++++--,-7,neg: second 0 <= 0 ok (sharp)
+K14n4610,14,0,-2,0,+--+++--++--+-,,no unknotting crossing in this diagram
+K14n4616,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n4619,14,2,0,2,+----++++--+++,+7,pos: first 0 >= 0 ok
+K14n4620,14,2,0,2,+----++---++++,,no unknotting crossing in this diagram
+K14n4625,14,2,0,2,+----++++++--+,+7,pos: first 0 >= 0 ok
+K14n4627,14,0,-2,0,+----++-----++,,no unknotting crossing in this diagram
+K14n463,14,0,-2,0,+--+++-++-----,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n4652,14,0,-2,0,+--+--+--++-+-,,no unknotting crossing in this diagram
+K14n4655,14,0,-2,0,+--+------++++,,no unknotting crossing in this diagram
+K14n4669,14,4,4,6,+---++++++++-+,,no unknotting crossing in this diagram
+K14n4670,14,2,2,4,+---++++++++-+,,no unknotting crossing in this diagram
+K14n4678,14,-2,-2,0,+---++-------+,,no unknotting crossing in this diagram
+K14n4682,14,0,0,2,+++++-+--+--+-,,no unknotting crossing in this diagram
+K14n4718,14,0,0,2,+++++------+++,,no unknotting crossing in this diagram
+K14n473,14,2,0,2,+--+++-++---++,,no unknotting crossing in this diagram
+K14n474,14,0,-2,0,+--+++--++-+--,,no unknotting crossing in this diagram
+K14n4755,14,0,-2,0,+++++---++----,,no unknotting crossing in this diagram
+K14n4772,14,0,-2,0,+++++-----++--,,no unknotting crossing in this diagram
+K14n4782,14,0,-2,0,+++---++--++--,-12,neg: second 0 <= 0 ok (sharp)
+K14n4785,14,2,2,4,++++++------++,,no unknotting crossing in this diagram
+K14n487,14,2,0,2,+--+++---++++-,,no unknotting crossing in this diagram
+K14n490,14,0,-2,0,+--+++-----+++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n4912,14,2,2,4,+++++-++++----,,no unknotting crossing in this diagram
+K14n5017,14,0,0,2,+++---+-+++---,,no unknotting crossing in this diagram
+K14n5043,14,2,2,4,+++--+++--+--+,,no unknotting crossing in this diagram
+K14n5044,14,-2,-2,0,+++--+----+--+,-6,neg: second 0 <= 0 ok
+K14n5045,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n5046,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n5047,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n5066,14,0,0,2,+++--++--++---,+6,pos: first 0 >= 0 ok (sharp)
+K14n5083,14,0,0,2,+++--+----+--+,,no unknotting crossing in this diagram
+K14n5084,14,-2,-2,0,+++-----------,,no unknotting crossing in this diagram
+K14n5098,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n5127,14,0,0,2,+++---++----++,,no unknotting crossing in this diagram
+K14n5133,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n5135,14,0,0,2,+++--++--++---,,no unknotting crossing in this diagram
+K14n5141,14,0,-2,0,+++++------++-,,no unknotting crossing in this diagram
+K14n515,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n5154,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n5155,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n516,14,4,2,4,+--+++--++-+++,,no unknotting crossing in this diagram
+K14n517,14,2,0,2,+--+++--++-+++,,no unknotting crossing in this diagram
+K14n5189,14,-2,-2,0,+++------++++-,,no unknotting crossing in this diagram
+K14n5196,14,0,0,2,+++--+++-+----,,no unknotting crossing in this diagram
+K14n521,14,0,-2,0,+--+++--++---+,,no unknotting crossing in this diagram
+K14n5235,14,-2,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n5239,14,0,0,2,+++----++--+++,,no unknotting crossing in this diagram
+K14n524,14,0,-2,0,+--+++-++++---,,no unknotting crossing in this diagram
+K14n5246,14,0,0,2,+++++------+++,,no unknotting crossing in this diagram
+K14n5263,14,-2,-2,0,+++---------++,,no unknotting crossing in this diagram
+K14n5264,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n527,14,0,-2,0,+--+--+++++---,,no unknotting crossing in this diagram
+K14n5284,14,2,0,2,+++++--++---+-,,no unknotting crossing in this diagram
+K14n5288,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n5293,14,-2,-2,0,+++----++-----,-6,neg: second 0 <= 0 ok
+K14n5298,14,0,0,2,+++--+++--+--+,,no unknotting crossing in this diagram
+K14n5314,14,0,-2,0,++++++-------+,,no unknotting crossing in this diagram
+K14n5316,14,0,0,2,+++---++-+++--,,no unknotting crossing in this diagram
+K14n5345,14,2,2,4,+++--+--+++--+,,no unknotting crossing in this diagram
+K14n5346,14,0,0,2,+++--+--+++--+,+5,pos: first 0 >= 0 ok (sharp)
+K14n5347,14,-4,-4,-2,+++------++---,,no unknotting crossing in this diagram
+K14n5348,14,-2,-2,0,+++------++---,-5,neg: second 0 <= 0 ok
+K14n5362,14,0,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n5372,14,2,2,4,+++--++++++---,,no unknotting crossing in this diagram
+K14n5373,14,-2,-2,0,+++----++-----,-9,neg: second 0 <= 0 ok
+K14n5385,14,0,0,2,+++++--++--+--,,no unknotting crossing in this diagram
+K14n5386,14,0,0,2,+++----++----+,,no unknotting crossing in this diagram
+K14n540,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n5407,14,-2,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n5409,14,0,0,2,+++----++--+++,,no unknotting crossing in this diagram
+K14n5417,14,2,2,4,+++----++--+++,,no unknotting crossing in this diagram
+K14n5420,14,0,0,2,+++----++--+++,,no unknotting crossing in this diagram
+K14n5438,14,0,0,2,+++++--++----+,,no unknotting crossing in this diagram
+K14n5442,14,0,0,2,+++------++-++,,no unknotting crossing in this diagram
+K14n5447,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n5450,14,0,0,2,+++--++-----++,,no unknotting crossing in this diagram
+K14n546,14,0,-2,0,+--+--+----+++,,no unknotting crossing in this diagram
+K14n5463,14,0,0,2,+++----++++---,,no unknotting crossing in this diagram
+K14n547,14,2,0,2,+--+++-++++---,,no unknotting crossing in this diagram
+K14n5471,14,2,2,4,+++--++++++---,,no unknotting crossing in this diagram
+K14n5491,14,-2,-2,0,+++----++++---,,no unknotting crossing in this diagram
+K14n55,14,-2,-4,-2,+--+++-++-----,,no unknotting crossing in this diagram
+K14n5502,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n5503,14,0,-2,0,+++++--+---+--,,no unknotting crossing in this diagram
+K14n5514,14,2,2,4,+++--+++--+--+,,no unknotting crossing in this diagram
+K14n5515,14,0,0,2,+++--++++-----,,no unknotting crossing in this diagram
+K14n5518,14,-2,-2,0,+++++-++------,,no unknotting crossing in this diagram
+K14n5527,14,0,-2,0,+++--+-------+,,no unknotting crossing in this diagram
+K14n5558,14,0,0,2,+++--++-++---+,,no unknotting crossing in this diagram
+K14n5595,14,0,0,2,+++--++--++---,,no unknotting crossing in this diagram
+K14n5601,14,0,-2,0,+++++-------++,,no unknotting crossing in this diagram
+K14n566,14,0,-2,0,+--+++------++,,no unknotting crossing in this diagram
+K14n5667,14,0,-2,0,+++++-----++--,,no unknotting crossing in this diagram
+K14n5679,14,0,-2,0,+++++---+----+,,no unknotting crossing in this diagram
+K14n5715,14,0,-2,0,+--+++-----++-,,no unknotting crossing in this diagram
+K14n5739,14,-2,-4,-2,+----++------+,,no unknotting crossing in this diagram
+K14n5741,14,2,0,2,+----++-++++++,,no unknotting crossing in this diagram
+K14n5744,14,2,0,2,+--+++-++--++-,,no unknotting crossing in this diagram
+K14n5745,14,0,-2,0,+--+++-----++-,,no unknotting crossing in this diagram
+K14n5752,14,0,-2,0,+----+--++++--,,no unknotting crossing in this diagram
+K14n5765,14,0,-2,0,+----++--+-+-+,-7 -8,neg: second 0 <= 0 ok (sharp)
+K14n578,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n5787,14,0,-2,0,+----+++---+++,,no unknotting crossing in this diagram
+K14n5790,14,2,0,2,+--+++-++--++-,,no unknotting crossing in this diagram
+K14n5793,14,-2,-4,-2,+----+----+++-,,no unknotting crossing in this diagram
+K14n5794,14,2,0,2,+----+--+++++-,,no unknotting crossing in this diagram
+K14n5795,14,0,-2,0,+----++++----+,-12,neg: second 0 <= 0 ok (sharp)
+K14n58,14,-2,-4,-2,+--+--+++-----,,no unknotting crossing in this diagram
+K14n5804,14,-2,-4,-2,+----+----++--,,no unknotting crossing in this diagram
+K14n5806,14,0,-2,0,+----+--++++--,-12,neg: second 0 <= 0 ok (sharp)
+K14n5807,14,-2,-4,-2,+----++-----++,,no unknotting crossing in this diagram
+K14n5808,14,2,0,2,+----++++---++,,no unknotting crossing in this diagram
+K14n5813,14,0,-2,0,+--+++++-----+,,no unknotting crossing in this diagram
+K14n582,14,0,-2,0,+--+--+++++---,,no unknotting crossing in this diagram
+K14n5823,14,2,2,4,+--++-+++++-++,,no unknotting crossing in this diagram
+K14n5831,14,-2,-2,0,+--++---+----+,,no unknotting crossing in this diagram
+K14n5866,14,0,-2,0,+----+++--+-+-,,no unknotting crossing in this diagram
+K14n5867,14,0,-2,0,+----++----+++,,no unknotting crossing in this diagram
+K14n5880,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n5890,14,0,0,2,+++-----++++-+,,no unknotting crossing in this diagram
+K14n59,14,0,-2,0,+--+++-++-----,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n5917,14,0,0,2,+++++-----+--+,,no unknotting crossing in this diagram
+K14n5982,14,0,-2,0,+++--+-++-+---,,no unknotting crossing in this diagram
+K14n5987,14,0,-2,0,+++----++-+---,,no unknotting crossing in this diagram
+K14n6065,14,0,-2,0,+++++--++-----,,no unknotting crossing in this diagram
+K14n6067,14,-2,-2,0,+++++--------+,,no unknotting crossing in this diagram
+K14n6069,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n6081,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n6084,14,-2,-2,0,+++-----------,,no unknotting crossing in this diagram
+K14n6105,14,0,0,2,+++--++----+++,,no unknotting crossing in this diagram
+K14n6120,14,0,-2,0,+++++----++---,,no unknotting crossing in this diagram
+K14n6137,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n6142,14,2,2,4,+++----++++--+,,no unknotting crossing in this diagram
+K14n6151,14,-2,-2,0,+++----++-----,,no unknotting crossing in this diagram
+K14n6166,14,0,0,2,+++----++----+,,no unknotting crossing in this diagram
+K14n6169,14,0,0,2,+++----++++--+,+13,pos: first 0 >= 0 ok (sharp)
+K14n6172,14,0,0,2,+++--++-++---+,,no unknotting crossing in this diagram
+K14n6183,14,0,-2,0,+++-------++++,,no unknotting crossing in this diagram
+K14n619,14,0,-2,0,+--+--++++--+-,,no unknotting crossing in this diagram
+K14n6196,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n62,14,0,-2,0,+--+--+++-----,,no unknotting crossing in this diagram
+K14n6206,14,2,2,4,+++--++-++-+-+,,no unknotting crossing in this diagram
+K14n6214,14,-2,-2,0,+++------++---,,no unknotting crossing in this diagram
+K14n6219,14,-2,-2,0,+++++---------,,no unknotting crossing in this diagram
+K14n6224,14,0,0,2,+++--++----+++,,no unknotting crossing in this diagram
+K14n6230,14,0,0,2,+++------++--+,,no unknotting crossing in this diagram
+K14n6250,14,0,0,2,+++++--+-----+,,no unknotting crossing in this diagram
+K14n6254,14,0,-2,0,+++----+--++--,,no unknotting crossing in this diagram
+K14n6258,14,2,2,4,+++----++++--+,,no unknotting crossing in this diagram
+K14n6261,14,0,0,2,+++----++++--+,+13,pos: first 0 >= 0 ok (sharp)
+K14n628,14,2,0,2,+--+--+--+++++,+13,pos: first 0 >= 0 ok
+K14n629,14,0,-2,0,+--+--++--+++-,-13,neg: second 0 <= 0 ok (sharp)
+K14n6291,14,0,0,2,+++--++----+++,,no unknotting crossing in this diagram
+K14n6314,14,0,-2,0,+----++++----+,,no unknotting crossing in this diagram
+K14n6317,14,2,0,2,+----++++++--+,,no unknotting crossing in this diagram
+K14n6318,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n6331,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n6349,14,4,4,6,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n6350,14,2,2,4,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n6362,14,4,4,6,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n6367,14,2,2,4,+--++-+++++++-,,no unknotting crossing in this diagram
+K14n6390,14,-2,-4,-2,+--+++---++---,,no unknotting crossing in this diagram
+K14n6426,14,0,0,2,+-----++++++--,+10 +11,pos: first 0 >= 0 ok (sharp)
+K14n6437,14,2,0,2,+++-+-+-+--+++,,no unknotting crossing in this diagram
+K14n6449,14,0,-2,0,+++-+-+-+----+,,no unknotting crossing in this diagram
+K14n6453,14,2,0,2,+++-+-+-+----+,,no unknotting crossing in this diagram
+K14n6466,14,0,0,2,+--++-+---++-+,,no unknotting crossing in this diagram
+K14n6478,14,2,2,4,+--+-+-+--++++,,no unknotting crossing in this diagram
+K14n6486,14,0,0,2,+--+++---+++++,+5,pos: first 0 >= 0 ok (sharp)
+K14n6487,14,0,0,2,+--+-+-+--++++,,no unknotting crossing in this diagram
+K14n6493,14,0,-2,0,+--+----+-++++,-4,neg: second 0 <= 0 ok (sharp)
+K14n6525,14,-2,-4,-2,+--+----+---++,,no unknotting crossing in this diagram
+K14n6535,14,-2,-2,0,+--+----++++--,,no unknotting crossing in this diagram
+K14n654,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n6545,14,-2,-2,0,+--+--+++-----,,no unknotting crossing in this diagram
+K14n6555,14,-4,-4,-2,+--+----+-----,,no unknotting crossing in this diagram
+K14n6576,14,0,0,2,+--+--+++--++-,,no unknotting crossing in this diagram
+K14n6586,14,2,2,4,+--+----++++++,,no unknotting crossing in this diagram
+K14n6587,14,0,0,2,+--+----++++++,+0,pos: first 0 >= 0 ok (sharp)
+K14n6602,14,0,-2,0,+--+--+++++---,,no unknotting crossing in this diagram
+K14n6611,14,0,0,2,+--+--+++--+++,,no unknotting crossing in this diagram
+K14n6632,14,-2,-2,0,+--+----+++---,,no unknotting crossing in this diagram
+K14n664,14,-2,-4,-2,+--+------++--,,no unknotting crossing in this diagram
+K14n6640,14,0,0,2,+--++--+-++--+,,no unknotting crossing in this diagram
+K14n6652,14,0,-2,0,+--++--+-++---,,no unknotting crossing in this diagram
+K14n6653,14,0,-2,0,+--++--+----++,,no unknotting crossing in this diagram
+K14n6667,14,2,0,2,+++++++++-----,,no unknotting crossing in this diagram
+K14n668,14,0,-2,0,+--+--+++++---,,no unknotting crossing in this diagram
+K14n6696,14,2,0,2,+++++++++-----,,no unknotting crossing in this diagram
+K14n6713,14,0,0,2,+--+-+-+++--+-,,no unknotting crossing in this diagram
+K14n6727,14,0,-2,0,+--+-++-+---+-,,no unknotting crossing in this diagram
+K14n6733,14,0,0,2,+--+++++---+--,+0,pos: first 0 >= 0 ok (sharp)
+K14n6737,14,0,0,2,+--++--++--++-,,no unknotting crossing in this diagram
+K14n674,14,0,-2,0,+--+---++++---,,no unknotting crossing in this diagram
+K14n6746,14,-2,-2,0,+--+-----++++-,,no unknotting crossing in this diagram
+K14n6760,14,-2,-2,0,+--+----++--++,,no unknotting crossing in this diagram
+K14n6769,14,0,0,2,+--+----++++--,,no unknotting crossing in this diagram
+K14n6777,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n6785,14,0,0,2,+--+++--++++--,,no unknotting crossing in this diagram
+K14n6791,14,0,-2,0,+--+----+++-++,,no unknotting crossing in this diagram
+K14n6810,14,-2,-2,0,+--+------++-+,,no unknotting crossing in this diagram
+K14n6813,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n6846,14,-2,-2,0,+--+++----+---,,no unknotting crossing in this diagram
+K14n6847,14,0,-2,0,+--+------++++,,no unknotting crossing in this diagram
+K14n6848,14,0,0,2,+--+++++-----+,,no unknotting crossing in this diagram
+K14n6876,14,-2,-4,-2,+--+--------++,,no unknotting crossing in this diagram
+K14n6906,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n6947,14,-4,-4,-2,+--+-----+----,,no unknotting crossing in this diagram
+K14n6949,14,0,-2,0,+--+-++-+----+,,no unknotting crossing in this diagram
+K14n6955,14,0,0,2,+--++--+-++--+,,no unknotting crossing in this diagram
+K14n6957,14,2,0,2,+--+++++-++---,,no unknotting crossing in this diagram
+K14n6969,14,0,-2,0,+--+++--++---+,,no unknotting crossing in this diagram
+K14n6988,14,0,-2,0,+--++--++---+-,,no unknotting crossing in this diagram
+K14n6991,14,-2,-2,0,+--+----++-++-,,no unknotting crossing in this diagram
+K14n7001,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n7004,14,0,0,2,+--+-++---+++-,,no unknotting crossing in this diagram
+K14n7006,14,2,0,2,+--+++++-+++--,,no unknotting crossing in this diagram
+K14n702,14,0,-2,0,+--+++--++----,,no unknotting crossing in this diagram
+K14n7022,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n7032,14,0,0,2,+--+++++-----+,,no unknotting crossing in this diagram
+K14n7081,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n709,14,-2,-4,-2,+--+--+--++---,,no unknotting crossing in this diagram
+K14n7097,14,2,0,2,+++++++-----++,,no unknotting crossing in this diagram
+K14n7100,14,2,2,4,+++++++-++--+-,,no unknotting crossing in this diagram
+K14n7139,14,2,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n7140,14,4,2,4,++++--+++--+++,,no unknotting crossing in this diagram
+K14n7155,14,2,0,2,+--+-++--++++-,+9,pos: first 0 >= 0 ok
+K14n7166,14,0,-2,0,+--++--+----++,,no unknotting crossing in this diagram
+K14n7202,14,0,0,2,+--+----++++--,,no unknotting crossing in this diagram
+K14n7226,14,4,2,4,+--+++++-++++-,,no unknotting crossing in this diagram
+K14n7228,14,0,-2,0,+--+----++--++,-10 -11,neg: second 0 <= 0 ok (sharp)
+K14n7238,14,2,0,2,+--+++++-++++-,,no unknotting crossing in this diagram
+K14n7240,14,0,-2,0,+--++--+---++-,,no unknotting crossing in this diagram
+K14n7254,14,-2,-4,-2,+--++--+-+----,,no unknotting crossing in this diagram
+K14n7289,14,4,2,4,+--+-++-++++++,,no unknotting crossing in this diagram
+K14n7290,14,0,0,2,+--++--+--++-+,+4,pos: first 0 >= 0 ok (sharp)
+K14n7323,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n7324,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n7331,14,2,0,2,+++++++-------,+1 +2,pos: first 0 >= 0 ok
+K14n7344,14,2,0,2,++++--+++--++-,,no unknotting crossing in this diagram
+K14n7367,14,-2,-2,0,+--+----+++--+,-7,neg: second 0 <= 0 ok
+K14n7400,14,0,-2,0,+--+----++--++,,no unknotting crossing in this diagram
+K14n7402,14,0,-2,0,+--+++--+++---,,no unknotting crossing in this diagram
+K14n7403,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n7405,14,-2,-4,-2,+--+----++--+-,,no unknotting crossing in this diagram
+K14n7411,14,2,0,2,+--+++----++++,,no unknotting crossing in this diagram
+K14n7421,14,0,-2,0,+--+++----++--,,no unknotting crossing in this diagram
+K14n7423,14,0,-2,0,+--+----+--+++,,no unknotting crossing in this diagram
+K14n7425,14,-2,-4,-2,+--+----++--+-,,no unknotting crossing in this diagram
+K14n7429,14,2,0,2,+--+++--+++++-,,no unknotting crossing in this diagram
+K14n7437,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n7439,14,2,0,2,+--+++----++++,+5,pos: first 0 >= 0 ok
+K14n7443,14,0,-2,0,+--+++------++,,no unknotting crossing in this diagram
+K14n7451,14,2,0,2,+--+++----++++,,no unknotting crossing in this diagram
+K14n7459,14,0,-2,0,+--+-----++-+-,,no unknotting crossing in this diagram
+K14n7474,14,-2,-4,-2,+--++--+-+----,,no unknotting crossing in this diagram
+K14n7481,14,0,-2,0,+--++--+-+++--,,no unknotting crossing in this diagram
+K14n7488,14,0,-2,0,+--++--+--+---,,no unknotting crossing in this diagram
+K14n7492,14,2,0,2,+--+----++++++,,no unknotting crossing in this diagram
+K14n7493,14,-2,-4,-2,+--++--+-+----,,no unknotting crossing in this diagram
+K14n7494,14,0,-2,0,+--++--+-+----,,no unknotting crossing in this diagram
+K14n7528,14,-2,-2,0,+++-++--+-----,,no unknotting crossing in this diagram
+K14n7536,14,0,0,2,+++-+-++------,+6,pos: first 0 >= 0 ok (sharp)
+K14n7552,14,2,2,4,+++--+++-++--+,,no unknotting crossing in this diagram
+K14n7553,14,-2,-4,-2,+++--------++-,,no unknotting crossing in this diagram
+K14n7573,14,0,0,2,+-----++-++++-,,no unknotting crossing in this diagram
+K14n7577,14,0,0,2,+--+++---++++-,,no unknotting crossing in this diagram
+K14n7584,14,2,2,4,+-----++++-+++,,no unknotting crossing in this diagram
+K14n7595,14,0,0,2,+-----++++--++,,no unknotting crossing in this diagram
+K14n7599,14,0,0,2,+--+++--++--++,,no unknotting crossing in this diagram
+K14n7622,14,2,2,4,+-----++++++-+,,no unknotting crossing in this diagram
+K14n7625,14,0,0,2,+-----++++++-+,,no unknotting crossing in this diagram
+K14n7666,14,-4,-6,-4,+----+++------,,no unknotting crossing in this diagram
+K14n7668,14,-2,-4,-2,+----+++------,,no unknotting crossing in this diagram
+K14n7677,14,0,0,2,+--+++---++++-,,no unknotting crossing in this diagram
+K14n7684,14,0,0,2,+--+++--++--++,,no unknotting crossing in this diagram
+K14n769,14,0,-2,0,+--+------++++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n770,14,-2,-4,-2,+--+------++++,,no unknotting crossing in this diagram
+K14n7702,14,2,2,4,+++++++-+-+---,,no unknotting crossing in this diagram
+K14n7711,14,0,0,2,+++----+-+++--,,no unknotting crossing in this diagram
+K14n7715,14,0,-2,0,+++-+-+---++--,,no unknotting crossing in this diagram
+K14n7719,14,2,0,2,+++--+++--+-+-,,no unknotting crossing in this diagram
+K14n7720,14,2,2,4,+++--+++-+++--,,no unknotting crossing in this diagram
+K14n7779,14,4,2,4,++++-+-++-+++-,,no unknotting crossing in this diagram
+K14n7782,14,0,-2,0,+++----+-+--++,,no unknotting crossing in this diagram
+K14n7785,14,0,-2,0,+++-++---+---+,-8,neg: second 0 <= 0 ok (sharp)
+K14n7788,14,0,0,2,+++-++-----+++,+4,pos: first 0 >= 0 ok (sharp)
+K14n7806,14,0,0,2,+++++----+---+,,no unknotting crossing in this diagram
+K14n7807,14,0,0,2,+++++----+-++-,,no unknotting crossing in this diagram
+K14n7812,14,2,0,2,+++--++--++--+,+1 +2,pos: first 0 >= 0 ok
+K14n7822,14,2,0,2,+++-+-+++-++--,,no unknotting crossing in this diagram
+K14n7824,14,2,0,2,+++-++---+--++,,no unknotting crossing in this diagram
+K14n7829,14,-2,-4,-2,+++------+--+-,,no unknotting crossing in this diagram
+K14n7863,14,2,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n7870,14,2,0,2,+++--+++--+--+,,no unknotting crossing in this diagram
+K14n788,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n7901,14,0,0,2,+++++----+-++-,+4,pos: first 0 >= 0 ok (sharp)
+K14n7929,14,2,0,2,+++--++--+++--,,no unknotting crossing in this diagram
+K14n7951,14,0,0,2,+++++----+---+,,no unknotting crossing in this diagram
+K14n7954,14,2,0,2,+++++--++--++-,+1 +2,pos: first 0 >= 0 ok
+K14n7960,14,0,-2,0,+++----++--++-,,no unknotting crossing in this diagram
+K14n7981,14,2,0,2,++++-+----++--,,no unknotting crossing in this diagram
+K14n7992,14,4,2,4,+++++++-++--+-,,no unknotting crossing in this diagram
+K14n8001,14,2,0,2,+++-----++-+++,+0,pos: first 0 >= 0 ok
+K14n8004,14,2,0,2,+++++---++---+,,no unknotting crossing in this diagram
+K14n8010,14,2,2,4,+++-----++++++,,no unknotting crossing in this diagram
+K14n8033,14,2,2,4,+---++++---+++,,no unknotting crossing in this diagram
+K14n8046,14,2,0,2,+----+-+++++-+,,no unknotting crossing in this diagram
+K14n8047,14,0,0,2,+-----+-++++++,,no unknotting crossing in this diagram
+K14n8053,14,0,-2,0,+--++++-----+-,,no unknotting crossing in this diagram
+K14n8059,14,0,-2,0,+---++-----+++,-10,neg: second 0 <= 0 ok (sharp)
+K14n8070,14,0,0,2,+--+----++++++,,no unknotting crossing in this diagram
+K14n8073,14,-2,-4,-2,+--+------+-++,,no unknotting crossing in this diagram
+K14n8083,14,0,0,2,+---++++++-+--,,no unknotting crossing in this diagram
+K14n8086,14,0,-2,0,+---+-++--++--,,no unknotting crossing in this diagram
+K14n8090,14,2,0,2,+--+++--++-+++,+5,pos: first 0 >= 0 ok
+K14n8094,14,0,-2,0,+--+----+++-++,-4,neg: second 0 <= 0 ok (sharp)
+K14n8103,14,2,2,4,+--+++----++++,,no unknotting crossing in this diagram
+K14n8109,14,0,0,2,+--+++----++++,,no unknotting crossing in this diagram
+K14n812,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n8120,14,0,0,2,+---++++---+++,,no unknotting crossing in this diagram
+K14n8128,14,0,0,2,+--+++----++++,,no unknotting crossing in this diagram
+K14n8142,14,0,0,2,+---++--++-+++,+4,pos: first 0 >= 0 ok (sharp)
+K14n8146,14,2,0,2,+---+-+++++++-,,no unknotting crossing in this diagram
+K14n815,14,0,-2,0,+--+--+++++---,,no unknotting crossing in this diagram
+K14n8159,14,0,0,2,+---++--++-+++,,no unknotting crossing in this diagram
+K14n8163,14,0,0,2,+---++++++-+--,,no unknotting crossing in this diagram
+K14n8186,14,-2,-4,-2,+--+----+++---,,no unknotting crossing in this diagram
+K14n8199,14,0,-2,0,+--+----+++---,,no unknotting crossing in this diagram
+K14n8204,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n8209,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n8210,14,2,2,4,+---++++++-++-,,no unknotting crossing in this diagram
+K14n8216,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n8217,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n8220,14,0,-2,0,+--+--++--+++-,,no unknotting crossing in this diagram
+K14n8224,14,-2,-4,-2,+--+--++--+---,,no unknotting crossing in this diagram
+K14n8225,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n8227,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n8239,14,0,-2,0,+--+-+++--+---,,no unknotting crossing in this diagram
+K14n8244,14,0,-2,0,+--+--++--+++-,,no unknotting crossing in this diagram
+K14n8247,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n8257,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n8258,14,0,-2,0,+--+-+++--+---,,no unknotting crossing in this diagram
+K14n8262,14,0,-2,0,+--+++-----+++,,no unknotting crossing in this diagram
+K14n8292,14,2,0,2,+---++--++-+++,,no unknotting crossing in this diagram
+K14n8324,14,2,2,4,+++++----+++-+,,no unknotting crossing in this diagram
+K14n8327,14,2,0,2,+++----++-++-+,,no unknotting crossing in this diagram
+K14n8346,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n8349,14,0,-2,0,++++--+--+----,,no unknotting crossing in this diagram
+K14n8371,14,0,0,2,+++----++++--+,+7 +8,pos: first 0 >= 0 ok (sharp)
+K14n8376,14,4,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n8379,14,-2,-4,-2,++++--+-------,,no unknotting crossing in this diagram
+K14n8382,14,2,0,2,+++++++--++---,,no unknotting crossing in this diagram
+K14n8384,14,2,2,4,+++++++++-----,,no unknotting crossing in this diagram
+K14n8390,14,0,0,2,+++-++---++--+,,no unknotting crossing in this diagram
+K14n8393,14,4,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n8416,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n8423,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n8426,14,2,0,2,+++-++----++++,,no unknotting crossing in this diagram
+K14n8433,14,0,-2,0,+++----++----+,,no unknotting crossing in this diagram
+K14n8438,14,-2,-4,-2,++++--+-------,,no unknotting crossing in this diagram
+K14n8443,14,2,2,4,+++++++--++--+,,no unknotting crossing in this diagram
+K14n8450,14,2,0,2,++++--+----+++,+1 +2,pos: first 0 >= 0 ok
+K14n8451,14,0,0,2,+++-++-++---++,,no unknotting crossing in this diagram
+K14n8460,14,2,0,2,++++--++++----,+3,pos: first 0 >= 0 ok
+K14n8463,14,2,2,4,+++-++-++-+++-,,no unknotting crossing in this diagram
+K14n8464,14,0,0,2,+++----++-+++-,+7 +8,pos: first 0 >= 0 ok (sharp)
+K14n8475,14,2,0,2,+++++++-----++,,no unknotting crossing in this diagram
+K14n8477,14,2,0,2,+++++++---++--,+1 +2,pos: first 0 >= 0 ok
+K14n848,14,2,0,2,+--+++++---+++,,no unknotting crossing in this diagram
+K14n8483,14,0,-2,0,+++----++-----,-3 -12 -13,neg: second 0 <= 0 ok (sharp)
+K14n8493,14,2,0,2,+++++++++-----,,no unknotting crossing in this diagram
+K14n8494,14,2,0,2,+++++++-----++,,no unknotting crossing in this diagram
+K14n8503,14,0,-2,0,+++------+++--,,no unknotting crossing in this diagram
+K14n8532,14,0,-2,0,+--+++++-++---,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n8537,14,0,0,2,+--+--++-++++-,,no unknotting crossing in this diagram
+K14n8542,14,0,0,2,+--+--++++--++,,no unknotting crossing in this diagram
+K14n8571,14,0,-2,0,+--+++++++----,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n8602,14,0,0,2,+-----++++++-+,,no unknotting crossing in this diagram
+K14n8607,14,0,-2,0,+--+--++--++-+,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n8609,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n8621,14,0,0,2,+---++++-----+,,no unknotting crossing in this diagram
+K14n8624,14,0,-2,0,+-----++++---+,,no unknotting crossing in this diagram
+K14n8627,14,-4,-4,-2,+-------++--+-,,no unknotting crossing in this diagram
+K14n8632,14,2,0,2,+--++-++++---+,+6,pos: first 0 >= 0 ok
+K14n8657,14,2,2,4,+--+++----++++,,no unknotting crossing in this diagram
+K14n866,14,-2,-4,-2,+--+--+--++---,,no unknotting crossing in this diagram
+K14n8668,14,0,-2,0,+--+++--++---+,,no unknotting crossing in this diagram
+K14n867,14,0,-2,0,+--+------++++,,no unknotting crossing in this diagram
+K14n8679,14,0,-2,0,+--+----+++++-,,no unknotting crossing in this diagram
+K14n868,14,4,2,4,+--+--++++++++,,no unknotting crossing in this diagram
+K14n8684,14,-2,-4,-2,+--+---+--++--,,no unknotting crossing in this diagram
+K14n8689,14,2,2,4,+---+--+++-+++,,no unknotting crossing in this diagram
+K14n8691,14,2,2,4,+---++++++-+++,,no unknotting crossing in this diagram
+K14n8693,14,2,0,2,+--+++++---+++,,no unknotting crossing in this diagram
+K14n8710,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n8717,14,0,0,2,+---+---++-+++,,no unknotting crossing in this diagram
+K14n8718,14,-2,-2,0,+---+------+++,,no unknotting crossing in this diagram
+K14n8731,14,-2,-4,-2,+--+----++----,,no unknotting crossing in this diagram
+K14n8732,14,2,0,2,+--+++--++++--,+4 +5,pos: first 0 >= 0 ok
+K14n8748,14,-2,-4,-2,+------+--++--,,no unknotting crossing in this diagram
+K14n8757,14,-4,-4,-2,+++-----------,,no unknotting crossing in this diagram
+K14n8760,14,2,2,4,+++--++--++-++,,no unknotting crossing in this diagram
+K14n8765,14,0,0,2,++++--+++-----,,no unknotting crossing in this diagram
+K14n8784,14,-6,-6,-4,+++-----------,,no unknotting crossing in this diagram
+K14n8785,14,4,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n8791,14,2,0,2,+++++++-------,+1 +2,pos: first 0 >= 0 ok
+K14n8808,14,2,0,2,+++-++----+++-,,no unknotting crossing in this diagram
+K14n8814,14,-2,-4,-2,+++--++-------,,no unknotting crossing in this diagram
+K14n8820,14,0,-2,0,+++--++-------,,no unknotting crossing in this diagram
+K14n8845,14,2,0,2,+++----+++--++,+1 +2,pos: first 0 >= 0 ok
+K14n8848,14,0,-2,0,++++--+---++--,,no unknotting crossing in this diagram
+K14n8854,14,-2,-2,0,+++-------++-+,,no unknotting crossing in this diagram
+K14n886,14,0,-2,0,+--+------++++,,no unknotting crossing in this diagram
+K14n8860,14,2,0,2,+++++++-------,,no unknotting crossing in this diagram
+K14n8864,14,0,0,2,+++++----++---,,no unknotting crossing in this diagram
+K14n8872,14,0,-2,0,+++--++----++-,,no unknotting crossing in this diagram
+K14n8875,14,-2,-2,0,++++--+--+----,,no unknotting crossing in this diagram
+K14n8883,14,0,0,2,+++++----++---,,no unknotting crossing in this diagram
+K14n8890,14,0,-2,0,+++--------+++,,no unknotting crossing in this diagram
+K14n8893,14,0,-2,0,+++--++++-----,,no unknotting crossing in this diagram
+K14n8895,14,2,2,4,+++++----++--+,,no unknotting crossing in this diagram
+K14n8908,14,0,-2,0,++++--+++-----,,no unknotting crossing in this diagram
+K14n8911,14,0,-2,0,+++------+++--,,no unknotting crossing in this diagram
+K14n8923,14,2,0,2,+++----++++--+,,no unknotting crossing in this diagram
+K14n8929,14,4,2,4,+++++++---++++,,no unknotting crossing in this diagram
+K14n8939,14,2,0,2,+++++++++-----,,no unknotting crossing in this diagram
+K14n894,14,2,0,2,+--+++++++---+,,no unknotting crossing in this diagram
+K14n8941,14,2,0,2,+++++++----++-,,no unknotting crossing in this diagram
+K14n8949,14,0,-2,0,+++-++---++---,,no unknotting crossing in this diagram
+K14n8950,14,2,0,2,+++++++++-----,+1 +2,pos: first 0 >= 0 ok
+K14n8980,14,0,-2,0,+++++++-------,,no unknotting crossing in this diagram
+K14n8981,14,2,0,2,+++++++-------,+0,pos: first 0 >= 0 ok
+K14n899,14,0,-2,0,+--+--+++-+---,,no unknotting crossing in this diagram
+K14n9019,14,-2,-4,-2,+--+--++----++,,no unknotting crossing in this diagram
+K14n9020,14,0,-2,0,+--+--++----++,-1 -2,neg: second 0 <= 0 ok (sharp)
+K14n9026,14,0,0,2,+---++++---+++,,no unknotting crossing in this diagram
+K14n9034,14,0,0,2,+-----++---+++,,no unknotting crossing in this diagram
+K14n9045,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n9049,14,0,0,2,+--+-++++++---,+5 +6,pos: first 0 >= 0 ok (sharp)
+K14n9059,14,0,0,2,+-----++++-+++,+6,pos: first 0 >= 0 ok (sharp)
+K14n9060,14,-2,-4,-2,+---------+-++,,no unknotting crossing in this diagram
+K14n9070,14,-2,-2,0,+---+--+++----,,no unknotting crossing in this diagram
+K14n9089,14,0,-2,0,+-----++++---+,,no unknotting crossing in this diagram
+K14n9103,14,0,-2,0,+--+++----+++-,,no unknotting crossing in this diagram
+K14n9105,14,0,-2,0,+----++---+++-,-3 -4,neg: second 0 <= 0 ok (sharp)
+K14n9118,14,-2,-4,-2,+---------+++-,,no unknotting crossing in this diagram
+K14n9129,14,-2,-2,0,+---+--+++----,,no unknotting crossing in this diagram
+K14n9134,14,0,0,2,+---+--+++-++-,,no unknotting crossing in this diagram
+K14n9145,14,-2,-2,0,+---+--+++-+--,,no unknotting crossing in this diagram
+K14n9146,14,-2,-4,-2,+--++--+---+--,,no unknotting crossing in this diagram
+K14n9154,14,-4,-6,-4,+--+----++----,,no unknotting crossing in this diagram
+K14n9158,14,-2,-4,-2,+--+----++----,,no unknotting crossing in this diagram
+K14n9164,14,-2,-4,-2,+------+--++--,,no unknotting crossing in this diagram
+K14n9173,14,0,0,2,+++-------++++,,no unknotting crossing in this diagram
+K14n9194,14,2,0,2,+++-++-----+++,,no unknotting crossing in this diagram
+K14n9215,14,-2,-2,0,+++-++--------,,no unknotting crossing in this diagram
+K14n9229,14,0,0,2,++++--++----++,,no unknotting crossing in this diagram
+K14n924,14,0,-2,0,+--+++++------,,no unknotting crossing in this diagram
+K14n9250,14,0,-2,0,++++--+-----++,,no unknotting crossing in this diagram
+K14n9267,14,2,2,4,+++-++-++++--+,,no unknotting crossing in this diagram
+K14n9276,14,2,2,4,+++--++---++++,,no unknotting crossing in this diagram
+K14n9283,14,0,0,2,+++++----+---+,,no unknotting crossing in this diagram
+K14n9284,14,0,0,2,+++++----+++--,+3 +4,pos: first 0 >= 0 ok (sharp)
+K14n9291,14,2,0,2,+++--+++-+---+,,no unknotting crossing in this diagram
+K14n9307,14,2,2,4,+++++----++++-,,no unknotting crossing in this diagram
+K14n933,14,-2,-4,-2,+--+++--------,,no unknotting crossing in this diagram
+K14n9339,14,-2,-2,0,+++----++----+,,no unknotting crossing in this diagram
+K14n9347,14,2,2,4,+++-++--+++--+,,no unknotting crossing in this diagram
+K14n9348,14,2,2,4,+++++----+++++,,no unknotting crossing in this diagram
+K14n9375,14,0,0,2,+---++++++----,,no unknotting crossing in this diagram
+K14n938,14,0,-2,0,+--+++---++---,,no unknotting crossing in this diagram
+K14n9404,14,0,0,2,+-----++++++-+,+13,pos: first 0 >= 0 ok (sharp)
+K14n9411,14,-2,-4,-2,+--+------+++-,,no unknotting crossing in this diagram
+K14n9415,14,4,4,6,+---++++++++-+,,no unknotting crossing in this diagram
+K14n9416,14,2,2,4,+---++++++++-+,,no unknotting crossing in this diagram
+K14n9419,14,2,0,2,+--+++++--++-+,,no unknotting crossing in this diagram
+K14n9425,14,-4,-6,-4,+--++--+------,,no unknotting crossing in this diagram
+K14n9426,14,0,0,2,+---+--+++-++-,,no unknotting crossing in this diagram
+K14n9432,14,0,-2,0,+--+---+--+++-,,no unknotting crossing in this diagram
+K14n9442,14,0,-2,0,+--+-+----+++-,,no unknotting crossing in this diagram
+K14n945,14,0,-2,0,+--+------++++,,no unknotting crossing in this diagram
+K14n9457,14,-2,-4,-2,+----++-+----+,,no unknotting crossing in this diagram
+K14n9460,14,0,-2,0,+----++-+----+,,no unknotting crossing in this diagram
+K14n9467,14,0,0,2,+----++---++++,,no unknotting crossing in this diagram
+K14n9471,14,0,0,2,+---++--++--++,,no unknotting crossing in this diagram
+K14n9503,14,-2,-4,-2,+--++--+---+--,,no unknotting crossing in this diagram
+K14n9509,14,0,0,2,+----+++++----,,no unknotting crossing in this diagram
+K14n9543,14,0,-2,0,++++--+------+,,no unknotting crossing in this diagram
+K14n9561,14,0,-2,0,+++----+----+-,,no unknotting crossing in this diagram
+K14n9606,14,0,0,2,+++----++--+++,,no unknotting crossing in this diagram
+K14n9625,14,0,-2,0,+++------++--+,,no unknotting crossing in this diagram
+K14n9627,14,2,0,2,++++--+++--++-,+1 +2,pos: first 0 >= 0 ok
+K14n9628,14,2,2,4,++++--+++++--+,,no unknotting crossing in this diagram
+K14n9642,14,-2,-2,0,+++------+++-+,-8,neg: second 0 <= 0 ok
+K14n9707,14,0,0,2,+--+--++++--+-,,no unknotting crossing in this diagram
+K14n9710,14,0,0,2,+-------++++++,,no unknotting crossing in this diagram
+K14n9715,14,0,0,2,+--+++----+++-,,no unknotting crossing in this diagram
+K14n9718,14,0,0,2,+----++-++--++,,no unknotting crossing in this diagram
+K14n9725,14,0,-2,0,+--+++--++----,,no unknotting crossing in this diagram
+K14n9727,14,4,2,4,+++----+++++++,,no unknotting crossing in this diagram
+K14n9730,14,-2,-4,-2,++++--+-------,,no unknotting crossing in this diagram
+K14n9756,14,-4,-4,-2,+++-++--------,,no unknotting crossing in this diagram
+K14n9757,14,-2,-2,0,+++-++--------,-7 -8,neg: second 0 <= 0 ok
+K14n9760,14,2,2,4,+++-++----++++,,no unknotting crossing in this diagram
+K14n9763,14,2,2,4,+++++----++++-,,no unknotting crossing in this diagram
+K14n9774,14,2,2,4,+---++++---+++,,no unknotting crossing in this diagram
+K14n9775,14,0,0,2,+---++++---+++,,no unknotting crossing in this diagram
+K14n978,14,2,0,2,+--+++-+++++--,,no unknotting crossing in this diagram
+K14n9780,14,-2,-2,0,+-----++---++-,-13,neg: second 0 <= 0 ok
+K14n9786,14,0,-2,0,+---+---+++--+,,no unknotting crossing in this diagram
+K14n9797,14,0,0,2,+---+--+++-++-,+11,pos: first 0 >= 0 ok (sharp)
+K14n9799,14,0,0,2,+-----++++++-+,+11,pos: first 0 >= 0 ok (sharp)
+K14n9807,14,0,0,2,+--+--++++-+--,,no unknotting crossing in this diagram
+K14n9810,14,2,0,2,+--+++++---+-+,,no unknotting crossing in this diagram
+K14n9817,14,2,2,4,+---++++++-+++,,no unknotting crossing in this diagram
+K14n9839,14,-2,-2,0,+---------++++,,no unknotting crossing in this diagram
+K14n9841,14,0,-2,0,+--++---++--++,,no unknotting crossing in this diagram
+K14n9844,14,-2,-2,0,+-----++----++,,no unknotting crossing in this diagram
+K14n9845,14,-2,-2,0,+-------++--++,-4,neg: second 0 <= 0 ok
+K14n9865,14,-2,-4,-2,+--++--+---+--,,no unknotting crossing in this diagram
+K14n9867,14,0,0,2,+---+--+++-+-+,+4,pos: first 0 >= 0 ok (sharp)
+K14n9869,14,0,-2,0,+--++--+---+-+,,no unknotting crossing in this diagram
+K14n9876,14,0,0,2,+---+--+++-+-+,,no unknotting crossing in this diagram
+K14n9881,14,0,0,2,+-----++--++++,+10,pos: first 0 >= 0 ok (sharp)
+K14n9890,14,0,-2,0,+--++-----++--,,no unknotting crossing in this diagram
+K14n9898,14,-2,-2,0,+--+++-------+,,no unknotting crossing in this diagram
+K14n990,14,2,0,2,+--+++---+++++,,no unknotting crossing in this diagram
+K14n9916,14,0,0,2,+-------++++++,,no unknotting crossing in this diagram
+K14n9919,14,0,0,2,+--+++-----+++,,no unknotting crossing in this diagram
+K14n9943,14,0,0,2,+--+++--++-+--,,no unknotting crossing in this diagram
+K14n9946,14,0,0,2,+-----+++++--+,,no unknotting crossing in this diagram
+K14n9969,14,2,2,4,+++-++--+++-++,,no unknotting crossing in this diagram
+K14n9971,14,0,0,2,+++-++--+++---,,no unknotting crossing in this diagram
+K14n9989,14,2,2,4,++++-+-----+++,,no unknotting crossing in this diagram
+K14n9992,14,0,0,2,+++-++--+++---,,no unknotting crossing in this diagram
+K14n9995,14,0,0,2,+++-+-++------,,no unknotting crossing in this diagram

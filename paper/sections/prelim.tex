@@ -1,0 +1,78 @@
+\section{Preliminaries}\label{sec:prelim}
+
+\subsection{Conventions}
+Knots and links are oriented. $\Kb$ is the mirror of $K$. We use the orientation convention of \cite{MMSW}: if $K$
+is H-slice in a punctured $\nCP$ then $s(K)\ge0$, and in a punctured $\nCPb$ then $s(K)\le 0$. As a calibration, the
+right-handed trefoil ($s=2$) becomes the unknot after changing one positive crossing, so it bounds a null-homologous
+disk in a punctured $\CP$. Changing $n$ positive crossings to negative ones until the unknot appears shows that a knot is
+H-slice in $\nCP$; changing negative crossings gives $\nCPb$. For a link $L$, $|L|$ is its number of components.
+
+\subsection{The even and odd complexes}\label{subsec:complexes}
+Fix a diagram $D$ of $L$ in $S^2=\mathbb{R}^2\cup\{\infty\}$ and a basepoint $p$ on a component $k$, away from the
+crossings.
+
+\emph{The Bar-Natan complex.} $D(L)$ is the Bar-Natan complex over $\Z$ with Frobenius algebra $A=\Z[X]/(X^2-X)$
+(that is, $h=1$), filtered by Khovanov's quantum degree; the differential does not lower $q$, and $\gr D\cong
+\mathit{CKh}(L;\Z)$. The elements $e_1=X$ and $e_2=1-X$ are orthogonal idempotents with $m(e_i\otimes e_j)=\delta_{ij}e_i$,
+$\Delta(e_1)=e_1\otimes e_1$, $\Delta(e_2)=-e_2\otimes e_2$.
+
+\emph{The reduced even complex.} Multiplication $X_p$ by $X$ on the circle through $p$ is a chain map with $X_p^2=X_p$,
+so $D=X_pD\oplus(1-X_p)D$ as chain complexes (not as filtered complexes). Put $\Dt(L)=X_pD$, filtered by
+$F_q\Dt=F_{q-1}D\cap X_pD$; so the unknot's generator has degree $0$.
+
+\emph{The reduced odd complex.} Let $C_o(L)$ be the odd Khovanov complex of Ozsv\'ath, Rasmussen and Szab\'o
+\cite{ORS13}, with an edge assignment of type~X, and with Putyra's right basepoint action $w\mapsto w\wedge Z_p$
+\cite[\S2.2]{DLS}. Put $\Ct(L)=(C_o(L)\cdot X)\{+1\}$, the span of the wedges containing the circle through $p$,
+with the grading shifted up by one. The canonical mod-$2$ identification restricts to a graded isomorphism
+$f\colon\Ct\otimes\F_2\to\gr\Dt\otimes\F_2$. The value of everything below is independent of the auxiliary
+choices: two assignments of the same type give complexes isomorphic by $\pm1$ on each generator
+\cite[Lemma 2.2]{ORS13}; changing crossing orientations does not change the differential; and the two types are
+exchanged by reflecting the diagram (Viro's trick, as noted in \cite{SSS20}), after which Corollary~\ref{cor:choices}
+applies.
+
+\emph{Canonical cocycles.} For each orientation $o'$ of $L$, Lee's canonical cocycle $s_{o'}\in D$ labels the circles of
+the $o'$-oriented resolution by $e_1$ or $e_2$ by Rasmussen's rule \cite[\S2]{Ras10}. The cohomology $H^*(D(L);\Z)$ is
+free on the classes $[s_{o'}]$ \cite[Prop.~2.1]{LS22}. For the given orientation $o$ of $L$, exactly one of $s_o,
+s_{\bar o}$ carries $e_1$ on the circle through $p$; call it $\tau=\tau(D,p)$. It has homological degree $0$,
+$X_p\tau=\tau$, and it does not depend on the position of $\infty$.
+
+\emph{Parity.} After the shift, quantum degrees of $\Dt$ lie in the class $\varepsilon(L)\equiv|L|+1\pmod2$.
+
+\subsection{The complete reduced refinement}
+\begin{definition}[Definition A]\label{def:A}
+An integer $q\equiv\varepsilon(L)$ is \emph{completely reduced-full} for $(D,p)$ if there are
+\begin{enumerate}[label=(\roman*)]
+\item a cocycle $z\in F_q\Dt^0$ with $[z]=\pm[\tau]$ in $H^0(\Dt)$, and
+\item a cocycle $\check a\in\Ct^{0,q}$ with $f(\check a\otimes\F_2)$ equal to the image of $z$ in $\gr_q\Dt\otimes\F_2$
+modulo coboundaries.
+\end{enumerate}
+Put $\sct(D,p)=\max\{q\equiv\varepsilon(L): q\text{ completely reduced-full}\}$.
+\end{definition}
+
+\begin{proposition}\label{prop:0}
+For a knot $K$, Definition~\ref{def:A} gives the invariant $\sct(K)$ of \cite[\S4.3]{DLS}, in their normalization.
+The unknot gives $0$.
+\end{proposition}
+
+\begin{proof}
+Dunfield, Lipshitz and Sch\"utz define their reduced complexes as quotients with a shift,
+$\widetilde{\mathit{BN}}(K)=\mathit{BN}(K)\otimes Z[h]\{-1\}$ and $\widetilde{C}_o(K)=C_o(K)\otimes_{Z[X]/(X^2)}\Z\{-1\}$
+\cite[\S3.1]{DLS}. On the even side, the short exact sequence of \cite[\S6]{DLS} has the injection $S(x)=X\,I(x)$,
+with $I$ the conjugation $X\mapsto h-X$; its image is $X_pD_h$, and it identifies the degree-$q$ part of their
+reduced complex with the degree-$(q-1)$ part of $X_pD_h$, which at $h=1$ is $F_q\Dt$. On the odd side $[w]\mapsto
+w\wedge Z_p$ identifies $C/(C\cdot X)$ with $C\cdot X$, lowering $q$ by $2$, so their reduced odd complex in degree
+$q$ is $\Ct^{\bullet,q}$. Modulo $(2,h)$ the conjugation is the identity, and the left and right basepoint actions
+agree mod $2$ \cite[\S2.1]{DLS}, so the two identifications are compatible with $f$. Hence they form an isomorphism of
+reduced LEO triples, and the dictionary $H^{0,q}(D)\cong H^0(\widetilde F_q)$ of \cite[\S3.3]{DLS} turns ``completely
+reduced-full'' \cite[Def.~4.8, \S4.3]{DLS} into Definition~\ref{def:A}, using $H^0(\Dt)=\Z[\tau]$ for a knot.
+\end{proof}
+
+\begin{lemma}\label{lem:twovalues}
+Let $q^*=\max\{q\equiv\varepsilon(L): [\tau]\in\operatorname{im}(H^0(F_q\Dt)\to H^0(\Dt))\}$. Then
+$\sct(D,p)\in\{q^*,q^*-2\}$.
+\end{lemma}
+
+\begin{proof}
+Condition (i) fails above $q^*$. At $q^*-2$, a cycle $z$ from $F_{q^*}$ maps to $0$ in $\gr_{q^*-2}$, so $\check a=0$
+works.
+\end{proof}

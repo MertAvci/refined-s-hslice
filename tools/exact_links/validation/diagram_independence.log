@@ -1,0 +1,42 @@
+X09 [5, 5] [(8, True, [5, 5], True, True), (7, False, [5, 5], True, True), (10, True, [5, 5], True, True), (7, True, [5, 5], True, True)] 
+X01 [-4, -4, -4] [] 
+X12 [3, 3] [(11, True, [3, 3], True, True), (4, False, [3, 3], True, True), (10, True, [3, 3], True, True)] 
+X10 [-1, -1] [(9, True, [-1, -1], True, True), (2, False, [-1, -1], True, True), (11, True, [-1, -1], True, True)] 
+X07 [-1, -1] [(12, True, [-1, -1], True, True), (8, True, [-1, -1], True, True), (8, True, [-1, -1], True, True), (8, True, [-1, -1], True, True)] 
+X05 [-8, -8, -8] [(13, True, [-8, -8, -8], True, True), (11, False, [-8, -8, -8], True, True)] 
+X04 [-8, -8, -8] [(13, True, [-8, -8, -8], True, True), (11, False, [-8, -8, -8], True, True)] 
+X16 [-8, -8, -8] [(12, True, [-8, -8, -8], True, True), (11, False, [-8, -8, -8], True, True)] 
+X06 [0, 0, 0] [(9, True, [0, 0, 0], True, True), (6, False, [0, 0, 0], True, True), (12, True, [0, 0, 0], True, True), (8, True, [0, 0, 0], True, True)] 
+X18 [-2, -2, -2] [(12, True, [-2, -2, -2], True, True), (9, False, [-2, -2, -2], True, True), (10, True, [-2, -2, -2], True, True), (9, True, [-2, -2, -2], True, True)] 
+X20 [-4, -4, -4] [(12, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True)] 
+X13 [-1, -1] [(11, True, [-1, -1], True, True), (8, True, [-1, -1], True, True), (13, True, [-1, -1], True, True), (8, False, [-1, -1], True, True)] 
+X14 [-3, -3] [(13, True, [-3, -3], True, True), (11, False, [-3, -3], True, True)] 
+X17 [-3, -3, -3, -3] [(11, True, [-3, -3, -3, -3], True, True), (8, False, [-3, -3, -3, -3], True, True), (12, True, [-3, -3, -3, -3], True, True), (10, True, [-3, -3, -3, -3], True, True)] 
+X24 [-4, -4, -4] [] 
+X25 [1, 1] [] 
+X27 [-4, -4, -4] [] 
+X03 [0, 0, 0] [(13, True, [0, 0, 0], True, True), (9, False, [0, 0, 0], True, True), (11, True, [0, 0, 0], True, True), (9, True, [0, 0, 0], True, True)] 
+X02 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True)] 
+X15 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True)] 
+X22 [1, 1, 1, 1] [(12, True, [1, 1, 1, 1], True, True), (8, False, [1, 1, 1, 1], True, True), (9, True, [1, 1, 1, 1], True, True)] 
+L7n1 [5, 5] [(9, True, [5, 5], True, True), (7, True, [5, 5], True, True), (11, True, [5, 5], True, True), (7, False, [5, 5], True, True)] 
+X08 [0, 0, 0] [(13, True, [0, 0, 0], True, True), (8, False, [0, 0, 0], True, True), (12, True, [0, 0, 0], True, True)] 
+X21 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, True, [-4, -4, -4], True, True)] 
+K10n13 [-2] [(12, True, [-2], True, True), (10, True, [-2], True, True), (11, True, [-2], True, True), (10, True, [-2], True, True)] 
+X11 [0, 0, 0] [(12, True, [0, 0, 0], True, True), (6, True, [0, 0, 0], True, True), (13, True, [0, 0, 0], True, True), (6, False, [0, 0, 0], True, True)] 
+X19 [-2, -2, -2] [(12, True, [-2, -2, -2], True, True), (8, False, [-2, -2, -2], True, True), (13, True, [-2, -2, -2], True, True)] 
+X26 [-2, -2, -2] [(11, True, [-2, -2, -2], True, True), (6, False, [-2, -2, -2], True, True), (12, True, [-2, -2, -2], True, True), (6, True, [-2, -2, -2], True, True)] 
+K11n12 [0] [(13, True, [0], True, True), (11, False, [0], True, True), (12, True, [0], True, True), (12, True, [0], True, True)] 
+K9n4 [-2] [(13, True, [-2], True, True), (9, False, [-2], True, True), (13, True, [-2], True, True), (9, True, [-2], True, True)] 
+L8n4 [2, 2, 2] [(13, True, [2, 2, 2], True, True), (8, False, [2, 2, 2], True, True), (11, True, [2, 2, 2], True, True), (8, True, [2, 2, 2], True, True)] 
+X23 [-4, -4, -4] [(12, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (13, True, [-4, -4, -4], True, True), (11, True, [-4, -4, -4], True, True)] 
+X28 [-4, -4, -4] [(13, True, [-4, -4, -4], True, True), (11, False, [-4, -4, -4], True, True), (12, True, [-4, -4, -4], True, True), (11, True, [-4, -4, -4], True, True)] 
+L6a4 [0, 0, 0] [(12, True, [0, 0, 0], True, True), (6, False, [0, 0, 0], True, True), (13, True, [0, 0, 0], True, True), (8, True, [0, 0, 0], True, True)] 
+{
+ "links": 34,
+ "diagrams": 99,
+ "agree_all_components": 99,
+ "combinatorially_different_from_original": 72,
+ "component_identity_confirmed": 99,
+ "errors": []
+}

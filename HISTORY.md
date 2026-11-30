@@ -3,6 +3,15 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.4 — 30 November 2026
+
+- **Links, 13 crossings:** all 57,822 oriented prime links with 13 crossings computed
+  (`tools/links/link_explore2_13_13.csv.gz`). For 113 orientations of 77 links the refined 4-ball genus bound beats
+  every classical bound we compared (0 to 1 in 102 cases, 1 to 2 in 11); all 226 values behind them are certified
+  (`tools/exact_links_l13/`). 55 more orientations improve the bounds on the #ⁿCP² and #ⁿCP²-bar sides; those rest on
+  s̃c⁺, which only our main program computes, and are not certified.
+- The paper text is unchanged.
+
 ## v1.3 — 29 November 2026 (late night)
 
 - **Paper:** a short "Idea of the proof" subsection in the introduction: the three steps of the proof of Theorem A

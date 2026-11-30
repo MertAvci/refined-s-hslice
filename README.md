@@ -48,6 +48,12 @@ certificates (`tools/exact_links/`).
 
 At 12 crossings, for six orientations of the links L12n1638, L12n1724, L12n1874 and L12n2026, our bound shows that every surface they bound in the 4-ball has genus at least 1, while the classical invariants above give only 0. These values are certified as well (`tools/exact_links_l12/`). LinkInfo stops at 11 crossings, so we do not know yet whether the genus of these links is exactly 1. (The bounds are proved for connected surfaces; tubing the pieces of a surface together does not change its genus, so the genus bounds hold for all surfaces.)
 
+At 13 crossings the effect grows: for 113 orientations of 77 links, our bound beats every classical bound we compared,
+raising the lower bound on the 4-ball genus by one (from 0 to 1 in 102 cases, from 1 to 2 in 11). All the values behind
+it are certified (`tools/exact_links_l13/`; the full table is `tools/links/link_explore2_13_13.csv.gz`). On the
+$\\#^n\mathbb{CP}^2$ and $\\#^n\overline{\mathbb{CP}^2}$ sides there are 55 more such orientations, but they rest on
+$\tilde s_c^{+}$, which only our main program computes, so they are not certified.
+
 ## Status of each claim
 
 No result has been checked by a human expert yet. "AI review" means a referee report written by Claude Opus, after
@@ -67,6 +73,8 @@ does not check the inputs themselves.
 | Genus bounds for links | Our derivation, not in the paper | Not reviewed yet |
 | L11n269 has 4-ball genus 1 | Computation and the link bounds | Values certified by a third, exact implementation (`tools/exact_links/`); the link bounds are unreviewed |
 | Four 12-crossing links have 4-ball genus at least 1 | Computation and the link bounds | Values certified (`tools/exact_links_l12/`); the link bounds are unreviewed |
+| 77 links with 13 crossings (113 orientations) have better 4-ball genus bounds than the classical invariants give | Computation and the link bounds | Values certified (`tools/exact_links_l13/`); the link bounds are unreviewed |
+| 55 more 13-crossing orientations with better bounds in $\\#^n\mathbb{CP}^2$ or $\\#^n\overline{\mathbb{CP}^2}$ | Computation and the link bounds | Rest on $\tilde s_c^{+}$, which only our main program computes; not certified |
 
 Versions: every release is tagged and kept under [Releases](https://github.com/MertAvci/refined-s-hslice/releases);
 the changes are listed in [`HISTORY.md`](HISTORY.md).

@@ -57,14 +57,18 @@ so it is H-slice in $\CP$, and Theorem~A requires $\sct(D_+(K,t))\ge0$. The test
 $\sct$ is refined: the pair is then $(-2,0)$, $(0,2)$ or $(-2,2)$, and Theorem~A excludes a first entry $-2$. Where
 moreover $s$ over $\F_2$ is $2$, as for the double of the trefoil with $t=3$ \cite{LZ24}, the inequalities
 $\sct\le s_\Z\le s_{\F_2}$ \cite{DLS} force the second entry to be $2$; so $(-2,0)$ cannot occur, and what is tested
-is that the first entry is $0$ rather than $-2$. We have not computed $s$ over $\F_2$ for all the doubles below.
+is that the first entry is $0$ rather than $-2$.
 \begin{itemize}
-\item Untwisted doubles $\mathrm{Wh}^+(K,0)$ of twelve companions that become the unknot after $n\le4$ negative crossing
-changes are H-slice in $\CP$ and in $\nCPb$ \cite{MMSW}; Theorem~\ref{thm:everyn} predicts the pair $(0,0)$, and
+\item Untwisted doubles $\mathrm{Wh}^+(K,0)$ of twelve companions that become the unknot after changing $n\le4$ negative
+crossings are H-slice in $\CP$ and in $\nCPb$ \cite{MMSW}; Theorem~\ref{thm:everyn} predicts the pair $(0,0)$, and
 KnotJob gives $(0,0)$ in all twelve cases.
 \item For all $50$ two-bridge knots with at most $9$ crossings and their mirrors, we computed $185$ doubles near the
 twist $t^*$ where $s$ drops from $2$ to $0$. All satisfy $\sct\ge0$. $50$ of them are refined with $s=0$, and all
-$50$ have pair $(0,2)$, never $(-2,2)$: the first entry is always $0$, as Theorem~A requires. We drew the companions as
+$50$ have pair $(0,2)$, never $(-2,2)$: the first entry is always $0$, as Theorem~A requires. Over $\F_2$, $s=2$ for
+$32$ of the $50$, where the second entry is forced and only the first is tested, and $s=0$ for the other $18$, where
+the pair could have been $(-2,0)$, $(0,2)$ or $(-2,2)$: there the refinement could have sat on either side, and it
+always sits where Theorem~A allows. Over $\F_3$, $s=0$ for all $50$ (\texttt{tools/scan/whitehead\_sF2.csv}). We drew
+the companions as
 $4$-plats, which keeps the doubles $8$ strands wide; braid closures were wider and timed out. The two constructions
 agree on all $60$ doubles they share. Further doubles could not be computed within our time limits.
 \item The drop point $t^*$ equals $3\tau(K)$ for all $47$ companions where we located it. For alternating knots this is

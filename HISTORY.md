@@ -3,6 +3,15 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.7 — 30 November 2026 (evening)
+
+- **Links:** L13n2337 is settled at genus 1 on another diagram (orientation-checked, saved), so every one of the 123
+  orientations where our bound beats the classical invariants is now settled, covering 83 links.
+- **A 4-genus table** (`tools/links/genus_table.csv.gz`, `tools/links/genus_table.py`): for all 75,386 oriented prime
+  links with up to 13 crossings, the best lower bound and where it comes from, the best surface, and the exact genus
+  where they agree (30,391 orientations; 28,300 with 12 or 13 crossings). No surface goes below any lower bound.
+- The paper text is unchanged.
+
 ## v1.6 — 30 November 2026 (afternoon)
 
 - **Links:** two of the three open orientations (L13n1987, L13n6141) are settled at genus 1, each on another diagram of

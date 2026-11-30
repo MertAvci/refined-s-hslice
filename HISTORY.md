@@ -3,6 +3,20 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.5 — 30 November 2026 (afternoon)
+
+- **Exact 4-ball genus for links:** explicit surfaces from crossing changes and band moves at crossings
+  (`tools/links/unlink_upper.py`, `tools/links/unlink_upper2.py`) settle 120 of the 123 orientations where our bound
+  beats the classical invariants. 80 links (L11n269, L11n68, L12n1638, L12n1724, L12n1874, L12n2026 and 74 links with
+  13 crossings) now have known genus: 1, or 2 in 11 cases. The unlink is proved by a diagram with no crossings; the
+  genus count for these surfaces is our own (standard) argument and has not been reviewed.
+- **Safety test of the link bounds:** on all 56,156 orientations of links with up to 13 crossings where our bound is
+  positive, no surface found beats it; the same search settles 24,973 of them where the classical bounds suffice.
+  (A first version applied band-move bounds to every orientation; a band move is oriented only for one orientation,
+  and the test on known links caught this before anything was published.)
+- **Paper:** s over F₂ for the 50 refined Whitehead doubles (32 have s = 2, 18 have s = 0), which closes the last open
+  item of the AI review; one more sentence on crossing signs reworded.
+
 ## v1.4 — 30 November 2026
 
 - **Links, 13 crossings:** all 57,822 oriented prime links with 13 crossings computed

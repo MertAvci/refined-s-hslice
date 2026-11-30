@@ -47,13 +47,9 @@ def final_pd_is_unlink(cr, ops, tries=2):
     return False
 
 
-def extended(job):
-    oriented, kmax, best = job
-    name, suf = oriented.rsplit('_o', 1); flip = [int(ch) for ch in suf]
-    cr, comps = to_cr(snappy.Link(name))
-    if flip:
-        cr, comps = reverse(cr, comps, flip)
-    validate(cr, comps); mu, n = len(comps), len(cr)
+def search_cr(cr, comps, kmax, best=None, pure=False, name=''):
+    """Best genus over at most kmax switch/band operations on this oriented diagram (with pure switches if pure)."""
+    mu, n = len(comps), len(cr)
     comp = {e: i for i, cm in enumerate(comps) for e in cm}
     succ = {e: cm[(t + 1) % len(cm)] for cm in comps for t, e in enumerate(cm)}
     X = []
@@ -65,7 +61,7 @@ def extended(job):
     for k in range(1, kmax + 1):
         for idxs in itertools.combinations(range(n), k):
             for types in itertools.product((1, 2), repeat=k):
-                if 2 not in types:
+                if not pure and 2 not in types:
                     continue                                   # pure switches: done in the first pass
                 ops = dict(zip(idxs, types))
                 s2 = dict(succ)
@@ -105,6 +101,17 @@ def extended(job):
                     continue
                 if final_pd_is_unlink(cr, ops):
                     best, bestops = tg // 2, ops
+    return best, bestops
+
+
+def extended(job):
+    oriented, kmax, best = job
+    name, suf = oriented.rsplit('_o', 1); flip = [int(ch) for ch in suf]
+    cr, comps = to_cr(snappy.Link(name))
+    if flip:
+        cr, comps = reverse(cr, comps, flip)
+    validate(cr, comps)
+    best, bestops = search_cr(cr, comps, kmax, best, pure=False, name=oriented)
     return oriented, best, bestops
 
 

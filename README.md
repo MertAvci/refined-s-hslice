@@ -56,13 +56,16 @@ $\tilde s_c^{+}$, which only our main program computes, so they are not certifie
 
 Upper bounds come from explicit surfaces: changing or resolving a few crossings turns the link into the unlink, which is
 proved by a diagram with no crossings after simplification, and the number and kind of operations give the genus of
-the surface (`tools/links/unlink_upper.py`, `tools/links/unlink_upper2.py`). This settles 120 of the 123 orientations
-where our bound beats the classical invariants: 80 links (L11n269, L11n68, the four 12-crossing links and 74 of the 77
-at 13 crossings) now have known smooth 4-ball genus, 1 or (in 11 cases) 2, and in each of them the classical invariants
+the surface (`tools/links/unlink_upper.py`, `tools/links/unlink_upper2.py`). This settles 122 of the 123 orientations
+where our bound beats the classical invariants (two of them on another diagram of the link, saved in
+`tools/links/unlink_hard3.json`): 82 links (L11n269, L11n68, the four 12-crossing links and 76 of the 77 at 13
+crossings) now have known smooth 4-ball genus, 1 or (in 11 cases) 2, and in each of them the classical invariants
 we computed give one less. As a test of our link bounds, the same search ran on all 56,156 orientations of links with
 up to 13 crossings where our bound is positive: no surface beats it, and it settles the genus of 24,973 of them where
 the classical bounds already suffice (`tools/links/unlink_upper2_all.csv`). The genus count for these surfaces is our
-own (standard) argument and has not been reviewed.
+own (standard) argument and has not been reviewed, but it agrees with published data: on LinkInfo's own diagrams of
+all 4,188 oriented links with up to 11 crossings, none of our 4,122 surfaces has genus below LinkInfo's lower bound
+(`tools/links/linkinfo_upper.csv`).
 
 ## Status of each claim
 
@@ -83,9 +86,10 @@ does not check the inputs themselves.
 | Genus bounds for links | Our derivation, not in the paper | Not reviewed yet |
 | L11n269 has 4-ball genus 1 | Computation and the link bounds | Values certified by a third, exact implementation (`tools/exact_links/`); the link bounds are unreviewed |
 | Four 12-crossing links have 4-ball genus exactly 1 | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l12/`); surfaces checked by computer (`tools/links/unlink_upper2.py`); the link bounds and the genus count for the surfaces are unreviewed |
-| 77 links with 13 crossings (113 orientations) have better 4-ball genus bounds than the classical invariants give; the exact genus is known for 74 of them | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l13/`); surfaces checked by computer; the link bounds and the genus count for the surfaces are unreviewed |
+| 77 links with 13 crossings (113 orientations) have better 4-ball genus bounds than the classical invariants give; the exact genus is known for 76 of them | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l13/`); surfaces checked by computer; the link bounds and the genus count for the surfaces are unreviewed |
 | 55 more 13-crossing orientations with better bounds in $\\#^n\mathbb{CP}^2$ or $\\#^n\overline{\mathbb{CP}^2}$ | Computation and the link bounds | Rest on $\tilde s_c^{+}$, which only our main program computes; not certified |
 | No surface beats our link bounds (56,156 orientations with up to 13 crossings) | Computation | A consistency test of the link bounds, not a proof (`tools/links/unlink_upper2_all.csv`) |
+| Our surfaces never go below LinkInfo's published lower bounds (4,122 surfaces, links with up to 11 crossings) | Computation | A check of the genus count for the surfaces against independent data (`tools/links/linkinfo_upper.csv`) |
 
 Versions: every release is tagged and kept under [Releases](https://github.com/MertAvci/refined-s-hslice/releases);
 the changes are listed in [`HISTORY.md`](HISTORY.md).

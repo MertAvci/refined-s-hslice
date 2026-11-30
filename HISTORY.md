@@ -3,6 +3,17 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.6 — 30 November 2026 (afternoon)
+
+- **Links:** two of the three open orientations (L13n1987, L13n6141) are settled at genus 1, each on another diagram of
+  the same oriented link (checked by the linking numbers and the Alexander polynomial; saved in
+  `tools/links/unlink_hard3.json`). Now 122 of the 123 orientations are settled, covering 82 links. L13n2337 stays
+  open (lower bound 1, best surface 2).
+- **Check of the surface genus count against published data:** on LinkInfo's diagrams of all 4,188 oriented links with
+  up to 11 crossings, none of our 4,122 surfaces has genus below LinkInfo's lower bound
+  (`tools/links/linkinfo_upper.py`).
+- The paper text is unchanged.
+
 ## v1.5 — 30 November 2026 (afternoon)
 
 - **Exact 4-ball genus for links:** explicit surfaces from crossing changes and band moves at crossings

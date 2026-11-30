@@ -1,0 +1,4189 @@
+name,LinkInfo_g4,our_lower,our_upper,ops,status
+L10a100{0},2,2,2,0b 3s 4s,consistent
+L10a100{1},1,1,1,0b 1s,consistent
+L10a101{0},1,1,1,0b 1b 3b,consistent
+L10a101{1},2,2,2,0s 1b 3s,consistent
+L10a102{0},3,3,3,0s 1s 3s 6s,consistent
+L10a102{1},0,0,1,0b 4s,consistent
+L10a103{0},1,0,1,2s,consistent
+L10a103{1},1,0,1,2s,consistent
+L10a104{0},1,0,1,3s 4b,consistent
+L10a104{1},1,1,1,1s 5b,consistent
+L10a105{0},2,2,2,0s 1s 4b,consistent
+L10a105{1},1,1,1,0b 8s,consistent
+L10a106{0},1,1,1,0s 1b 7b,consistent
+L10a106{1},0,0,2,0s 1s 3s,consistent
+L10a107{0},1,1,1,0b 4s,consistent
+L10a107{1},2,2,2,0s 1s 2b,consistent
+L10a108{0},2,2,2,0b 2s 6s,consistent
+L10a108{1},1,0,1,0b 3s,consistent
+L10a109{0},1,0,1,1b 3s,consistent
+L10a109{1},1,0,1,0b 3s,consistent
+L10a10{0},0,0,1,1b 2s,consistent
+L10a10{1},0,0,1,0b 2s,consistent
+L10a110{0},1,1,2,0b 1s 7s,consistent
+L10a110{1},3,3,3,0s 1s 2s 5s,consistent
+L10a111{0},1,0,1,1s 4s,consistent
+L10a111{1},1,0,1,1s 4s,consistent
+L10a112{0},1,0,1,0b 3s,consistent
+L10a112{1},1,0,1,2s 6b,consistent
+L10a113{0},1,1,1,1b 3s 4b,consistent
+L10a113{1},1,1,1,0s 1b 8b,consistent
+L10a114{0},3,3,3,0b 1s 2s 3s,consistent
+L10a114{1},1,1,1,0s 1b,consistent
+L10a115{0},2,2,2,0b 1s 2s,consistent
+L10a115{1},2,2,2,0s 1b 5s,consistent
+L10a116{0},2,2,2,0b 1s 4s,consistent
+L10a116{1},2,2,2,0s 1b 3s,consistent
+L10a117{0},3,3,3,0s 1b 4s 5s,consistent
+L10a117{1},1,1,1,0b 3s,consistent
+L10a118{0},4,4,,,no surface found
+L10a118{1},0,0,0,0b,consistent
+L10a119{0},1,1,1,0b 1b 2b,consistent
+L10a119{1},3,3,3,0s 1s 2b 3s,consistent
+L10a11{0},1,1,1,0b 2s,consistent
+L10a11{1},1,0,1,0b 5s,consistent
+L10a120{0},2,2,2,0s 1s 2b,consistent
+L10a120{1},2,2,2,0b 4s 5s,consistent
+L10a121{0},2,2,2,0b 2s 8s,consistent
+L10a121{1},2,2,2,0s 1b 4s,consistent
+"L10a122{0,0}","[0,1]",0,1,0b 4s,consistent
+"L10a122{0,1}","[0,1]",0,1,0b 4s,consistent
+"L10a122{1,0}","[0,1]",0,1,1b 4s,consistent
+"L10a122{1,1}",1,1,1,0b 1b 2s,consistent
+"L10a123{0,0}",0,0,1,0b 1b 4s,consistent
+"L10a123{0,1}","[0,1]",0,1,0b 1s 9b,consistent
+"L10a123{1,0}","[0,1]",0,1,0s 1b 8b,consistent
+"L10a123{1,1}","[0,1]",0,1,0s 2b 8b,consistent
+"L10a124{0,0}","[0,1]",0,1,0b 3s,consistent
+"L10a124{0,1}","[0,1]",0,1,0b 3s,consistent
+"L10a124{1,0}","[0,1]",0,1,1b 3s,consistent
+"L10a124{1,1}",0,0,2,0s 1s 2s 5s,consistent
+"L10a125{0,0}",1,0,1,0b 1b 7s,consistent
+"L10a125{0,1}",1,1,2,0s 1s 2s 4s,consistent
+"L10a125{1,0}",1,1,2,0s 1s 2s 4s,consistent
+"L10a125{1,1}",1,1,2,0s 1s 2s 4s,consistent
+"L10a126{0,0}",0,0,1,0s 1s 2s,consistent
+"L10a126{0,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L10a126{1,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L10a126{1,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L10a127{0,0}",0,0,0,1s 2b,consistent
+"L10a127{0,1}",0,0,0,1s 2b,consistent
+"L10a127{1,0}",0,0,0,0b 1s,consistent
+"L10a127{1,1}",0,0,0,0b 1s,consistent
+"L10a128{0,0}",0,0,1,0s 1s 3s,consistent
+"L10a128{0,1}",0,0,1,0s 1s 3s,consistent
+"L10a128{1,0}",0,0,1,0s 1s 3s,consistent
+"L10a128{1,1}",1,1,1,0s 1s 3s,consistent
+"L10a129{0,0}",0,0,1,0s 1s 4s,consistent
+"L10a129{0,1}",0,0,0,1b 3s,consistent
+"L10a129{1,0}",0,0,0,0b 3s,consistent
+"L10a129{1,1}",0,0,0,0b 3s,consistent
+L10a12{0},1,0,2,0s 1s 3s,consistent
+L10a12{1},1,1,2,0s 1s 3s,consistent
+"L10a130{0,0}",1,1,1,0b 1b 5s,consistent
+"L10a130{0,1}",0,0,0,1b 4s,consistent
+"L10a130{1,0}",0,0,0,0b 4s,consistent
+"L10a130{1,1}",0,0,0,0b 4s,consistent
+"L10a131{0,0}",1,1,1,1b 3s 4b,consistent
+"L10a131{0,1}",0,0,1,0b 1b 2s,consistent
+"L10a131{1,0}",0,0,1,0s 5s 8b,consistent
+"L10a131{1,1}",1,1,1,0b 3s 4b,consistent
+"L10a132{0,0}",1,1,1,0b 1b 3s,consistent
+"L10a132{0,1}",0,0,1,0s 1s 3b,consistent
+"L10a132{1,0}",0,0,1,0s 1s 3b,consistent
+"L10a132{1,1}",0,0,1,0b 2s 3s,consistent
+"L10a133{0,0}",1,1,2,0s 1s 4s 5s,consistent
+"L10a133{0,1}",0,0,1,0b 1b 2s,consistent
+"L10a133{1,0}",0,0,1,0s 1s 4b,consistent
+"L10a133{1,1}",1,1,2,0s 1s 4s 5s,consistent
+"L10a134{0,0}",0,0,1,2b 4s,consistent
+"L10a134{0,1}",0,0,1,0b 2s 4s,consistent
+"L10a134{1,0}",2,2,2,0s 1s 2s 3s,consistent
+"L10a134{1,1}",0,0,1,2b 4s,consistent
+"L10a135{0,0}",0,0,0,0b 9s,consistent
+"L10a135{0,1}",0,0,0,0s 9b,consistent
+"L10a135{1,0}",0,0,1,0s 1s 3s,consistent
+"L10a135{1,1}",0,0,0,0s 9b,consistent
+"L10a136{0,0}",0,0,0,0s 1s,consistent
+"L10a136{0,1}",0,0,0,0s 1s,consistent
+"L10a136{1,0}",0,0,0,0s 1s,consistent
+"L10a136{1,1}",0,0,0,0s 1s,consistent
+"L10a137{0,0}",1,0,1,0s 1b 2s,consistent
+"L10a137{0,1}",0,0,1,0s 1s 3b,consistent
+"L10a137{1,0}",0,0,1,0b 6s 7s,consistent
+"L10a137{1,1}",1,0,1,0s 1b 2s,consistent
+"L10a138{0,0}",1,1,1,1s 2s 3b,consistent
+"L10a138{0,1}",1,0,1,1b 4s,consistent
+"L10a138{1,0}",1,0,1,1b 4s,consistent
+"L10a138{1,1}",1,1,1,0s 1s 8b,consistent
+"L10a139{0,0}",0,0,1,0b 2s 3s,consistent
+"L10a139{0,1}",1,1,1,0b 2s 3s,consistent
+"L10a139{1,0}",0,0,2,0s 1s 2s 3s,consistent
+"L10a139{1,1}",1,1,1,0s 2b 8b,consistent
+L10a13{0},0,0,2,0s 1s 2s,consistent
+L10a13{1},1,1,1,0b 5s,consistent
+"L10a140{0,0}",0,0,1,0s 2s,consistent
+"L10a140{0,1}",0,0,1,0s 2s,consistent
+"L10a140{1,0}",0,0,1,0s 2s,consistent
+"L10a140{1,1}",0,0,1,0s 2s,consistent
+"L10a141{0,0}",1,0,1,0s 1s 3b,consistent
+"L10a141{0,1}",1,0,1,0s 4s 9b,consistent
+"L10a141{1,0}",1,0,1,0s 1s 3b,consistent
+"L10a141{1,1}",1,0,1,0b 1s 3s,consistent
+"L10a142{0,0}",2,2,2,0b 1b 3s 4s,consistent
+"L10a142{0,1}","[0,1]",0,1,2s 3b,consistent
+"L10a142{1,0}","[0,1]",0,1,2s 3b,consistent
+"L10a142{1,1}",0,0,1,0b 2s 3s,consistent
+"L10a143{0,0}",1,1,1,0b 1b 4s,consistent
+"L10a143{0,1}",1,1,1,1b 2s 3s,consistent
+"L10a143{1,0}",1,1,1,0b 2s 3s,consistent
+"L10a143{1,1}",1,0,1,0b 1b 2s,consistent
+"L10a144{0,0}",1,1,1,1b 2s 3s,consistent
+"L10a144{0,1}",1,1,1,0b 1b 5s,consistent
+"L10a144{1,0}",0,0,1,0b 2s 3s,consistent
+"L10a144{1,1}",1,1,1,0b 2s 3s,consistent
+"L10a145{0,0}",2,2,2,1s 2s 3s 9b,consistent
+"L10a145{0,1}",0,0,0,0b 1b,consistent
+"L10a145{1,0}",1,0,1,0s 1s 2b,consistent
+"L10a145{1,1}",2,2,2,0s 2s 3s 8b,consistent
+"L10a146{0,0}",0,0,1,0s 1s 2b,consistent
+"L10a146{0,1}",2,2,2,0b 1b 2s 3s,consistent
+"L10a146{1,0}",1,0,1,0b 2s 6s,consistent
+"L10a146{1,1}",0,0,1,0s 1s 2b,consistent
+"L10a147{0,0}","[0,1]",0,1,0s 1s 2b,consistent
+"L10a147{0,1}",1,1,1,0s 1s 3s,consistent
+"L10a147{1,0}","[0,1]",0,1,0s 1s 3s,consistent
+"L10a147{1,1}","[0,1]",0,1,0s 1s 2b,consistent
+"L10a148{0,0}",0,0,1,1s 9b,consistent
+"L10a148{0,1}",1,0,1,0s 1s 2b,consistent
+"L10a148{1,0}",0,0,1,0s 8b,consistent
+"L10a148{1,1}",0,0,1,0s 8b,consistent
+"L10a149{0,0}",0,0,1,0b 3b 9s,consistent
+"L10a149{0,1}",1,0,1,0s 3b 4s,consistent
+"L10a149{1,0}",1,0,1,0s 3b 4s,consistent
+"L10a149{1,1}",0,0,1,0s 3b 9b,consistent
+L10a14{0},1,0,1,0b 2s,consistent
+L10a14{1},1,0,1,1b 2s,consistent
+"L10a150{0,0}",1,1,1,1b 2s 3b,consistent
+"L10a150{0,1}",1,0,1,3b 6s,consistent
+"L10a150{1,0}",1,0,1,3b 6s,consistent
+"L10a150{1,1}",1,1,1,0b 2s 3b,consistent
+"L10a151{0,0}",1,0,1,0b 2s,consistent
+"L10a151{0,1}",1,0,1,0b 2s,consistent
+"L10a151{1,0}",1,0,1,1b 2s,consistent
+"L10a151{1,1}",1,0,1,1b 2s,consistent
+"L10a152{0,0}",0,0,1,0b 2b 7s,consistent
+"L10a152{0,1}",1,1,1,0b 2b 3s,consistent
+"L10a152{1,0}",0,0,1,0b 2b 7s,consistent
+"L10a152{1,1}",2,2,2,0s 1s 2s 3b,consistent
+"L10a153{0,0}",2,2,2,0b 2s 3s 5s,consistent
+"L10a153{0,1}",0,0,1,0s 1s 2b,consistent
+"L10a153{1,0}",1,1,1,0s 1s 2b,consistent
+"L10a153{1,1}",0,0,1,0b 3s 4b,consistent
+"L10a154{0,0}",0,0,1,0b 2s 3b,consistent
+"L10a154{0,1}",1,0,1,0b 3s 6b,consistent
+"L10a154{1,0}",2,2,2,0s 1s 3s 4s,consistent
+"L10a154{1,1}",1,0,1,0s 3b 8b,consistent
+"L10a155{0,0}",1,0,1,0b 2s 4b,consistent
+"L10a155{0,1}",1,1,1,0b 1b 2b 3b,consistent
+"L10a155{1,0}",1,0,1,0b 2s 3s,consistent
+"L10a155{1,1}",1,1,1,0b 2s 3s,consistent
+"L10a156{0,0}",0,0,0,2s 7s,consistent
+"L10a156{0,1}",0,0,0,2s 7s,consistent
+"L10a156{1,0}",0,0,0,2s 7s,consistent
+"L10a156{1,1}",0,0,0,2s 7s,consistent
+"L10a157{0,0}",0,0,1,0s 1s 5b,consistent
+"L10a157{0,1}",0,0,1,0b 1b 3s,consistent
+"L10a157{1,0}",1,1,1,1s 2s 4b,consistent
+"L10a157{1,1}",0,0,1,0b 1b 2s,consistent
+"L10a158{0,0}",0,0,0,0s 5b,consistent
+"L10a158{0,1}",0,0,0,0s 1b,consistent
+"L10a158{1,0}",0,0,0,1b 4s,consistent
+"L10a158{1,1}",0,0,0,0s 1b,consistent
+"L10a159{0,0}",2,2,2,0b 1s 2b 5s,consistent
+"L10a159{0,1}",0,0,0,1b 4s,consistent
+"L10a159{1,0}",0,0,0,5b 9s,consistent
+"L10a159{1,1}",0,0,0,1b 4s,consistent
+L10a15{0},1,1,2,0s 1s 6s,consistent
+L10a15{1},1,0,1,0s 8b,consistent
+"L10a160{0,0}",1,1,1,1s 2b 3s,consistent
+"L10a160{0,1}",1,1,1,0b 1b 2s,consistent
+"L10a160{1,0}",0,0,1,0s 7b,consistent
+"L10a160{1,1}",0,0,1,0s 7b,consistent
+"L10a161{0,0}",2,2,2,1s 2s 3s 4b,consistent
+"L10a161{0,1}",0,0,0,0b 1b,consistent
+"L10a161{1,0}",1,1,2,0s 1s 2b 6s,consistent
+"L10a161{1,1}",1,1,2,0s 1b 2s 3s,consistent
+"L10a162{0,0}",0,0,0,1b 8s,consistent
+"L10a162{0,1}",0,0,0,2b 7s,consistent
+"L10a162{1,0}",0,0,0,1b 8s,consistent
+"L10a162{1,1}",1,1,1,0s 2b 5b,consistent
+"L10a163{0,0}",0,0,1,0s 3s 6s,consistent
+"L10a163{0,1}",0,0,0,1s 5b,consistent
+"L10a163{1,0}",0,0,0,1b 5s,consistent
+"L10a163{1,1}",0,0,0,1s 5b,consistent
+"L10a164{0,0}",1,1,1,0b 1b 3s,consistent
+"L10a164{0,1}",1,1,1,1s 2b 4s,consistent
+"L10a164{1,0}",0,0,1,0b 1s 4s,consistent
+"L10a164{1,1}",0,0,1,0b 1s 4s,consistent
+"L10a165{0,0,0}",0,0,1,0s 2s 3s 5s,consistent
+"L10a165{0,0,1}",0,0,1,0s 2s 3s 5s,consistent
+"L10a165{0,1,0}",0,0,1,0s 2s 3s 5s,consistent
+"L10a165{0,1,1}",0,0,1,0s 2s 3s 5s,consistent
+"L10a165{1,0,0}",0,0,1,0s 2s 3s 5s,consistent
+"L10a165{1,0,1}",0,0,1,0s 2s 3s 5s,consistent
+"L10a165{1,1,0}",1,1,1,0s 2s 3s 5s,consistent
+"L10a165{1,1,1}",0,0,1,0s 2s 3s 5s,consistent
+"L10a166{0,0,0}",1,1,1,0b 2s 3b 5b,consistent
+"L10a166{0,0,1}",0,0,0,0b 5b 9s,consistent
+"L10a166{0,1,0}",0,0,0,0b 3b 9s,consistent
+"L10a166{0,1,1}",0,0,0,0b 3b 9s,consistent
+"L10a166{1,0,0}",0,0,0,0b 3b 9s,consistent
+"L10a166{1,0,1}",0,0,0,0b 3b 9s,consistent
+"L10a166{1,1,0}",1,1,1,0s 2b 3s 5s,consistent
+"L10a166{1,1,1}",0,0,0,0b 5b 9s,consistent
+"L10a167{0,0,0}",0,0,1,0b 2s 5s 6b,consistent
+"L10a167{0,0,1}",0,0,0,0b 2b 3b,consistent
+"L10a167{0,1,0}",0,0,1,2b 3s 4b,consistent
+"L10a167{0,1,1}",0,0,1,0b 2s 3s 4b,consistent
+"L10a167{1,0,0}",0,0,1,0s 1b 2s 3b,consistent
+"L10a167{1,0,1}",0,0,1,0s 1b 2b,consistent
+"L10a167{1,1,0}",0,0,1,0s 1b 2b,consistent
+"L10a167{1,1,1}",2,2,,,no surface found
+"L10a168{0,0,0}","[0,1]",0,1,0s 1s 2s 4b,consistent
+"L10a168{0,0,1}",1,1,1,0b 1b 4s 5s,consistent
+"L10a168{0,1,0}","[0,1]",0,1,1b 4s 7b,consistent
+"L10a168{0,1,1}",0,0,1,0s 1s 2s 4b,consistent
+"L10a168{1,0,0}",0,0,1,0s 1s 2s 4b,consistent
+"L10a168{1,0,1}","[0,1]",0,1,0b 4s 7b,consistent
+"L10a168{1,1,0}","[0,1]",0,1,0b 4s 7b,consistent
+"L10a168{1,1,1}",0,0,1,0s 1s 2s 4b,consistent
+"L10a169{0,0,0}",0,0,1,0s 2s 7s,consistent
+"L10a169{0,0,1}",0,0,1,0s 2s 7s,consistent
+"L10a169{0,1,0}",0,0,1,0s 2s 7s,consistent
+"L10a169{0,1,1}",0,0,1,0s 2s 7s,consistent
+"L10a169{1,0,0}",0,0,1,0s 2s 7s,consistent
+"L10a169{1,0,1}",0,0,1,0s 2s 7s,consistent
+"L10a169{1,1,0}",0,0,1,0s 2s 7s,consistent
+"L10a169{1,1,1}",0,0,1,0s 2s 7s,consistent
+L10a16{0},1,0,1,0b 2s,consistent
+L10a16{1},1,1,2,0s 1s 2s,consistent
+"L10a170{0,0,0}",0,0,0,2s 3b 5b,consistent
+"L10a170{0,0,1}",0,0,1,1s 4s 8b,consistent
+"L10a170{0,1,0}",0,0,0,1b 2s 3b,consistent
+"L10a170{0,1,1}",0,0,0,0s 1b 9b,consistent
+"L10a170{1,0,0}",0,0,0,0b 1b 9s,consistent
+"L10a170{1,0,1}",0,0,0,0s 1b 9b,consistent
+"L10a170{1,1,0}",0,0,1,1s 4s 8b,consistent
+"L10a170{1,1,1}",0,0,0,0s 5b 9b,consistent
+"L10a171{0,0,0}",0,0,0,0b 4s 6b,consistent
+"L10a171{0,0,1}",0,0,0,0b 3b 4s,consistent
+"L10a171{0,1,0}",0,0,0,0b 3b 4s,consistent
+"L10a171{0,1,1}",0,0,0,1b 2s 3b,consistent
+"L10a171{1,0,0}",0,0,0,0b 2s 3b,consistent
+"L10a171{1,0,1}",0,0,0,1b 3b 4s,consistent
+"L10a171{1,1,0}",0,0,0,0b 2s 6b,consistent
+"L10a171{1,1,1}",0,0,0,0b 2s 3b,consistent
+"L10a172{0,0,0}",0,0,1,1s 3b 9b,consistent
+"L10a172{0,0,1}",0,0,1,1s 3b 9b,consistent
+"L10a172{0,1,0}",0,0,1,0s 1s 2s 5b,consistent
+"L10a172{0,1,1}",0,0,0,0b 1b 2b,consistent
+"L10a172{1,0,0}",0,0,1,0s 1s 2b 3b,consistent
+"L10a172{1,0,1}",1,1,1,0s 1s 2s 5b,consistent
+"L10a172{1,1,0}",0,0,1,0s 3b 8b,consistent
+"L10a172{1,1,1}",0,0,1,0s 3b 8b,consistent
+"L10a173{0,0,0}",0,0,0,0b 2s 4s,consistent
+"L10a173{0,0,1}",0,0,0,0b 2s 4s,consistent
+"L10a173{0,1,0}",0,0,0,0b 2s 4s,consistent
+"L10a173{0,1,1}",0,0,0,0b 2s 4s,consistent
+"L10a173{1,0,0}",0,0,0,1b 2s 4s,consistent
+"L10a173{1,0,1}",0,0,0,1b 2s 4s,consistent
+"L10a173{1,1,0}",1,1,1,0s 1s 2b 4b,consistent
+"L10a173{1,1,1}",0,0,1,0s 1s 2s 3b,consistent
+"L10a174{0,0,0,0}",0,0,0,0b 2b 3b 5b,consistent
+"L10a174{0,0,0,1}","[0,1]",0,1,0b 2s 3b 9b,consistent
+"L10a174{0,0,1,0}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L10a174{0,0,1,1}","[0,1]",0,1,0b 2s 3b 9b,consistent
+"L10a174{0,1,0,0}","[0,1]",0,1,0b 2s 5b 9b,consistent
+"L10a174{0,1,0,1}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10a174{0,1,1,0}",0,0,,,no surface found
+"L10a174{0,1,1,1}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10a174{1,0,0,0}","[0,1]",0,1,0s 1b 2b 3b,consistent
+"L10a174{1,0,0,1}",0,0,,,no surface found
+"L10a174{1,0,1,0}","[0,1]",0,1,0s 1b 2b 3b,consistent
+"L10a174{1,0,1,1}","[0,1]",0,1,0s 1b 3b 5b,consistent
+"L10a174{1,1,0,0}",0,0,,,no surface found
+"L10a174{1,1,0,1}",0,0,,,no surface found
+"L10a174{1,1,1,0}",0,0,,,no surface found
+"L10a174{1,1,1,1}","[0,1]",0,1,0s 1b 2b 5b,consistent
+L10a17{0},1,1,2,0s 1s 4s,consistent
+L10a17{1},1,1,2,0s 1s 4s,consistent
+L10a18{0},1,1,1,0b 4s 5b,consistent
+L10a18{1},1,1,1,1b 4s 5b,consistent
+L10a19{0},0,0,2,2s 4s,consistent
+L10a19{1},0,0,2,2s 4s,consistent
+L10a1{0},0,0,1,0b 3s,consistent
+L10a1{1},0,0,1,3s 4b,consistent
+L10a20{0},1,0,1,1b 3s,consistent
+L10a20{1},1,0,1,0b 3s,consistent
+L10a21{0},0,0,1,0s 7s,consistent
+L10a21{1},0,0,1,0s 7s,consistent
+L10a22{0},1,1,2,3s 7s,consistent
+L10a22{1},1,1,2,3s 7s,consistent
+L10a23{0},1,1,1,0s 4b,consistent
+L10a23{1},1,1,1,6s 9b,consistent
+L10a24{0},1,0,1,0b 3s,consistent
+L10a24{1},1,0,1,0b 8s,consistent
+L10a25{0},1,1,1,0b 4s,consistent
+L10a25{1},0,0,1,0b 2s,consistent
+L10a26{0},1,0,1,0b 3s,consistent
+L10a26{1},1,1,2,0s 1s 4s,consistent
+L10a27{0},1,1,2,2s 5s,consistent
+L10a27{1},1,1,2,2s 5s,consistent
+L10a28{0},0,0,1,5s,consistent
+L10a28{1},0,0,1,5s,consistent
+L10a29{0},0,0,1,4s,consistent
+L10a29{1},0,0,1,4s,consistent
+L10a2{0},1,1,1,0b 5s,consistent
+L10a2{1},1,1,1,4b 5s,consistent
+L10a30{0},0,0,1,0b 2s,consistent
+L10a30{1},2,2,2,0s 1s 3s,consistent
+L10a31{0},1,0,1,1s 9b,consistent
+L10a31{1},1,0,1,0s 8b,consistent
+L10a32{0},1,0,1,0b 3s,consistent
+L10a32{1},1,0,1,1b 3s,consistent
+L10a33{0},1,0,2,0s 1s 7s,consistent
+L10a33{1},2,2,2,0s 1s 7s,consistent
+L10a34{0},0,0,1,2s,consistent
+L10a34{1},0,0,1,2s,consistent
+L10a35{0},1,1,1,0b 3s,consistent
+L10a35{1},1,1,1,1b 3s,consistent
+L10a36{0},1,0,1,4s,consistent
+L10a36{1},1,0,1,4s,consistent
+L10a37{0},1,0,2,0s 1s 2s,consistent
+L10a37{1},1,1,2,0s 1s 2s,consistent
+L10a38{0},2,2,2,0b 3s 6s,consistent
+L10a38{1},1,0,1,0b 2s,consistent
+L10a39{0},1,0,1,1b 5s,consistent
+L10a39{1},1,0,1,0b 5s,consistent
+L10a3{0},1,0,1,0s 4s,consistent
+L10a3{1},1,0,1,0s 4s,consistent
+L10a40{0},0,0,1,0b 1b 2b,consistent
+L10a40{1},1,1,1,0s 8b,consistent
+L10a41{0},0,0,2,2s 5s,consistent
+L10a41{1},0,0,2,2s 5s,consistent
+L10a42{0},1,1,1,0s 6s,consistent
+L10a42{1},1,0,1,0s 6s,consistent
+L10a43{0},0,0,2,0s 1b 8s,consistent
+L10a43{1},2,2,2,0b 3s 8s,consistent
+L10a44{0},1,1,2,0b 2s 7s,consistent
+L10a44{1},3,3,3,0s 1s 2s 3s,consistent
+L10a45{0},1,0,1,0b 7s,consistent
+L10a45{1},2,2,2,0s 1s 2s,consistent
+L10a46{0},1,1,2,0b 2s 3s,consistent
+L10a46{1},3,3,3,0s 1s 2s 5s,consistent
+L10a47{0},0,0,2,0s 1s 2s,consistent
+L10a47{1},2,2,2,0s 1s 2s,consistent
+L10a48{0},1,0,1,0s 1s,consistent
+L10a48{1},1,1,1,0s 1s,consistent
+L10a49{0},2,2,2,0b 1b 3b 5s,consistent
+L10a49{1},0,0,1,0b 3s,consistent
+L10a4{0},0,0,1,4s 9b,consistent
+L10a4{1},0,0,1,0s 2b,consistent
+L10a50{0},1,1,1,0b 1b 3b,consistent
+L10a50{1},1,0,1,0s 8b,consistent
+L10a51{0},0,0,0,4s,consistent
+L10a51{1},0,0,0,4s,consistent
+L10a52{0},0,0,1,1b 9s,consistent
+L10a52{1},1,1,1,2s 5s,consistent
+L10a53{0},0,0,0,6s,consistent
+L10a53{1},0,0,0,6s,consistent
+L10a54{0},1,1,1,3s 9b,consistent
+L10a54{1},1,0,1,0b 4s,consistent
+L10a55{0},0,0,1,0b 5s,consistent
+L10a55{1},0,0,1,0b 4s,consistent
+L10a56{0},0,0,1,0s 4s,consistent
+L10a56{1},0,0,1,0s 4s,consistent
+L10a57{0},0,0,1,0b 1s,consistent
+L10a57{1},0,0,1,0s 4s,consistent
+L10a58{0},1,1,1,0b 1s,consistent
+L10a58{1},1,1,2,0b 1s 2s,consistent
+L10a59{0},0,0,1,0s 4s,consistent
+L10a59{1},1,1,1,0b 1s,consistent
+L10a5{0},1,0,1,0s 4s,consistent
+L10a5{1},1,0,1,0s 4s,consistent
+L10a60{0},0,0,1,1b 2s,consistent
+L10a60{1},0,0,1,1s 5s,consistent
+L10a61{0},1,1,1,1s 4s,consistent
+L10a61{1},0,0,1,0b 1s,consistent
+L10a62{0},1,1,1,1b 2s,consistent
+L10a62{1},2,2,2,0s 4s 7s,consistent
+L10a63{0},1,1,1,5s 9b,consistent
+L10a63{1},1,0,1,0b 1s,consistent
+L10a64{0},0,0,1,1s 9b,consistent
+L10a64{1},1,1,1,2s 5s,consistent
+L10a65{0},0,0,1,2s 5s,consistent
+L10a65{1},1,0,1,0b 4s,consistent
+L10a66{0},1,1,1,0s 7s,consistent
+L10a66{1},0,0,1,0s 7s,consistent
+L10a67{0},2,2,2,0s 1s 2b,consistent
+L10a67{1},0,0,1,0b 4s,consistent
+L10a68{0},0,0,1,0s 7s,consistent
+L10a68{1},0,0,1,0b 4s,consistent
+L10a69{0},0,0,1,1s 5s,consistent
+L10a69{1},0,0,1,0b 5s,consistent
+L10a6{0},1,0,1,0s 4s,consistent
+L10a6{1},1,0,1,0s 4s,consistent
+L10a70{0},0,0,1,0b 1s,consistent
+L10a70{1},1,1,1,4s 5s,consistent
+L10a71{0},0,0,1,3s 9b,consistent
+L10a71{1},1,0,1,0s 2b,consistent
+L10a72{0},2,2,2,0b 3s 5s,consistent
+L10a72{1},0,0,1,0b 1s,consistent
+L10a73{0},1,1,1,0b 3s,consistent
+L10a73{1},1,1,2,0b 1s 2s,consistent
+L10a74{0},3,3,3,0s 1s 3s 4s,consistent
+L10a74{1},0,0,1,0b 7s,consistent
+L10a75{0},2,2,2,0s 1s 3s,consistent
+L10a75{1},0,0,1,0b 3s,consistent
+L10a76{0},0,0,1,0b 4s,consistent
+L10a76{1},1,1,1,1s 4s,consistent
+L10a77{0},2,2,2,0s 1b 3b 4b,consistent
+L10a77{1},1,0,1,0b 8s,consistent
+L10a78{0},1,1,1,4b 6s,consistent
+L10a78{1},1,1,1,0b 3b 5b,consistent
+L10a79{0},0,0,1,0s 4s,consistent
+L10a79{1},0,0,1,0s 4s,consistent
+L10a7{0},0,0,1,0b 9s,consistent
+L10a7{1},0,0,1,0s 9b,consistent
+L10a80{0},0,0,1,0s 2s,consistent
+L10a80{1},1,1,1,0s 2s,consistent
+L10a81{0},1,1,1,0b 9s,consistent
+L10a81{1},1,1,1,0b 1s,consistent
+L10a82{0},1,0,1,0b 2s,consistent
+L10a82{1},1,1,2,0s 1s 4s,consistent
+L10a83{0},1,1,1,0b 1s,consistent
+L10a83{1},1,1,1,0b 9s,consistent
+L10a84{0},0,0,1,0b 1s,consistent
+L10a84{1},1,1,1,1s 8s,consistent
+L10a85{0},0,0,1,0s 1b,consistent
+L10a85{1},2,2,2,0b 1s 2s,consistent
+L10a86{0},0,0,1,0s 1b,consistent
+L10a86{1},0,0,1,1s 3s,consistent
+L10a87{0},2,2,2,0s 3s 5s,consistent
+L10a87{1},0,0,2,0b 1s 5s,consistent
+L10a88{0},1,0,1,0b 4s,consistent
+L10a88{1},1,1,1,1s 3s,consistent
+L10a89{0},1,1,2,2s 6s,consistent
+L10a89{1},1,1,2,2s 6s,consistent
+L10a8{0},1,0,1,1s 9b,consistent
+L10a8{1},1,0,1,0s 8b,consistent
+L10a90{0},0,0,1,0s 6s,consistent
+L10a90{1},0,0,1,0s 6s,consistent
+L10a91{0},0,0,1,0s 5s,consistent
+L10a91{1},0,0,1,0s 5s,consistent
+L10a92{0},0,0,1,0b 4s,consistent
+L10a92{1},1,1,1,0s 6s,consistent
+L10a93{0},1,1,1,0b 6s,consistent
+L10a93{1},1,0,1,0b 1s,consistent
+L10a94{0},2,2,2,0b 1s 5s,consistent
+L10a94{1},1,1,2,0b 1s 2s,consistent
+L10a95{0},1,0,1,3s,consistent
+L10a95{1},1,0,1,3s,consistent
+L10a96{0},2,2,2,0s 1b 6s,consistent
+L10a96{1},1,1,1,0b 4s,consistent
+L10a97{0},2,2,2,0s 1b 4s,consistent
+L10a97{1},1,1,1,0b 5s,consistent
+L10a98{0},3,3,3,0s 1s 2s 4s,consistent
+L10a98{1},1,0,1,0b 4s,consistent
+L10a99{0},1,0,1,1b 2s,consistent
+L10a99{1},2,2,2,0s 4s 5s,consistent
+L10a9{0},1,1,1,1s 9b,consistent
+L10a9{1},1,1,1,0s 8b,consistent
+"L10n100{0,0,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n100{0,0,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n100{0,1,0}",0,0,0,0b 1b 5b,consistent
+"L10n100{0,1,1}",0,0,0,0b 1b 4b,consistent
+"L10n100{1,0,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n100{1,0,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n100{1,1,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n100{1,1,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n101{0,0,0}","[0,1]",0,1,1b 4s 5s,consistent
+"L10n101{0,0,1}",0,0,0,0b 1b 4b,consistent
+"L10n101{0,1,0}",2,2,,,no surface found
+"L10n101{0,1,1}",0,0,0,0b 1b 4b,consistent
+"L10n101{1,0,0}","[0,1]",0,1,0b 4s 5s,consistent
+"L10n101{1,0,1}",0,0,0,0b 2b 4b,consistent
+"L10n101{1,1,0}",0,0,0,0b 1b 4b,consistent
+"L10n101{1,1,1}","[0,1]",0,1,0b 4s 5s,consistent
+"L10n102{0,0,0}",1,1,1,0s 1s 2s 4b,consistent
+"L10n102{0,0,1}",0,0,0,0b 1b 4b,consistent
+"L10n102{0,1,0}",1,1,1,1b 2s 3b 4b,consistent
+"L10n102{0,1,1}",0,0,0,1b 4b,consistent
+"L10n102{1,0,0}",0,0,0,0b 4b,consistent
+"L10n102{1,0,1}",1,1,1,0b 2s 3b 4b,consistent
+"L10n102{1,1,0}",1,1,1,0s 1b 4b 8b,consistent
+"L10n102{1,1,1}",0,0,0,0b 4b,consistent
+"L10n103{0,0,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n103{0,0,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L10n103{0,1,0}",0,0,0,1b 4b,consistent
+"L10n103{0,1,1}",0,0,0,1b 5b,consistent
+"L10n103{1,0,0}",0,0,0,0b 5b,consistent
+"L10n103{1,0,1}",0,0,0,0b 4b,consistent
+"L10n103{1,1,0}",0,0,0,0b 4b,consistent
+"L10n103{1,1,1}",0,0,0,0b 5b,consistent
+"L10n104{0,0,0}",0,0,0,0s 1b 3s,consistent
+"L10n104{0,0,1}",0,0,0,4b,consistent
+"L10n104{0,1,0}",0,0,0,0b 1b 4s,consistent
+"L10n104{0,1,1}",0,0,0,4b,consistent
+"L10n104{1,0,0}",0,0,0,4b,consistent
+"L10n104{1,0,1}",2,2,,,no surface found
+"L10n104{1,1,0}",0,0,0,4b,consistent
+"L10n104{1,1,1}",0,0,0,0s 1b 3s,consistent
+"L10n105{0,0,0}",0,0,0,1b 4b,consistent
+"L10n105{0,0,1}",0,0,0,0b 1b 4s,consistent
+"L10n105{0,1,0}",0,0,0,1s 3b 6s,consistent
+"L10n105{0,1,1}",0,0,0,0b 4s 6b,consistent
+"L10n105{1,0,0}",0,0,0,0b 7b,consistent
+"L10n105{1,0,1}",0,0,0,0b 1s 6s,consistent
+"L10n105{1,1,0}",0,0,0,0b 7b,consistent
+"L10n105{1,1,1}",0,0,0,1b 4b,consistent
+"L10n106{0,0,0}",0,0,0,0b 1s 8b,consistent
+"L10n106{0,0,1}",0,0,0,3b 7s,consistent
+"L10n106{0,1,0}",0,0,0,0b 5s 6b,consistent
+"L10n106{0,1,1}",0,0,0,3b 7s,consistent
+"L10n106{1,0,0}",0,0,0,0b 7s,consistent
+"L10n106{1,0,1}",0,0,0,0b 7s,consistent
+"L10n106{1,1,0}",0,0,0,0b 7s,consistent
+"L10n106{1,1,1}",0,0,0,0b 7s,consistent
+"L10n107{0,0,0}",0,0,0,0b 5b,consistent
+"L10n107{0,0,1}",0,0,0,0b 5b,consistent
+"L10n107{0,1,0}",0,0,0,0b 1b,consistent
+"L10n107{0,1,1}",0,0,0,0b 1b,consistent
+"L10n107{1,0,0}",0,0,0,0b 5b,consistent
+"L10n107{1,0,1}",0,0,0,0b 5b,consistent
+"L10n107{1,1,0}",0,0,0,0b 1b,consistent
+"L10n107{1,1,1}",0,0,0,0b 1b,consistent
+"L10n108{0,0,0}",1,1,1,0b 1b 2s 3s,consistent
+"L10n108{0,0,1}",0,0,0,1b 2s 3b,consistent
+"L10n108{0,1,0}",1,1,1,0b 2s 3s 5b,consistent
+"L10n108{0,1,1}",0,0,0,1b 4b,consistent
+"L10n108{1,0,0}",0,0,0,1b 4b,consistent
+"L10n108{1,0,1}",0,0,0,0b 4b,consistent
+"L10n108{1,1,0}",0,0,0,0b 1s 5s,consistent
+"L10n108{1,1,1}",0,0,0,0b 4b,consistent
+"L10n109{0,0,0}",0,0,0,0b 7b,consistent
+"L10n109{0,0,1}",0,0,0,0b 1s 5s,consistent
+"L10n109{0,1,0}",0,0,0,0b 7b,consistent
+"L10n109{0,1,1}",0,0,0,0b 1b 3b,consistent
+"L10n109{1,0,0}",1,1,1,0s 1b 2b 3b,consistent
+"L10n109{1,0,1}",0,0,0,3b 7b,consistent
+"L10n109{1,1,0}",0,0,0,0b 1b 7s,consistent
+"L10n109{1,1,1}",0,0,0,3b 7b,consistent
+L10n10{0},2,2,2,0b 1s 6s,consistent
+L10n10{1},1,0,1,0b 1s,consistent
+"L10n110{0,0,0}",0,0,0,0b 2s 4s,consistent
+"L10n110{0,0,1}",0,0,0,0b 2s 4s,consistent
+"L10n110{0,1,0}",0,0,0,0b 2s 4s,consistent
+"L10n110{0,1,1}",0,0,0,0b 2s 4s,consistent
+"L10n110{1,0,0}",0,0,0,0b 2b 5s,consistent
+"L10n110{1,0,1}",0,0,0,0b 4b 5s,consistent
+"L10n110{1,1,0}",0,0,0,1b 2s 4s,consistent
+"L10n110{1,1,1}",0,0,0,0b 2b 4b,consistent
+"L10n111{0,0,0}",0,0,0,0b 2b 4b,consistent
+"L10n111{0,0,1}",1,1,1,0b 1b 2s 3s,consistent
+"L10n111{0,1,0}",0,0,0,0b 4b 5s,consistent
+"L10n111{0,1,1}",0,0,0,0b 2b 5s,consistent
+"L10n111{1,0,0}",0,0,0,0b 2s 7b,consistent
+"L10n111{1,0,1}",0,0,0,0b 2b 5s,consistent
+"L10n111{1,1,0}",0,0,0,0b 1b 2b,consistent
+"L10n111{1,1,1}",1,1,1,0s 1s 2s 3b,consistent
+"L10n112{0,0,0,0}",0,0,0,2b 3b 5b,consistent
+"L10n112{0,0,0,1}","[0,1]",0,1,0b 2s 3b 9b,consistent
+"L10n112{0,0,1,0}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L10n112{0,0,1,1}","[0,1]",0,1,0b 2s 3b 9b,consistent
+"L10n112{0,1,0,0}","[0,1]",0,1,0b 2s 5b 9b,consistent
+"L10n112{0,1,0,1}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10n112{0,1,1,0}",1,1,,,no surface found
+"L10n112{0,1,1,1}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10n112{1,0,0,0}",0,0,0,0b 2b 3b,consistent
+"L10n112{1,0,0,1}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L10n112{1,0,1,0}",0,0,0,0b 2b 3b,consistent
+"L10n112{1,0,1,1}",0,0,0,0b 3b 5b,consistent
+"L10n112{1,1,0,0}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10n112{1,1,0,1}","[0,1]",0,1,0b 3s 4b 5b,consistent
+"L10n112{1,1,1,0}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10n112{1,1,1,1}",0,0,0,0b 2b 5b,consistent
+"L10n113{0,0,0,0}",0,0,0,0b 2b 3b,consistent
+"L10n113{0,0,0,1}",0,0,0,0b 3b 5b,consistent
+"L10n113{0,0,1,0}",0,0,0,0b 2b 3b,consistent
+"L10n113{0,0,1,1}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L10n113{0,1,0,0}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10n113{0,1,0,1}",0,0,0,0b 2b 5b,consistent
+"L10n113{0,1,1,0}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L10n113{0,1,1,1}","[0,1]",0,1,0b 3s 4b 5b,consistent
+"L10n113{1,0,0,0}",0,0,0,0b 2b 5b,consistent
+"L10n113{1,0,0,1}",0,0,0,0b 2b 3b,consistent
+"L10n113{1,0,1,0}",1,1,,,no surface found
+"L10n113{1,0,1,1}",0,0,0,0b 2b 3b,consistent
+"L10n113{1,1,0,0}","[0,1]",0,1,2b 3s 4b 5b,consistent
+"L10n113{1,1,0,1}",0,0,0,0b 2b 3b,consistent
+"L10n113{1,1,1,0}",0,0,0,0b 2b 5b,consistent
+"L10n113{1,1,1,1}",0,0,0,0b 2b 3b,consistent
+L10n11{0},1,0,1,6s,consistent
+L10n11{1},1,0,1,6s,consistent
+L10n12{0},0,0,0,0b 3b,consistent
+L10n12{1},0,0,0,3b 4b,consistent
+L10n13{0},2,2,2,0s 1s 9s,consistent
+L10n13{1},0,0,0,0b,consistent
+L10n14{0},0,0,1,1s,consistent
+L10n14{1},"[0,1]",0,1,1s,consistent
+L10n15{0},1,1,1,4s 5b 9b,consistent
+L10n15{1},1,1,1,0s 2b 5b,consistent
+L10n16{0},1,1,1,0b 3s,consistent
+L10n16{1},1,1,1,3s 4b,consistent
+L10n17{0},1,1,1,0b 3s 8b,consistent
+L10n17{1},0,0,0,0b,consistent
+L10n18{0},0,0,0,3b 4b,consistent
+L10n18{1},0,0,0,0b 3b,consistent
+L10n19{0},1,1,2,0b 1s 5s,consistent
+L10n19{1},1,0,1,0b 3s,consistent
+L10n1{0},1,1,1,0b 3s,consistent
+L10n1{1},1,1,1,0b 5s,consistent
+L10n20{0},1,0,1,3s 4b,consistent
+L10n20{1},1,0,1,0b 3s,consistent
+L10n21{0},0,0,1,5s,consistent
+L10n21{1},0,0,1,5s,consistent
+L10n22{0},0,0,0,0b 3b,consistent
+L10n22{1},0,0,0,1b 3b,consistent
+L10n23{0},2,2,2,1b 2s 4s,consistent
+L10n23{1},2,2,2,0b 2s 4s,consistent
+L10n24{0},0,0,0,0b 4b,consistent
+L10n24{1},0,0,0,1b 4b,consistent
+L10n25{0},0,0,0,0b 2b,consistent
+L10n25{1},2,2,2,0s 1s 5s,consistent
+L10n26{0},1,0,1,0s 1s,consistent
+L10n26{1},1,1,1,0s 1s,consistent
+L10n27{0},1,1,1,0s 1s,consistent
+L10n27{1},0,0,1,0s 1s,consistent
+L10n28{0},1,1,1,0b 4s,consistent
+L10n28{1},0,0,1,0b 3s,consistent
+L10n29{0},1,0,1,0b 2s,consistent
+L10n29{1},1,1,1,0b 5s,consistent
+L10n2{0},1,0,1,6s,consistent
+L10n2{1},1,0,1,6s,consistent
+L10n30{0},1,1,2,0s 1s 5s,consistent
+L10n30{1},0,0,0,0b 2b,consistent
+L10n31{0},1,1,1,0b 3s,consistent
+L10n31{1},0,0,0,0b 8b,consistent
+L10n32{0},0,0,0,0b 1b,consistent
+L10n32{1},0,0,0,0b 1b,consistent
+L10n33{0},1,0,1,0b 3s,consistent
+L10n33{1},1,0,1,1b 3s,consistent
+L10n34{0},0,0,0,1b 2b,consistent
+L10n34{1},0,0,0,0b 2b,consistent
+L10n35{0},1,1,1,1b 3s,consistent
+L10n35{1},1,1,1,0b 3s,consistent
+L10n36{0},0,0,0,0b 1b,consistent
+L10n36{1},0,0,0,0b 1b,consistent
+L10n37{0},0,0,1,0b 3s,consistent
+L10n37{1},3,3,3,0s 1s 2s 5s,consistent
+L10n38{0},0,0,0,0b 1b,consistent
+L10n38{1},1,1,1,0s 1b 8b,consistent
+L10n39{0},2,2,2,1b 2s 3s,consistent
+L10n39{1},2,2,2,0b 2s 3s,consistent
+L10n3{0},0,0,0,0b,consistent
+L10n3{1},0,0,0,4b,consistent
+L10n40{0},0,0,0,4b,consistent
+L10n40{1},1,1,1,1s 4b,consistent
+L10n41{0},0,0,0,7b,consistent
+L10n41{1},0,0,1,0s 1b,consistent
+L10n42{0},2,2,2,1s 2s 4b,consistent
+L10n42{1},1,1,1,0s 1b,consistent
+L10n43{0},0,0,1,0s 1b,consistent
+L10n43{1},1,1,1,0s 4b,consistent
+L10n44{0},0,0,0,5s,consistent
+L10n44{1},0,0,0,5s,consistent
+L10n45{0},1,1,1,0s 4b,consistent
+L10n45{1},0,0,0,0b,consistent
+L10n46{0},1,1,1,0b 3s,consistent
+L10n46{1},1,1,1,0b 1s,consistent
+L10n47{0},1,0,1,0b 3s,consistent
+L10n47{1},2,2,2,0b 1s 6s,consistent
+L10n48{0},0,0,0,1b 4b,consistent
+L10n48{1},0,0,0,6b,consistent
+L10n49{0},2,2,2,0s 1s 4b,consistent
+L10n49{1},0,0,0,0b,consistent
+L10n4{0},0,0,1,0b 3s,consistent
+L10n4{1},1,1,1,0b 6s,consistent
+L10n50{0},1,1,1,1s 6b,consistent
+L10n50{1},1,0,1,0b 1s,consistent
+L10n51{0},1,1,1,0s 1b,consistent
+L10n51{1},1,1,1,0b 7s,consistent
+L10n52{0},1,0,1,0s 2b,consistent
+L10n52{1},0,0,1,0b 3s,consistent
+L10n53{0},1,1,1,0b 6s,consistent
+L10n53{1},1,1,1,0s 1b,consistent
+L10n54{0},2,2,2,1s 2s 4s,consistent
+L10n54{1},0,0,0,4b,consistent
+L10n55{0},1,1,1,0b 4s,consistent
+L10n55{1},2,2,2,0b 1s 7s,consistent
+L10n56{0},1,1,1,1s,consistent
+L10n56{1},1,1,1,1s,consistent
+L10n57{0},0,0,0,0b 4b,consistent
+L10n57{1},0,0,0,0b 4b,consistent
+L10n58{0},1,1,1,1b 2s,consistent
+L10n58{1},1,1,1,0b 2s,consistent
+L10n59{0},0,0,0,0b 1b,consistent
+L10n59{1},0,0,0,0b 1b,consistent
+L10n5{0},1,1,1,0b 6s,consistent
+L10n5{1},1,1,1,2b 4s,consistent
+L10n60{0},0,0,1,0b 2s,consistent
+L10n60{1},3,3,3,0s 1s 2s 5s,consistent
+L10n61{0},0,0,0,0b 1b,consistent
+L10n61{1},1,1,1,0s 1b 8b,consistent
+L10n62{0},2,2,2,1b 2s 4s,consistent
+L10n62{1},2,2,2,0b 2s 4s,consistent
+L10n63{0},1,0,1,1s 4b,consistent
+L10n63{1},1,1,1,0b 2s,consistent
+L10n64{0},0,0,0,3b,consistent
+L10n64{1},1,1,1,0s 1s,consistent
+"L10n65{0,0}","[0,1]",0,1,0b 4s,consistent
+"L10n65{0,1}","[0,1]",0,1,0b 4s,consistent
+"L10n65{1,0}",0,0,0,0b 1b,consistent
+"L10n65{1,1}","[0,1]",0,1,1b 4s,consistent
+"L10n66{0,0}",0,0,0,0b 1b,consistent
+"L10n66{0,1}",0,0,0,0b 6b,consistent
+"L10n66{1,0}",1,1,1,0b 1b 4s,consistent
+"L10n66{1,1}",0,0,0,0b 1b,consistent
+"L10n67{0,0}",0,0,0,0b 1b,consistent
+"L10n67{0,1}",0,0,0,0b 6b,consistent
+"L10n67{1,0}",0,0,0,1b 6b,consistent
+"L10n67{1,1}",1,1,1,0s 1b 8b,consistent
+"L10n68{0,0}",2,2,2,0s 1b 2s 5s,consistent
+"L10n68{0,1}",0,0,0,2b 3b,consistent
+"L10n68{1,0}",0,0,0,0b 5s,consistent
+"L10n68{1,1}",0,0,0,0b 5s,consistent
+"L10n69{0,0}",0,0,0,0b 5s,consistent
+"L10n69{0,1}",0,0,0,0b 5s,consistent
+"L10n69{1,0}",1,1,1,0b 1s 3b,consistent
+"L10n69{1,1}",0,0,0,3b 5s,consistent
+L10n6{0},0,0,0,4b,consistent
+L10n6{1},0,0,0,0b,consistent
+"L10n70{0,0}",1,1,1,4s 5s,consistent
+"L10n70{0,1}",0,0,0,0b 4b,consistent
+"L10n70{1,0}",0,0,0,0b 8b,consistent
+"L10n70{1,1}",1,1,1,4s 5s,consistent
+"L10n71{0,0}",0,0,1,0b 1b 4s,consistent
+"L10n71{0,1}",1,1,1,0b 2s 4s,consistent
+"L10n71{1,0}",1,1,1,1b 2s 4s,consistent
+"L10n71{1,1}",0,0,0,0b 2b,consistent
+"L10n72{0,0}",0,0,0,0b 2b,consistent
+"L10n72{0,1}",2,2,2,0s 1s 2s 3s,consistent
+"L10n72{1,0}",0,0,0,0b 2s,consistent
+"L10n72{1,1}",0,0,0,0b 2s,consistent
+"L10n73{0,0}",0,0,0,0s 1s,consistent
+"L10n73{0,1}",0,0,0,0s 1s,consistent
+"L10n73{1,0}",0,0,0,0s 1s,consistent
+"L10n73{1,1}",0,0,0,0s 1s,consistent
+"L10n74{0,0}",2,2,2,0s 1s 2b 3b,consistent
+"L10n74{0,1}","[0,1]",1,1,1b 7s,consistent
+"L10n74{1,0}","[0,1]",1,1,1b 7s,consistent
+"L10n74{1,1}",0,0,0,0b 1b,consistent
+"L10n75{0,0}",0,0,0,0b 1b,consistent
+"L10n75{0,1}",1,0,1,0b 1s 4s,consistent
+"L10n75{1,0}",2,2,2,0s 1b 2s 7s,consistent
+"L10n75{1,1}",0,0,0,1b 3b,consistent
+"L10n76{0,0}",0,0,0,0b 4b,consistent
+"L10n76{0,1}",1,1,1,1s 2b 4b,consistent
+"L10n76{1,0}",1,1,1,0b 1s 3b,consistent
+"L10n76{1,1}",0,0,0,2b 3b,consistent
+"L10n77{0,0}",3,3,,,no surface found
+"L10n77{0,1}",0,0,0,1b,consistent
+"L10n77{1,0}",0,0,0,1b,consistent
+"L10n77{1,1}",1,1,1,0b 1s 4s,consistent
+"L10n78{0,0}",1,1,1,0b 1s 5s,consistent
+"L10n78{0,1}",0,0,0,0b 1b,consistent
+"L10n78{1,0}",1,1,1,0s 1b 2s,consistent
+"L10n78{1,1}",1,1,1,1s 3b 5s,consistent
+"L10n79{0,0}",1,1,1,0b 1s 4b,consistent
+"L10n79{0,1}",0,0,1,1b 4s,consistent
+"L10n79{1,0}",0,0,1,1b 4s,consistent
+"L10n79{1,1}",1,1,1,1s 2b 3b,consistent
+L10n7{0},1,1,2,0b 1s 3s,consistent
+L10n7{1},0,0,0,0b,consistent
+"L10n80{0,0}",0,0,0,0b 2b,consistent
+"L10n80{0,1}",1,0,1,0b 2s 3s,consistent
+"L10n80{1,0}",2,2,2,0s 1s 2s 3s,consistent
+"L10n80{1,1}",1,0,1,0b 2b 5s,consistent
+"L10n81{0,0}",1,1,1,0b 3s 7s,consistent
+"L10n81{0,1}",1,0,1,0b 1b 2s,consistent
+"L10n81{1,0}",1,1,1,0b 1b 2s,consistent
+"L10n81{1,1}",1,1,1,1b 3s 7s,consistent
+"L10n82{0,0}","[0,1]",0,1,2s 3b,consistent
+"L10n82{0,1}",0,0,1,0b 2s 3s,consistent
+"L10n82{1,0}",3,3,,,no surface found
+"L10n82{1,1}","[0,1]",0,1,2s 3b,consistent
+"L10n83{0,0}",1,1,1,0b 3b 5s,consistent
+"L10n83{0,1}",0,0,0,3b 4b,consistent
+"L10n83{1,0}",0,0,0,0b 3b,consistent
+"L10n83{1,1}",1,1,1,3b 4b 5s,consistent
+"L10n84{0,0}",2,2,2,0s 1s 2s 3b,consistent
+"L10n84{0,1}",0,0,0,0b 2b,consistent
+"L10n84{1,0}",2,2,2,0s 1s 2b 3s,consistent
+"L10n84{1,1}",0,0,0,0b 3b,consistent
+"L10n85{0,0}",0,0,0,0b 7s,consistent
+"L10n85{0,1}",0,0,0,0b 7s,consistent
+"L10n85{1,0}",0,0,1,0s 1s 2s,consistent
+"L10n85{1,1}",1,1,1,0s 1s 2s,consistent
+"L10n86{0,0}",1,1,1,0s 1s 2s,consistent
+"L10n86{0,1}",0,0,0,0b 7b,consistent
+"L10n86{1,0}",0,0,0,0b 2b,consistent
+"L10n86{1,1}",0,0,0,0b 3b,consistent
+"L10n87{0,0}",0,0,1,0b 2s 3b,consistent
+"L10n87{0,1}",1,1,1,0s 1s 2b,consistent
+"L10n87{1,0}",0,0,0,0b 2b,consistent
+"L10n87{1,1}",3,3,,,no surface found
+"L10n88{0,0}",0,0,0,0b 3b,consistent
+"L10n88{0,1}",2,2,2,0s 1s 3s 4s,consistent
+"L10n88{1,0}",0,0,0,0b 2b 3b,consistent
+"L10n88{1,1}",1,1,1,0b 3s 4s,consistent
+"L10n89{0,0}",1,1,1,0b 2s 3b,consistent
+"L10n89{0,1}",1,0,1,0s 1s 3b,consistent
+"L10n89{1,0}",1,1,1,0s 1s 3b,consistent
+"L10n89{1,1}",1,0,1,0b 3s 4s,consistent
+L10n8{0},0,0,0,0b,consistent
+L10n8{1},0,0,0,2b,consistent
+"L10n90{0,0}",1,0,1,2s 7b,consistent
+"L10n90{0,1}",0,0,0,1b 2b,consistent
+"L10n90{1,0}",0,0,0,0b 2b,consistent
+"L10n90{1,1}",1,0,1,2s 7b,consistent
+"L10n91{0,0}",1,1,1,0b 2s 7b,consistent
+"L10n91{0,1}",0,0,0,0b 2b,consistent
+"L10n91{1,0}",2,2,2,0s 1s 2s 3s,consistent
+"L10n91{1,1}",0,0,0,0b 2b,consistent
+"L10n92{0,0}",0,0,0,4b,consistent
+"L10n92{0,1}",0,0,0,4b,consistent
+"L10n92{1,0}",0,0,0,1b 5s,consistent
+"L10n92{1,1}",2,2,2,0s 1s 2b 3s,consistent
+"L10n93{0,0}",3,3,,,no surface found
+"L10n93{0,1}",0,0,0,1s 5b,consistent
+"L10n93{1,0}",0,0,0,0b,consistent
+"L10n93{1,1}",0,0,0,0b,consistent
+"L10n94{0,0}",1,1,1,1s 2s 3b,consistent
+"L10n94{0,1}",2,2,2,0b 1s 3b 4s,consistent
+"L10n94{1,0}",0,0,0,0b,consistent
+"L10n94{1,1}",0,0,0,0b,consistent
+"L10n95{0,0}",0,0,0,0b 3b,consistent
+"L10n95{0,1}",0,0,0,0b 5b,consistent
+"L10n95{1,0}",1,1,1,1s 3b 7s,consistent
+"L10n95{1,1}",1,1,1,0b 1b 2s,consistent
+"L10n96{0,0,0}",0,0,0,2s 3b 5b,consistent
+"L10n96{0,0,1}",0,0,0,0b 5b 9s,consistent
+"L10n96{0,1,0}",0,0,0,0b 3b 9s,consistent
+"L10n96{0,1,1}",0,0,0,0b 3b 9s,consistent
+"L10n96{1,0,0}",0,0,0,0b 2s 3b,consistent
+"L10n96{1,0,1}",0,0,0,0b 2s 3b,consistent
+"L10n96{1,1,0}",0,0,0,3b 5b 9s,consistent
+"L10n96{1,1,1}",0,0,0,0b 2s 5b,consistent
+"L10n97{0,0,0}",0,0,0,0b 2s 3b,consistent
+"L10n97{0,0,1}",0,0,0,0b 2b,consistent
+"L10n97{0,1,0}",0,0,0,0b 2b,consistent
+"L10n97{0,1,1}",2,2,,,no surface found
+"L10n97{1,0,0}",0,0,0,0b 2s 5b,consistent
+"L10n97{1,0,1}",1,1,1,0s 1s 2b 3b,consistent
+"L10n97{1,1,0}",0,0,0,2b 3b,consistent
+"L10n97{1,1,1}",0,0,0,0b 2s 3b,consistent
+"L10n98{0,0,0}",0,0,0,0b 2s 3b,consistent
+"L10n98{0,0,1}",0,0,0,0b 2b,consistent
+"L10n98{0,1,0}",0,0,0,0b 2b,consistent
+"L10n98{0,1,1}",1,1,1,2s 3s 4b 5b,consistent
+"L10n98{1,0,0}",1,1,1,0s 1b 2s 5b,consistent
+"L10n98{1,0,1}",0,0,0,2b 3b,consistent
+"L10n98{1,1,0}",0,0,0,0b 3b 9b,consistent
+"L10n98{1,1,1}",1,1,1,0s 1b 2s 3b,consistent
+"L10n99{0,0,0}","[0,1]",0,1,1b 4s 5s,consistent
+"L10n99{0,0,1}",0,0,0,1b 2b 4b,consistent
+"L10n99{0,1,0}","[0,1]",0,1,0b 1b 4s 7b,consistent
+"L10n99{0,1,1}",1,1,1,0s 1s 2s 4b,consistent
+"L10n99{1,0,0}","[0,1]",0,1,0b 4s 5s,consistent
+"L10n99{1,0,1}",0,0,0,0b 1b 4b,consistent
+"L10n99{1,1,0}",0,0,0,0b 2b 4b,consistent
+"L10n99{1,1,1}","[0,1]",0,1,0b 4s 5s,consistent
+L10n9{0},1,0,1,1s,consistent
+L10n9{1},1,0,1,1s,consistent
+L11a100{0},1,1,1,0s 6b,consistent
+L11a100{1},1,1,1,8s 10b,consistent
+L11a101{0},1,0,1,0s 8s,consistent
+L11a101{1},1,0,1,0s 8s,consistent
+L11a102{0},0,0,1,0s 9b,consistent
+L11a102{1},0,0,1,0b 9s,consistent
+L11a103{0},1,0,1,4s 8b,consistent
+L11a103{1},1,0,1,0s 2b,consistent
+L11a104{0},0,0,1,0s 1b,consistent
+L11a104{1},1,1,2,0s 1s 2b,consistent
+L11a105{0},0,0,2,0s 1s 5s,consistent
+L11a105{1},2,2,2,0s 1s 5s,consistent
+L11a106{0},1,1,1,0b 5s,consistent
+L11a106{1},1,0,1,0b 2s,consistent
+L11a107{0},3,3,3,0b 3s 4s 5s,consistent
+L11a107{1},1,1,2,0b 2s 3s,consistent
+L11a108{0},2,2,2,0b 1b 3s 4b,consistent
+L11a108{1},1,0,1,0b 2s,consistent
+L11a109{0},2,2,2,0b 1b 3b 5s,consistent
+L11a109{1},0,0,1,0b 3s,consistent
+L11a10{0},1,0,1,0b 10s,consistent
+L11a10{1},1,0,1,0s 10b,consistent
+L11a110{0},3,3,3,1s 2s 3s 10b,consistent
+L11a110{1},3,3,3,0s 2s 3s 9b,consistent
+L11a111{0},2,2,2,1s 2s 10b,consistent
+L11a111{1},2,2,2,0s 2s 9b,consistent
+L11a112{0},2,2,2,1s 5s 10b,consistent
+L11a112{1},2,2,2,0s 5s 9b,consistent
+L11a113{0},0,0,1,0b 4s,consistent
+L11a113{1},1,1,1,0b 2s 3b,consistent
+L11a114{0},1,1,1,1b 2s 3b,consistent
+L11a114{1},1,1,1,0b 2s 3b,consistent
+L11a115{0},1,0,1,0b 8s,consistent
+L11a115{1},1,1,1,0b 3s,consistent
+L11a116{0},1,1,1,0b 1b 3b,consistent
+L11a116{1},1,0,1,0s 9b,consistent
+L11a117{0},1,1,1,1s 10b,consistent
+L11a117{1},1,1,1,0s 9b,consistent
+L11a118{0},1,1,1,0b 4s,consistent
+L11a118{1},1,0,1,0b 5s,consistent
+L11a119{0},1,0,1,0b 1b 7s,consistent
+L11a119{1},1,1,2,0s 1s 4s,consistent
+L11a11{0},1,0,1,0s 4s,consistent
+L11a11{1},1,0,1,0s 4s,consistent
+L11a120{0},1,1,1,0b 1b 3b,consistent
+L11a120{1},0,0,2,0b 3s 7s,consistent
+L11a121{0},1,0,1,0b 3s,consistent
+L11a121{1},2,2,2,0b 2s 6s,consistent
+L11a122{0},0,0,1,0b 2s,consistent
+L11a122{1},1,1,2,0s 1s 2s,consistent
+L11a123{0},2,2,2,0b 4s 5s,consistent
+L11a123{1},1,0,2,0b 2s 4s,consistent
+L11a124{0},1,1,1,0b 5s,consistent
+L11a124{1},0,0,1,0b 4s,consistent
+L11a125{0},2,2,3,0s 1s 2s 3s,consistent
+L11a125{1},2,2,3,0s 1s 2s 3s,consistent
+L11a126{0},1,1,2,0s 1s 2s,consistent
+L11a126{1},1,1,2,0s 1s 2s,consistent
+L11a127{0},0,0,2,0s 1s 2s,consistent
+L11a127{1},1,1,2,0s 1s 2s,consistent
+L11a128{0},1,0,1,0b 6s,consistent
+L11a128{1},1,1,2,0s 1b 5s 9b,consistent
+L11a129{0},1,1,2,0s 1s 6s,consistent
+L11a129{1},1,0,2,0s 1s 6s,consistent
+L11a12{0},1,1,1,0b 7s,consistent
+L11a12{1},1,1,1,4b 7s,consistent
+L11a130{0},2,2,3,0s 1s 2s 5s,consistent
+L11a130{1},2,2,3,0s 1s 2s 5s,consistent
+L11a131{0},1,1,2,0s 1s 2s,consistent
+L11a131{1},1,1,2,0s 1s 2s,consistent
+L11a132{0},"[0,1]",0,1,0s 1s,consistent
+L11a132{1},"[0,1]",0,1,0s 1s,consistent
+L11a133{0},1,1,1,0b 5s,consistent
+L11a133{1},1,0,1,0s 2b 5b,consistent
+L11a134{0},1,0,2,0s 2s 4b,consistent
+L11a134{1},1,1,1,0s 2b,consistent
+L11a135{0},1,1,1,0s 2s,consistent
+L11a135{1},1,0,1,0s 2s,consistent
+L11a136{0},1,0,1,0b 8s,consistent
+L11a136{1},1,1,1,0s 7b,consistent
+L11a137{0},1,0,2,0s 1b 6s,consistent
+L11a137{1},2,2,2,0s 2s 7s,consistent
+L11a138{0},1,0,1,0s 2s,consistent
+L11a138{1},1,1,1,0s 2s,consistent
+L11a139{0},0,0,1,1b 4s,consistent
+L11a139{1},1,1,1,2s 5s,consistent
+L11a13{0},1,0,1,0s 4s,consistent
+L11a13{1},1,0,1,0s 4s,consistent
+L11a140{0},0,0,0,10s,consistent
+L11a140{1},0,0,0,10s,consistent
+L11a141{0},0,0,1,2b 4s,consistent
+L11a141{1},1,1,1,0b 4s,consistent
+L11a142{0},1,0,1,0b 6s,consistent
+L11a142{1},1,0,1,0b 2s,consistent
+L11a143{0},1,1,1,0s 2b,consistent
+L11a143{1},0,0,1,1s 4s,consistent
+L11a144{0},0,0,1,3s 5s,consistent
+L11a144{1},1,0,1,0b 4s,consistent
+L11a145{0},1,1,1,0b 5s 7b,consistent
+L11a145{1},1,0,1,0b 4s,consistent
+L11a146{0},0,0,1,0b 10s,consistent
+L11a146{1},1,1,1,0b 6s,consistent
+L11a147{0},2,2,2,0s 1s 5b,consistent
+L11a147{1},1,1,2,0b 4s 6s,consistent
+L11a148{0},0,0,1,4s 10b,consistent
+L11a148{1},0,0,1,6s 10s,consistent
+L11a149{0},1,1,1,0b 10s,consistent
+L11a149{1},0,0,1,0b 7s,consistent
+L11a14{0},1,1,2,0b 6s 10s,consistent
+L11a14{1},1,1,2,0s 6s 10b,consistent
+L11a150{0},0,0,1,0s 5s,consistent
+L11a150{1},0,0,1,0s 5s,consistent
+L11a151{0},1,1,1,0b 3s,consistent
+L11a151{1},0,0,1,1s 4s,consistent
+L11a152{0},2,2,2,0b 3s 7s,consistent
+L11a152{1},0,0,1,3b 6s,consistent
+L11a153{0},0,0,1,0b 7s 8b,consistent
+L11a153{1},3,3,3,0s 1b 2s 7s,consistent
+L11a154{0},0,0,1,3s 4b,consistent
+L11a154{1},2,2,2,0s 1b 6s,consistent
+L11a155{0},0,0,1,1s 2b,consistent
+L11a155{1},0,0,1,0b 1s,consistent
+L11a156{0},1,1,1,1b 2s,consistent
+L11a156{1},1,0,2,0s 1b 4s,consistent
+L11a157{0},0,0,1,1s 4s,consistent
+L11a157{1},0,0,1,0b 1s,consistent
+L11a158{0},0,0,1,0s 7s,consistent
+L11a158{1},1,1,1,0s 7s,consistent
+L11a159{0},1,0,1,0s 7s,consistent
+L11a159{1},0,0,1,0b 1s,consistent
+L11a15{0},1,0,2,1s 3s,consistent
+L11a15{1},1,0,2,1s 3s,consistent
+L11a160{0},0,0,1,0s 7s,consistent
+L11a160{1},0,0,1,0s 7s,consistent
+L11a161{0},0,0,1,0b 4s,consistent
+L11a161{1},1,1,1,0s 7s,consistent
+L11a162{0},2,2,2,0s 1b 4s,consistent
+L11a162{1},1,1,1,5s 6b,consistent
+L11a163{0},3,3,3,0s 1s 3s 6s,consistent
+L11a163{1},0,0,1,0b 5s,consistent
+L11a164{0},0,0,1,3s 5b 10b,consistent
+L11a164{1},2,2,2,0b 4s 5s,consistent
+L11a165{0},1,1,2,3s 4s 10b,consistent
+L11a165{1},1,1,1,0b 5s,consistent
+L11a166{0},1,1,2,0s 4s 5b,consistent
+L11a166{1},0,0,1,0b 4s,consistent
+L11a167{0},0,0,1,1s 4b,consistent
+L11a167{1},1,1,1,3s 10s,consistent
+L11a168{0},1,1,1,0s 3b 5b,consistent
+L11a168{1},1,0,1,2b 9s,consistent
+L11a169{0},0,0,1,0b 3s,consistent
+L11a169{1},1,0,1,2s 3b,consistent
+L11a16{0},2,2,2,3s 4s 10b,consistent
+L11a16{1},2,2,2,0s 2b 3s,consistent
+L11a170{0},0,0,1,1s 2s,consistent
+L11a170{1},1,1,1,1s 2s,consistent
+L11a171{0},1,1,1,0s 7s,consistent
+L11a171{1},0,0,1,0s 7s,consistent
+L11a172{0},1,1,1,5s 6s,consistent
+L11a172{1},0,0,1,0b 7s,consistent
+L11a173{0},0,0,0,5s,consistent
+L11a173{1},0,0,0,5s,consistent
+L11a174{0},0,0,1,5s 6s,consistent
+L11a174{1},0,0,1,0b 5s,consistent
+L11a175{0},1,1,2,0s 1s 5b,consistent
+L11a175{1},0,0,2,0s 1s 9b,consistent
+L11a176{0},0,0,1,0s 3b,consistent
+L11a176{1},0,0,1,1s 4s,consistent
+L11a177{0},0,0,1,1s 2s,consistent
+L11a177{1},1,1,1,1s 2s,consistent
+L11a178{0},1,0,1,0b 5s,consistent
+L11a178{1},0,0,1,0s 9b,consistent
+L11a179{0},1,1,1,3s 7s,consistent
+L11a179{1},0,0,1,0s 4b,consistent
+L11a17{0},1,1,2,0b 3s 10s,consistent
+L11a17{1},1,1,2,0s 2b 5s,consistent
+L11a180{0},0,0,1,1s 5s,consistent
+L11a180{1},0,0,1,0b 7s,consistent
+L11a181{0},1,0,1,0b 1s,consistent
+L11a181{1},0,0,2,0s 1s 2b,consistent
+L11a182{0},1,1,1,3s 4s,consistent
+L11a182{1},0,0,1,0b 2s,consistent
+L11a183{0},0,0,1,1s 9b,consistent
+L11a183{1},0,0,1,5b 10s,consistent
+L11a184{0},0,0,0,0s,consistent
+L11a184{1},0,0,0,0s,consistent
+L11a185{0},1,1,1,0b 5s,consistent
+L11a185{1},1,1,1,0b 1s,consistent
+L11a186{0},0,0,1,0b 2s,consistent
+L11a186{1},3,3,3,0s 1b 5s 6s,consistent
+L11a187{0},1,0,1,0b 1s,consistent
+L11a187{1},2,2,2,0s 1b 2b 3b,consistent
+L11a188{0},2,2,2,0b 1s 3s,consistent
+L11a188{1},1,1,1,2s 8b,consistent
+L11a189{0},1,1,1,0b 1s,consistent
+L11a189{1},0,0,1,1s 2b,consistent
+L11a18{0},1,0,1,6s,consistent
+L11a18{1},1,0,1,6s,consistent
+L11a190{0},0,0,2,0b 1s 2s,consistent
+L11a190{1},2,2,2,0s 1b 6s,consistent
+L11a191{0},1,1,2,0b 1s 6s,consistent
+L11a191{1},0,0,2,1s 2b 6s,consistent
+L11a192{0},"[0,1]",0,1,0b 2s,consistent
+L11a192{1},0,0,2,0s 1s 2s,consistent
+L11a193{0},2,2,2,1s 4s 9b,consistent
+L11a193{1},1,1,2,0s 1b 7s,consistent
+L11a194{0},1,1,1,2s 3s,consistent
+L11a194{1},0,0,1,2s 3s,consistent
+L11a195{0},0,0,1,0b 5s,consistent
+L11a195{1},1,1,1,4s 5s,consistent
+L11a196{0},0,0,1,2s 7s,consistent
+L11a196{1},0,0,1,2s 7s,consistent
+L11a197{0},1,1,1,1s 9b,consistent
+L11a197{1},0,0,1,2s 9b,consistent
+L11a198{0},0,0,1,2s 5b,consistent
+L11a198{1},1,0,1,4s 9s,consistent
+L11a199{0},2,2,2,0s 1b 4s,consistent
+L11a199{1},0,0,1,0b 5s,consistent
+L11a19{0},1,1,1,1s 10b,consistent
+L11a19{1},1,1,1,0s 9b,consistent
+L11a1{0},0,0,1,3s 4b,consistent
+L11a1{1},0,0,1,0b 3s,consistent
+L11a200{0},0,0,1,3b 4s,consistent
+L11a200{1},2,2,2,0b 5s 6s,consistent
+L11a201{0},1,1,2,0s 1s 2b,consistent
+L11a201{1},1,1,1,0b 3b 5b,consistent
+L11a202{0},3,3,3,0s 1s 2b 4s,consistent
+L11a202{1},2,2,3,0s 4s 5s 6b,consistent
+L11a203{0},2,2,2,0s 1s 2b,consistent
+L11a203{1},1,1,1,4b 5s 6b,consistent
+L11a204{0},1,1,2,3b 4s 5s,consistent
+L11a204{1},1,1,1,0b 6s,consistent
+L11a205{0},2,2,3,0s 1s 2b 4s,consistent
+L11a205{1},1,1,2,0b 5s 7s,consistent
+L11a206{0},1,1,2,0s 1s 5s,consistent
+L11a206{1},0,0,1,0b 5s,consistent
+L11a207{0},0,0,0,5s,consistent
+L11a207{1},0,0,0,5s,consistent
+L11a208{0},1,1,1,0b 1s,consistent
+L11a208{1},2,2,2,1s 3s 5s,consistent
+L11a209{0},0,0,1,1s 5s,consistent
+L11a209{1},1,1,1,1s 5s,consistent
+L11a20{0},1,0,1,6s,consistent
+L11a20{1},1,0,1,6s,consistent
+L11a210{0},0,0,1,0b 1s,consistent
+L11a210{1},1,1,1,1s 4b,consistent
+L11a211{0},1,1,1,0b 10s,consistent
+L11a211{1},1,1,1,0b 3s,consistent
+L11a212{0},2,2,2,0s 1s 6s,consistent
+L11a212{1},0,0,1,0b 5s,consistent
+L11a213{0},1,1,2,0b 2s 3s,consistent
+L11a213{1},2,2,2,0b 1s 2s,consistent
+L11a214{0},0,0,1,0b 1s,consistent
+L11a214{1},2,2,2,0s 1b 7s,consistent
+L11a215{0},2,2,2,1b 2s 7s,consistent
+L11a215{1},1,1,1,0b 2s 3b,consistent
+L11a216{0},2,2,2,0b 3s 7s,consistent
+L11a216{1},0,0,1,0b 1s,consistent
+L11a217{0},1,0,1,2b 4s,consistent
+L11a217{1},0,0,1,0b 10s,consistent
+L11a218{0},2,2,2,1s 2s 9b,consistent
+L11a218{1},1,1,2,0s 5s 8b,consistent
+L11a219{0},1,1,1,2s 7s,consistent
+L11a219{1},0,0,1,0b 7s,consistent
+L11a21{0},2,2,2,1b 2s 4s,consistent
+L11a21{1},2,2,2,0b 2s 4s,consistent
+L11a220{0},1,0,1,0b 3s,consistent
+L11a220{1},0,0,1,0s 6s,consistent
+L11a221{0},0,0,0,1s,consistent
+L11a221{1},0,0,0,1s,consistent
+L11a222{0},1,1,2,0s 1s 5s,consistent
+L11a222{1},0,0,2,0s 1s 5s,consistent
+L11a223{0},0,0,1,2b 4s,consistent
+L11a223{1},1,0,1,1s 9b,consistent
+L11a224{0},1,1,1,1b 2s 3b,consistent
+L11a224{1},2,2,2,0b 2s 6s,consistent
+L11a225{0},1,0,1,0s 1b,consistent
+L11a225{1},1,1,1,0s 4b,consistent
+L11a226{0},2,2,2,0b 1b 3b 8s,consistent
+L11a226{1},0,0,1,0b 6s,consistent
+L11a227{0},1,1,1,0s 2b,consistent
+L11a227{1},1,1,2,0b 1s 3s,consistent
+L11a228{0},0,0,1,6b 9s,consistent
+L11a228{1},1,1,2,0b 1s 2s,consistent
+L11a229{0},0,0,2,0b 1s 9s,consistent
+L11a229{1},2,2,2,0b 6s 7s,consistent
+L11a22{0},1,1,2,2s 3s,consistent
+L11a22{1},1,1,2,2s 3s,consistent
+L11a230{0},1,1,1,0b 1s 2b,consistent
+L11a230{1},1,1,2,0b 1s 2s,consistent
+L11a231{0},1,1,1,0b 4s,consistent
+L11a231{1},1,1,1,0s 8b,consistent
+L11a232{0},0,0,1,1s 2b,consistent
+L11a232{1},0,0,1,0b 1s,consistent
+L11a233{0},1,1,1,1b 7s,consistent
+L11a233{1},0,0,1,0b 10s,consistent
+L11a234{0},1,1,1,1s 10b,consistent
+L11a234{1},0,0,1,6s 10s,consistent
+L11a235{0},2,2,2,0b 1b 2s 3b,consistent
+L11a235{1},1,0,1,0s 8b,consistent
+L11a236{0},1,1,1,0b 1b 3b,consistent
+L11a236{1},1,1,2,0s 1b 3s,consistent
+L11a237{0},0,0,1,1s 4s,consistent
+L11a237{1},1,0,1,1s 4s,consistent
+L11a238{0},1,1,1,4s 6s,consistent
+L11a238{1},0,0,1,1b 7s,consistent
+L11a239{0},0,0,1,0b 7s,consistent
+L11a239{1},2,2,2,0b 1s 2s,consistent
+L11a23{0},2,2,2,0b 3s 5s,consistent
+L11a23{1},0,0,1,0b 2s 3b,consistent
+L11a240{0},1,0,1,0b 3s,consistent
+L11a240{1},3,3,3,0s 1s 4s 5s,consistent
+L11a241{0},1,0,1,0b 2s,consistent
+L11a241{1},2,2,2,0s 1s 4s,consistent
+L11a242{0},1,1,2,0s 1s 5s,consistent
+L11a242{1},1,0,2,0s 1s 5s,consistent
+L11a243{0},0,0,1,0b 1s,consistent
+L11a243{1},1,1,1,1s 8b,consistent
+L11a244{0},1,0,1,0b 3s,consistent
+L11a244{1},2,2,2,0s 2b 3b 4b,consistent
+L11a245{0},1,1,1,0b 4s,consistent
+L11a245{1},1,1,1,2s 3b 4b,consistent
+L11a246{0},1,0,1,1b 3s,consistent
+L11a246{1},1,1,1,0b 5s,consistent
+L11a247{0},0,0,1,4s,consistent
+L11a247{1},0,0,1,4s,consistent
+L11a248{0},0,0,1,1b 6s,consistent
+L11a248{1},0,0,1,1s 7s,consistent
+L11a249{0},0,0,1,0s 10s,consistent
+L11a249{1},0,0,1,0s 6b,consistent
+L11a24{0},1,1,2,0s 1s 4s,consistent
+L11a24{1},1,0,1,0b 2b 4s,consistent
+L11a250{0},1,1,1,5s 7s,consistent
+L11a250{1},1,0,1,0b 3s,consistent
+L11a251{0},0,0,1,9s,consistent
+L11a251{1},0,0,1,9s,consistent
+L11a252{0},1,1,1,0s 3s,consistent
+L11a252{1},1,0,1,0b 2s,consistent
+L11a253{0},1,1,1,0s 6s,consistent
+L11a253{1},1,0,1,0s 6s,consistent
+L11a254{0},2,2,2,0s 7s 8s,consistent
+L11a254{1},1,0,1,0b 6s,consistent
+L11a255{0},0,0,1,5s 7s,consistent
+L11a255{1},0,0,1,5s 7s,consistent
+L11a256{0},1,0,1,1s 5s,consistent
+L11a256{1},1,1,1,1s 5s,consistent
+L11a257{0},1,1,1,0s 5s,consistent
+L11a257{1},0,0,1,0s 5s,consistent
+L11a258{0},1,1,1,5s 6b,consistent
+L11a258{1},2,2,2,0s 1b 7s,consistent
+L11a259{0},2,2,2,0b 1s 2s,consistent
+L11a259{1},0,0,2,1s 2s 3b,consistent
+L11a25{0},1,1,2,0b 3s 6s,consistent
+L11a25{1},3,3,3,0s 1s 3s 4s,consistent
+L11a260{0},1,1,2,0b 1s 3s,consistent
+L11a260{1},1,0,2,0s 1b 3s,consistent
+L11a261{0},1,0,1,6s,consistent
+L11a261{1},1,0,1,6s,consistent
+L11a262{0},0,0,1,0s 2s,consistent
+L11a262{1},0,0,1,0s 2s,consistent
+L11a263{0},2,2,2,1s 2s 4s,consistent
+L11a263{1},0,0,2,0s 1b 4s,consistent
+L11a264{0},1,1,1,1s 7s,consistent
+L11a264{1},1,0,1,1s 7s,consistent
+L11a265{0},1,1,1,1s 3s,consistent
+L11a265{1},1,0,1,1s 3s,consistent
+L11a266{0},1,1,1,1s 7s,consistent
+L11a266{1},0,0,1,1s 7s,consistent
+L11a267{0},0,0,2,0s 1b 4s,consistent
+L11a267{1},2,2,2,0s 4s 8s,consistent
+L11a268{0},0,0,1,0b 7s,consistent
+L11a268{1},1,1,1,0b 4s,consistent
+L11a269{0},1,1,1,4s 6b,consistent
+L11a269{1},2,2,2,0b 3s 8s,consistent
+L11a26{0},0,0,2,0s 1s 4s,consistent
+L11a26{1},2,2,2,0s 1s 4s,consistent
+L11a270{0},2,2,2,0s 1b 4s,consistent
+L11a270{1},1,0,1,5s 9b,consistent
+L11a271{0},1,1,2,0s 1b 5s,consistent
+L11a271{1},0,0,1,3b 4s,consistent
+L11a272{0},1,0,1,3s 6s,consistent
+L11a272{1},1,0,1,3s 6s,consistent
+L11a273{0},3,3,3,0s 1s 2b 7s,consistent
+L11a273{1},1,0,1,0b 4s,consistent
+L11a274{0},0,0,1,4s 5b,consistent
+L11a274{1},1,1,1,0b 4s,consistent
+L11a275{0},1,1,2,0s 4s 6s,consistent
+L11a275{1},0,0,1,0b 5s,consistent
+L11a276{0},2,2,2,0s 4s 10b,consistent
+L11a276{1},1,1,1,0b 6s,consistent
+L11a277{0},3,3,3,0s 1s 2s 3b,consistent
+L11a277{1},1,1,2,0b 6s 7s,consistent
+L11a278{0},2,2,3,0s 1s 2s 7s,consistent
+L11a278{1},0,0,1,0b 7s,consistent
+L11a279{0},1,1,2,4s 9s,consistent
+L11a279{1},1,1,1,6s 7b,consistent
+L11a27{0},1,1,2,0s 1s 2s,consistent
+L11a27{1},1,0,1,0s 9b,consistent
+L11a280{0},1,0,1,0s 5s,consistent
+L11a280{1},1,0,1,0s 5s,consistent
+L11a281{0},0,0,1,4s 5b,consistent
+L11a281{1},1,1,1,4s 6s,consistent
+L11a282{0},0,0,1,0b 5s,consistent
+L11a282{1},1,1,1,4b 5s,consistent
+L11a283{0},1,0,2,0s 1s 5b,consistent
+L11a283{1},2,2,2,1s 5s 6s,consistent
+L11a284{0},1,1,1,3s 8s,consistent
+L11a284{1},0,0,1,3s 8s,consistent
+L11a285{0},1,0,1,0b 3s,consistent
+L11a285{1},1,0,1,0s 4s,consistent
+L11a286{0},1,1,2,0s 1b 6s,consistent
+L11a286{1},1,1,2,0b 3s 7s,consistent
+L11a287{0},1,1,1,1s 5s,consistent
+L11a287{1},0,0,1,1s 5s,consistent
+L11a288{0},0,0,1,1b 3s,consistent
+L11a288{1},1,1,1,7s 8s,consistent
+L11a289{0},1,1,1,1b 4s,consistent
+L11a289{1},1,1,1,4s 5b,consistent
+L11a28{0},1,0,1,1b 2s,consistent
+L11a28{1},1,0,1,0b 2s,consistent
+L11a290{0},1,0,1,0b 1s,consistent
+L11a290{1},1,1,1,0b 9s,consistent
+L11a291{0},0,0,1,1s 6s,consistent
+L11a291{1},0,0,1,1s 6s,consistent
+L11a292{0},1,0,1,0s 10s,consistent
+L11a292{1},1,0,1,0s 10s,consistent
+L11a293{0},1,1,2,0s 1s 4b,consistent
+L11a293{1},1,1,2,0b 4s 5s,consistent
+L11a294{0},1,1,1,0b 1s,consistent
+L11a294{1},2,2,2,0s 1b 7s,consistent
+L11a295{0},1,0,1,0b 2s,consistent
+L11a295{1},3,3,3,0s 1b 4s 7s,consistent
+L11a296{0},0,0,1,0b 1s,consistent
+L11a296{1},0,0,1,1s 2b,consistent
+L11a297{0},1,1,1,0b 5s,consistent
+L11a297{1},0,0,2,0b 1s 4s,consistent
+L11a298{0},1,0,1,1s 8s,consistent
+L11a298{1},1,0,1,1s 8s,consistent
+L11a299{0},2,2,2,1s 3s 8b,consistent
+L11a299{1},1,0,1,2s 3b,consistent
+L11a29{0},1,1,2,1b 2s 7s,consistent
+L11a29{1},1,1,2,0b 2s 7s,consistent
+L11a2{0},1,0,1,4b 5s,consistent
+L11a2{1},1,0,1,0b 5s,consistent
+L11a300{0},1,1,1,1s 6s,consistent
+L11a300{1},1,0,1,0b 5s,consistent
+L11a301{0},1,1,2,5s 6s,consistent
+L11a301{1},1,1,2,5s 6s,consistent
+L11a302{0},0,0,2,5s 6s,consistent
+L11a302{1},0,0,1,0b 3b 4b,consistent
+L11a303{0},1,0,1,3b 9s,consistent
+L11a303{1},1,1,1,0b 7s,consistent
+L11a304{0},2,2,2,0s 1s 2b,consistent
+L11a304{1},1,1,1,0b 5s,consistent
+L11a305{0},1,1,1,4s 6s,consistent
+L11a305{1},1,0,1,0b 4s,consistent
+L11a306{0},2,2,2,0s 1b 4b 6b,consistent
+L11a306{1},1,1,1,3b 4s 9b,consistent
+L11a307{0},1,1,1,3s 4b,consistent
+L11a307{1},2,2,2,0b 4s 7s,consistent
+L11a308{0},2,2,2,0s 1b 3s,consistent
+L11a308{1},1,0,1,0b 9s 10b,consistent
+L11a309{0},0,0,1,0b 2s,consistent
+L11a309{1},0,0,1,2s 6b,consistent
+L11a30{0},0,0,1,0b 3s,consistent
+L11a30{1},1,1,1,0s 9b,consistent
+L11a310{0},1,1,1,2s 5b,consistent
+L11a310{1},0,0,1,5s 6s,consistent
+L11a311{0},1,0,1,0b 4s,consistent
+L11a311{1},1,1,2,0s 1b 4s,consistent
+L11a312{0},1,1,2,0s 4s 6s,consistent
+L11a312{1},1,1,1,4s 5b,consistent
+L11a313{0},0,0,1,0s 4s,consistent
+L11a313{1},0,0,1,0s 4s,consistent
+L11a314{0},1,1,1,4s 5s,consistent
+L11a314{1},1,0,1,0s 5b,consistent
+L11a315{0},3,3,3,0s 1b 3s 5s,consistent
+L11a315{1},0,0,2,0s 1s 5b,consistent
+L11a316{0},2,2,2,0s 1s 3b,consistent
+L11a316{1},0,0,1,0b 9s,consistent
+L11a317{0},1,0,1,0b 7s,consistent
+L11a317{1},1,0,1,0s 7b,consistent
+L11a318{0},2,2,3,0s 1s 2b 4s,consistent
+L11a318{1},2,2,3,0b 4s 5s 6s,consistent
+L11a319{0},1,1,2,0s 1s 5b,consistent
+L11a319{1},1,1,2,0b 5s 6s,consistent
+L11a31{0},1,1,2,0b 3s 4s,consistent
+L11a31{1},3,3,3,0s 1s 4s 5s,consistent
+L11a320{0},1,1,1,0s 9s,consistent
+L11a320{1},1,0,1,0s 9s,consistent
+L11a321{0},0,0,1,1s,consistent
+L11a321{1},0,0,1,1s,consistent
+L11a322{0},1,0,1,0s 2s,consistent
+L11a322{1},1,0,1,0s 2s,consistent
+L11a323{0},1,0,1,0s 2b,consistent
+L11a323{1},1,0,1,0b 3s,consistent
+L11a324{0},1,1,2,0s 1s 3s,consistent
+L11a324{1},1,0,1,0b 8s,consistent
+L11a325{0},2,2,2,0s 1s 8s,consistent
+L11a325{1},1,0,2,0s 1s 8s,consistent
+L11a326{0},0,0,1,0s 7s,consistent
+L11a326{1},0,0,1,0s 7s,consistent
+L11a327{0},1,0,2,0s 1s 3s,consistent
+L11a327{1},1,1,2,0s 1s 3s,consistent
+L11a328{0},0,0,1,0s 7s,consistent
+L11a328{1},0,0,1,0s 7s,consistent
+L11a329{0},0,0,1,3b 5s,consistent
+L11a329{1},1,1,1,0b 9s,consistent
+L11a32{0},1,0,1,0b 4s,consistent
+L11a32{1},2,2,2,0s 1s 2b 4b,consistent
+L11a330{0},1,1,2,0s 1s 7s,consistent
+L11a330{1},1,1,1,0s 2b,consistent
+L11a331{0},2,2,2,3s 7s 9b,consistent
+L11a331{1},1,1,1,0b 3b 4b,consistent
+L11a332{0},3,3,3,0s 1s 3s 6s,consistent
+L11a332{1},1,0,1,0b 5s,consistent
+L11a333{0},1,0,1,0b 8s,consistent
+L11a333{1},1,1,1,0b 10s,consistent
+L11a334{0},1,0,1,0b 9s,consistent
+L11a334{1},1,1,2,0s 1s 2b,consistent
+L11a335{0},1,1,1,2s 9b,consistent
+L11a335{1},2,2,2,0b 1s 2b 6b,consistent
+L11a336{0},2,2,2,0s 2b 5s,consistent
+L11a336{1},1,1,1,8s 9b,consistent
+L11a337{0},2,2,2,0b 2s 6s,consistent
+L11a337{1},1,1,1,0s 8b,consistent
+L11a338{0},1,1,1,0s 10s,consistent
+L11a338{1},1,0,1,0s 10s,consistent
+L11a339{0},1,1,2,0s 1s 4s,consistent
+L11a339{1},1,1,2,0s 1s 2b,consistent
+L11a33{0},3,3,3,0b 2s 3s 5s,consistent
+L11a33{1},1,1,2,0b 2s 3s 4b,consistent
+L11a340{0},1,0,1,1s 2b 8b,consistent
+L11a340{1},1,0,1,0s 7b,consistent
+L11a341{0},1,0,1,0b 6s,consistent
+L11a341{1},1,0,1,0b 3s,consistent
+L11a342{0},1,1,2,0b 2s 5s,consistent
+L11a342{1},1,0,1,0b 3s,consistent
+L11a343{0},1,1,1,0b 3s,consistent
+L11a343{1},1,1,1,1b 3s,consistent
+L11a344{0},1,0,1,0b 3s,consistent
+L11a344{1},1,1,2,0s 1b 8s 9b,consistent
+L11a345{0},1,0,1,0b 3s,consistent
+L11a345{1},2,2,2,0b 1s 2s,consistent
+L11a346{0},1,1,2,0b 1s 8s,consistent
+L11a346{1},1,1,2,0s 2s 10b,consistent
+L11a347{0},2,2,3,0s 1s 2s 5s,consistent
+L11a347{1},2,2,3,0s 1s 2s 5s,consistent
+L11a348{0},0,0,1,2s 4s,consistent
+L11a348{1},1,1,1,2s 4s,consistent
+L11a349{0},1,0,1,0s 7s,consistent
+L11a349{1},1,0,1,0s 7s,consistent
+L11a34{0},2,2,2,0b 2s 3s,consistent
+L11a34{1},1,0,2,0b 1b 3s 4b,consistent
+L11a350{0},1,0,1,0b 3s,consistent
+L11a350{1},2,2,2,0b 1s 2s,consistent
+L11a351{0},1,0,1,0b 5s,consistent
+L11a351{1},1,0,1,1b 2s,consistent
+L11a352{0},1,1,1,0s 8s,consistent
+L11a352{1},1,0,1,0s 8s,consistent
+L11a353{0},1,0,1,0s 2s,consistent
+L11a353{1},1,0,1,0s 2s,consistent
+L11a354{0},1,1,1,0s 1b 3b,consistent
+L11a354{1},1,1,1,3b 4s 5b,consistent
+L11a355{0},2,2,2,0b 1s 5s,consistent
+L11a355{1},0,0,2,0s 1b 4s,consistent
+L11a356{0},0,0,1,0s 5s,consistent
+L11a356{1},0,0,1,0s 5s,consistent
+L11a357{0},1,1,1,0b 4s,consistent
+L11a357{1},1,1,2,0s 1s 2s,consistent
+L11a358{0},1,1,2,0s 2s 8s,consistent
+L11a358{1},0,0,1,0b 1s,consistent
+L11a359{0},0,0,0,8s,consistent
+L11a359{1},0,0,0,8s,consistent
+L11a35{0},0,0,2,0s 1s 5s,consistent
+L11a35{1},2,2,2,0s 1s 5s,consistent
+L11a360{0},3,3,3,1s 2s 3s 4s,consistent
+L11a360{1},0,0,1,0s 1b,consistent
+L11a361{0},2,2,2,1b 2s 7s,consistent
+L11a361{1},0,0,2,0b 1s 3s,consistent
+L11a362{0},2,2,2,1s 5s 6s,consistent
+L11a362{1},1,0,1,0b 1s,consistent
+L11a363{0},1,1,1,1s 5b,consistent
+L11a363{1},1,1,1,4s 10b,consistent
+L11a364{0},1,1,1,4s 5s,consistent
+L11a364{1},0,0,1,0b 3s,consistent
+L11a365{0},0,0,0,4s,consistent
+L11a365{1},0,0,0,4s,consistent
+L11a366{0},0,0,1,1s 5s,consistent
+L11a366{1},1,1,1,1s 5s,consistent
+L11a367{0},2,2,2,0s 1s 5s,consistent
+L11a367{1},"[0,1]",0,1,0b 5s,consistent
+L11a368{0},1,1,1,0b 4s,consistent
+L11a368{1},1,1,2,0s 4s 8s,consistent
+L11a369{0},1,1,1,1s 4s,consistent
+L11a369{1},0,0,1,1s 4s,consistent
+L11a36{0},2,2,2,0b 3s 5s,consistent
+L11a36{1},0,0,2,0b 2s 3s 4b,consistent
+L11a370{0},1,0,1,0b 2s,consistent
+L11a370{1},2,2,2,0s 3s 7s,consistent
+L11a371{0},1,1,1,1b 2s,consistent
+L11a371{1},1,1,2,1s 3s 6s,consistent
+L11a372{0},2,2,3,0s 1s 2s 3b,consistent
+L11a372{1},1,1,2,0b 6s 7s,consistent
+L11a373{0},1,0,1,0b 1s,consistent
+L11a373{1},1,0,1,0b 8s,consistent
+L11a374{0},2,2,2,0s 1s 2s,consistent
+L11a374{1},0,0,1,0b 5s,consistent
+L11a375{0},0,0,1,3s 5s,consistent
+L11a375{1},1,0,1,3s 5s,consistent
+L11a376{0},1,1,1,0s 1b 2b,consistent
+L11a376{1},1,1,2,0s 1s 2s,consistent
+L11a377{0},1,1,1,4s 6s,consistent
+L11a377{1},0,0,1,0s 1b,consistent
+L11a378{0},1,0,2,0s 1s 4b,consistent
+L11a378{1},1,1,2,0s 4s 5s,consistent
+L11a379{0},1,1,1,3s 7s,consistent
+L11a379{1},0,0,1,3s 7s,consistent
+L11a37{0},1,1,1,0b 3s,consistent
+L11a37{1},1,0,2,0s 1s 3s,consistent
+L11a380{0},1,1,1,5b 10s,consistent
+L11a380{1},1,0,1,7s 8b,consistent
+L11a381{0},0,0,1,1s 4s,consistent
+L11a381{1},0,0,1,0s 3b,consistent
+L11a382{0},0,0,0,3s,consistent
+L11a382{1},0,0,0,3s,consistent
+L11a383{0},0,0,1,4s 5s,consistent
+L11a383{1},1,0,1,4s 5s,consistent
+L11a384{0},1,1,2,0s 1b 3s,consistent
+L11a384{1},1,1,1,1b 10s,consistent
+"L11a385{0,0}",0,0,1,0b 2s 7b,consistent
+"L11a385{0,1}",0,0,1,0b 1b 2s,consistent
+"L11a385{1,0}",0,0,1,0b 1b 2s,consistent
+"L11a385{1,1}",2,2,2,0s 1s 4s 7s,consistent
+"L11a386{0,0}",1,0,1,0b 1b 5s,consistent
+"L11a386{0,1}",1,1,2,0s 1s 2s 6s,consistent
+"L11a386{1,0}",1,1,2,0s 1s 2s 6s,consistent
+"L11a386{1,1}",1,1,2,0s 1s 2s 6s,consistent
+"L11a387{0,0}",2,2,2,0b 1b 4s 5s,consistent
+"L11a387{0,1}","[0,1]",0,1,0b 1b 4s 8b,consistent
+"L11a387{1,0}","[0,1]",0,1,0b 1b 4s 8b,consistent
+"L11a387{1,1}","[0,1]",0,1,0b 2b 4s 8b,consistent
+"L11a388{0,0}",1,1,1,0b 1b 4s,consistent
+"L11a388{0,1}",0,0,2,1s 4s 10b,consistent
+"L11a388{1,0}",0,0,2,0s 4s 9b,consistent
+"L11a388{1,1}",0,0,2,0s 4s 9b,consistent
+"L11a389{0,0}","[0,1]",0,1,0b 1b 5s,consistent
+"L11a389{0,1}","[0,1]",0,1,0b 5s 6b,consistent
+"L11a389{1,0}","[0,1]",0,1,1b 5s 6b,consistent
+"L11a389{1,1}",1,1,2,0s 1s 2s 6s,consistent
+L11a38{0},1,0,1,6s,consistent
+L11a38{1},1,0,1,6s,consistent
+"L11a390{0,0}",1,0,1,0b 1b 6s,consistent
+"L11a390{0,1}",0,0,1,1b 4s,consistent
+"L11a390{1,0}",0,0,1,0b 4s,consistent
+"L11a390{1,1}",0,0,1,0b 4s,consistent
+"L11a391{0,0}",2,2,2,0b 1b 4s 6s,consistent
+"L11a391{0,1}",0,0,1,0b 1b 5s,consistent
+"L11a391{1,0}",0,0,1,0b 1b 5s,consistent
+"L11a391{1,1}",0,0,1,0b 2b 5s,consistent
+"L11a392{0,0}",1,1,1,0b 1b 2b 4b,consistent
+"L11a392{0,1}","[0,1]",0,1,1b 4s,consistent
+"L11a392{1,0}","[0,1]",0,1,0b 4s,consistent
+"L11a392{1,1}","[0,1]",0,1,0b 4s,consistent
+"L11a393{0,0}",1,1,2,0b 2s 7s 8b,consistent
+"L11a393{0,1}",1,1,2,0b 1s 2s 10b,consistent
+"L11a393{1,0}",1,1,2,0s 1b 2s 9b,consistent
+"L11a393{1,1}",3,3,,,no surface found
+"L11a394{0,0}","[0,1]",0,1,0b 7s 8b,consistent
+"L11a394{0,1}","[0,1]",0,1,0b 1s 10b,consistent
+"L11a394{1,0}","[0,1]",0,1,0s 1b 9b,consistent
+"L11a394{1,1}",2,2,2,0s 1s 2s 7s,consistent
+"L11a395{0,0}",1,1,1,0b 1b 5s,consistent
+"L11a395{0,1}",0,0,2,1b 5s 6s,consistent
+"L11a395{1,0}",0,0,2,0b 5s 6s,consistent
+"L11a395{1,1}",0,0,2,0b 5s 6s,consistent
+"L11a396{0,0}",0,0,2,0s 1s 2s 6s,consistent
+"L11a396{0,1}",0,0,2,0s 1s 2s 6s,consistent
+"L11a396{1,0}",0,0,2,0s 1s 2s 6s,consistent
+"L11a396{1,1}",2,2,2,0s 1s 2s 6s,consistent
+"L11a397{0,0}","[0,1]",0,1,0s 1s 5s,consistent
+"L11a397{0,1}","[0,1]",0,1,0s 1s 5s,consistent
+"L11a397{1,0}","[0,1]",0,1,0s 1s 5s,consistent
+"L11a397{1,1}",1,1,1,0s 1s 5s,consistent
+"L11a398{0,0}",0,0,1,0s 1b 2s,consistent
+"L11a398{0,1}",0,0,1,0b 1s 7s,consistent
+"L11a398{1,0}",0,0,1,0b 5b 9s,consistent
+"L11a398{1,1}",0,0,1,0s 1b 2s,consistent
+"L11a399{0,0}",0,0,1,0b 1s 3b,consistent
+"L11a399{0,1}",0,0,1,0s 2s 7s,consistent
+"L11a399{1,0}",0,0,1,0s 2s 7s,consistent
+"L11a399{1,1}",0,0,1,0s 1b 3b,consistent
+L11a39{0},0,0,2,0s 1s 3s,consistent
+L11a39{1},0,0,2,0s 1s 3s,consistent
+L11a3{0},0,0,1,0b 3s,consistent
+L11a3{1},0,0,1,3s 4b,consistent
+"L11a400{0,0}",0,0,1,0s 1b 2s,consistent
+"L11a400{0,1}",1,1,1,2b 6s 7b,consistent
+"L11a400{1,0}",1,1,1,0b 6s 7b,consistent
+"L11a400{1,1}",0,0,1,0s 1b 2s,consistent
+"L11a401{0,0}",0,0,0,0b 5s,consistent
+"L11a401{0,1}",0,0,0,0b 5s,consistent
+"L11a401{1,0}",0,0,0,2b 5s,consistent
+"L11a401{1,1}",0,0,0,2b 5s,consistent
+"L11a402{0,0}",0,0,0,0b 4s,consistent
+"L11a402{0,1}",0,0,0,0b 4s,consistent
+"L11a402{1,0}",0,0,0,0b 8s,consistent
+"L11a402{1,1}",0,0,0,0b 8s,consistent
+"L11a403{0,0}",0,0,1,0b 4s 8s,consistent
+"L11a403{0,1}",0,0,1,0b 1b 2s,consistent
+"L11a403{1,0}",1,1,1,0b 2b 7s,consistent
+"L11a403{1,1}",0,0,1,0s 2s 9b,consistent
+"L11a404{0,0}",0,0,1,0b 1b 4s,consistent
+"L11a404{0,1}",1,1,1,1b 2s 3b,consistent
+"L11a404{1,0}",1,1,1,0b 2s 3b,consistent
+"L11a404{1,1}",0,0,1,0b 1b 2s,consistent
+"L11a405{0,0}",1,1,1,0b 1b 4s,consistent
+"L11a405{0,1}",0,0,1,7s 8b,consistent
+"L11a405{1,0}",0,0,1,7s 8b,consistent
+"L11a405{1,1}",0,0,1,0b 1b 2s,consistent
+"L11a406{0,0}",0,0,1,0b 1b 6s,consistent
+"L11a406{0,1}",0,0,1,0b 3s 4s,consistent
+"L11a406{1,0}",0,0,1,0s 6s 9b,consistent
+"L11a406{1,1}",0,0,1,0b 1b 4s,consistent
+"L11a407{0,0}",0,0,1,0b 2s 5s,consistent
+"L11a407{0,1}",0,0,1,0b 2s 5s,consistent
+"L11a407{1,0}",0,0,1,1b 2s 5s,consistent
+"L11a407{1,1}",2,2,2,0s 1s 3s 5s,consistent
+"L11a408{0,0}",0,0,0,0b 7s,consistent
+"L11a408{0,1}",0,0,0,0b 7s,consistent
+"L11a408{1,0}",0,0,0,1b 7s,consistent
+"L11a408{1,1}",1,1,1,0b 1b 3s,consistent
+"L11a409{0,0}",0,0,1,2s 4b,consistent
+"L11a409{0,1}",1,1,1,0b 1b 7s,consistent
+"L11a409{1,0}",0,0,1,0b 3s 6s,consistent
+"L11a409{1,1}",0,0,1,2s 4b,consistent
+L11a40{0},1,0,1,6s,consistent
+L11a40{1},1,0,1,6s,consistent
+"L11a410{0,0}",1,1,1,1s 3b 10b,consistent
+"L11a410{0,1}",0,0,2,0s 1s 2s 5s,consistent
+"L11a410{1,0}",2,2,2,0s 1s 2s 5s,consistent
+"L11a410{1,1}",1,1,1,0s 3b 9b,consistent
+"L11a411{0,0}",0,0,1,1b 3s 4b,consistent
+"L11a411{0,1}",0,0,1,0b 1b 6s,consistent
+"L11a411{1,0}",1,1,1,0s 6s 9b,consistent
+"L11a411{1,1}",0,0,1,0b 3s 4b,consistent
+"L11a412{0,0}",1,0,1,0b 1b 5s,consistent
+"L11a412{0,1}",0,0,1,0b 2s 4s,consistent
+"L11a412{1,0}",0,0,1,0b 2s 6b,consistent
+"L11a412{1,1}",1,0,1,0b 1b 4s,consistent
+"L11a413{0,0}",2,2,2,0b 1b 2s 5s,consistent
+"L11a413{0,1}",0,0,1,3s 5b,consistent
+"L11a413{1,0}",0,0,1,3s 5b,consistent
+"L11a413{1,1}",0,0,1,0b 2s 4s,consistent
+"L11a414{0,0}",1,1,2,0b 2s 3s 5s,consistent
+"L11a414{0,1}",0,0,1,1s 5b 10b,consistent
+"L11a414{1,0}",0,0,1,0s 5b 9b,consistent
+"L11a414{1,1}",3,3,,,no surface found
+"L11a415{0,0}",0,0,1,0b 2b 3s,consistent
+"L11a415{0,1}",0,0,1,0b 1b 3s,consistent
+"L11a415{1,0}",0,0,1,0b 1b 3s,consistent
+"L11a415{1,1}",2,2,2,0s 1s 2b 4s,consistent
+"L11a416{0,0}",0,0,0,0b 3s,consistent
+"L11a416{0,1}",0,0,0,0b 3s,consistent
+"L11a416{1,0}",0,0,0,1b 3s,consistent
+"L11a416{1,1}",0,0,1,0s 1s 4s,consistent
+"L11a417{0,0}",0,0,2,0s 1s 4s 5s,consistent
+"L11a417{0,1}",0,0,1,0s 1s 4b,consistent
+"L11a417{1,0}",0,0,1,0s 1s 4b,consistent
+"L11a417{1,1}",2,2,2,0s 1s 4s 5s,consistent
+"L11a418{0,0}",0,0,1,0s 1s 2b,consistent
+"L11a418{0,1}",0,0,1,0b 3s 4s,consistent
+"L11a418{1,0}",0,0,1,1b 3s 4s,consistent
+"L11a418{1,1}",1,1,1,0s 1s 2b,consistent
+"L11a419{0,0}",0,0,1,5s 6b,consistent
+"L11a419{0,1}",0,0,1,0s 1s 4s,consistent
+"L11a419{1,0}",1,1,1,0s 1s 4s,consistent
+"L11a419{1,1}",0,0,1,5s 6b,consistent
+L11a41{0},1,0,1,0b 3s,consistent
+L11a41{1},1,0,1,1b 3s,consistent
+"L11a420{0,0}",0,0,1,0b 1s 10b,consistent
+"L11a420{0,1}",1,1,1,0b 1b 3s,consistent
+"L11a420{1,0}",0,0,1,0b 1b 2s,consistent
+"L11a420{1,1}",0,0,1,0s 1b 9b,consistent
+"L11a421{0,0}",1,1,1,0b 1b 2b 3b,consistent
+"L11a421{0,1}",0,0,1,1b 2s 6s,consistent
+"L11a421{1,0}",0,0,1,0b 2s 6s,consistent
+"L11a421{1,1}",0,0,1,0b 1b 6s,consistent
+"L11a422{0,0}",1,1,1,0b 1b 7s,consistent
+"L11a422{0,1}",0,0,1,0b 2s 4s,consistent
+"L11a422{1,0}",0,0,1,0b 3s 5s,consistent
+"L11a422{1,1}",0,0,1,0b 3s 4b,consistent
+"L11a423{0,0}",0,0,1,0b 2b 7s,consistent
+"L11a423{0,1}",0,0,1,6s 7b,consistent
+"L11a423{1,0}",0,0,1,6s 7b,consistent
+"L11a423{1,1}",2,2,2,0s 1s 2b 4s,consistent
+"L11a424{0,0}",0,0,1,0b 1b 4s,consistent
+"L11a424{0,1}",1,1,2,0s 1s 2s 3s,consistent
+"L11a424{1,0}",1,1,2,0s 1s 2s 3s,consistent
+"L11a424{1,1}",0,0,1,0b 2b 8s,consistent
+"L11a425{0,0}",0,0,1,0b 1s 10b,consistent
+"L11a425{0,1}",0,0,1,0b 3s 8s,consistent
+"L11a425{1,0}",1,1,2,0s 1s 2s 3s,consistent
+"L11a425{1,1}",0,0,1,0s 1b 9b,consistent
+"L11a426{0,0}",0,0,1,0s 1s 2b,consistent
+"L11a426{0,1}",1,1,1,0s 1s 4s,consistent
+"L11a426{1,0}",0,0,1,0s 1s 4s,consistent
+"L11a426{1,1}",0,0,1,0s 1s 2b,consistent
+"L11a427{0,0}",0,0,1,0b 2b 10s,consistent
+"L11a427{0,1}",0,0,1,0s 3s 9b,consistent
+"L11a427{1,0}",1,1,1,0b 1b 3s,consistent
+"L11a427{1,1}",0,0,1,0s 2b 10b,consistent
+"L11a428{0,0}",0,0,1,0s 1s 2b,consistent
+"L11a428{0,1}",0,0,1,0b 3s 4b,consistent
+"L11a428{1,0}",2,2,2,0b 1b 3s 6s,consistent
+"L11a428{1,1}",0,0,1,0s 1s 2b,consistent
+"L11a429{0,0}",0,0,1,0b 4b 10s,consistent
+"L11a429{0,1}",1,1,1,0s 1s 4b,consistent
+"L11a429{1,0}",0,0,1,0s 1s 4b,consistent
+"L11a429{1,1}",0,0,1,0b 3s 7s,consistent
+L11a42{0},1,0,1,0b 7s,consistent
+L11a42{1},1,0,1,1b 7s,consistent
+"L11a430{0,0}",0,0,1,4s 8s,consistent
+"L11a430{0,1}",0,0,1,4s 8s,consistent
+"L11a430{1,0}",0,0,1,4s 8s,consistent
+"L11a430{1,1}",0,0,1,4s 8s,consistent
+"L11a431{0,0}",0,0,1,1b 2s 3b,consistent
+"L11a431{0,1}",0,0,1,0s 6s 9b,consistent
+"L11a431{1,0}",0,0,1,0b 6s 9s,consistent
+"L11a431{1,1}",0,0,1,0s 1b 9b,consistent
+"L11a432{0,0}",0,0,1,4s 7s,consistent
+"L11a432{0,1}",1,0,1,4s 7s,consistent
+"L11a432{1,0}",1,0,1,4s 7s,consistent
+"L11a432{1,1}",0,0,1,4s 7s,consistent
+"L11a433{0,0}",1,0,1,0s 1b 2s,consistent
+"L11a433{0,1}",1,1,1,2b 4b 5s,consistent
+"L11a433{1,0}",1,1,1,0b 3b 5s,consistent
+"L11a433{1,1}",1,0,1,0s 1b 2s,consistent
+"L11a434{0,0}",1,0,1,0s 2s,consistent
+"L11a434{0,1}",1,0,1,0s 2s,consistent
+"L11a434{1,0}",1,0,1,0s 2s,consistent
+"L11a434{1,1}",1,0,1,0s 2s,consistent
+"L11a435{0,0}",1,0,1,0b 2b 5s,consistent
+"L11a435{0,1}",0,0,2,0s 1s 2b 5s,consistent
+"L11a435{1,0}",1,0,1,0b 2b 5s,consistent
+"L11a435{1,1}",2,2,2,0s 1s 2b 6s,consistent
+"L11a436{0,0}",1,1,2,0s 1s 2s 8b,consistent
+"L11a436{0,1}",1,1,2,0s 1s 3s 4b,consistent
+"L11a436{1,0}",1,0,1,0s 3b 9b,consistent
+"L11a436{1,1}",1,0,1,0s 2b 9b,consistent
+"L11a437{0,0}",1,0,1,0b 2s 3s,consistent
+"L11a437{0,1}",1,0,1,0b 2s 3s,consistent
+"L11a437{1,0}",0,0,2,0s 5s 9b,consistent
+"L11a437{1,1}",0,0,2,0s 5s 9b,consistent
+"L11a438{0,0}",0,0,1,0b 1b 2s,consistent
+"L11a438{0,1}",1,0,1,3b 7s,consistent
+"L11a438{1,0}",1,0,1,3b 7s,consistent
+"L11a438{1,1}",0,0,1,0b 1b 6s,consistent
+"L11a439{0,0}",1,1,1,2s 3b 6s,consistent
+"L11a439{0,1}",1,0,1,1b 4s,consistent
+"L11a439{1,0}",1,0,1,1b 4s,consistent
+"L11a439{1,1}",1,1,1,0s 6s 10b,consistent
+L11a43{0},0,0,2,2s 7s,consistent
+L11a43{1},0,0,2,2s 7s,consistent
+"L11a440{0,0}",1,1,1,0b 1b 6s,consistent
+"L11a440{0,1}",0,0,1,0b 3s 4s,consistent
+"L11a440{1,0}",0,0,1,0b 2s 7s,consistent
+"L11a440{1,1}",0,0,1,0b 2s 3b,consistent
+"L11a441{0,0}","[0,1]",0,1,0s 1s 5s,consistent
+"L11a441{0,1}","[0,1]",0,1,2b 5s,consistent
+"L11a441{1,0}","[0,1]",0,1,2b 5s,consistent
+"L11a441{1,1}",1,1,1,0s 1s 5s,consistent
+"L11a442{0,0}",1,1,2,0b 2s 3s 4s,consistent
+"L11a442{0,1}","[0,1]",0,1,2s 3b,consistent
+"L11a442{1,0}","[0,1]",0,1,2s 3b,consistent
+"L11a442{1,1}",3,3,,,no surface found
+"L11a443{0,0}",1,0,1,0b 2s 3b,consistent
+"L11a443{0,1}",0,0,1,0b 3s 4s,consistent
+"L11a443{1,0}",0,0,1,1b 3s 4s,consistent
+"L11a443{1,1}",2,2,2,0s 1s 3s 4b,consistent
+"L11a444{0,0}",0,0,1,0b 2s 3s,consistent
+"L11a444{0,1}","[0,1]",0,1,2b 3s,consistent
+"L11a444{1,0}","[0,1]",0,1,2b 3s,consistent
+"L11a444{1,1}",2,2,2,0s 1s 2s 3b,consistent
+"L11a445{0,0}",0,0,1,2s 3b,consistent
+"L11a445{0,1}",1,0,1,0s 1s 2s,consistent
+"L11a445{1,0}",0,0,1,0s 1s 2s,consistent
+"L11a445{1,1}",0,0,1,2s 3b,consistent
+"L11a446{0,0}",0,0,1,0b 4s,consistent
+"L11a446{0,1}",0,0,1,0b 4s,consistent
+"L11a446{1,0}",1,0,1,0b 1b 3s,consistent
+"L11a446{1,1}",0,0,1,1b 4s,consistent
+"L11a447{0,0}",0,0,1,2b 5s,consistent
+"L11a447{0,1}",1,0,1,0s 1s 5s,consistent
+"L11a447{1,0}",0,0,1,0s 1s 5s,consistent
+"L11a447{1,1}",0,0,1,2b 5s,consistent
+"L11a448{0,0}",1,1,2,1s 6s 10b,consistent
+"L11a448{0,1}",1,0,1,0b 1b 6s,consistent
+"L11a448{1,0}",1,1,2,0s 6s 9b,consistent
+"L11a448{1,1}",1,1,2,0s 6s 9b,consistent
+"L11a449{0,0}",0,0,1,0b 2s,consistent
+"L11a449{0,1}",0,0,1,0b 2s,consistent
+"L11a449{1,0}",1,1,1,0s 1s 5s,consistent
+"L11a449{1,1}",0,0,1,1b 2s,consistent
+L11a44{0},1,0,1,0b 2b 8s,consistent
+L11a44{1},1,0,1,0s 3b 9b,consistent
+"L11a450{0,0}","[0,1]",0,1,1b 2s,consistent
+"L11a450{0,1}",0,0,1,0s 1s 3s,consistent
+"L11a450{1,0}","[0,1]",0,1,0b 2s,consistent
+"L11a450{1,1}","[0,1]",0,1,0b 2s,consistent
+"L11a451{0,0}",1,0,1,0s 1s 2b,consistent
+"L11a451{0,1}",1,1,1,0b 2s 3s,consistent
+"L11a451{1,0}",1,1,1,1b 2s 3s,consistent
+"L11a451{1,1}",1,1,1,0s 1s 2b,consistent
+"L11a452{0,0}","[0,1]",0,1,1s 3b 10b,consistent
+"L11a452{0,1}","[0,1]",0,2,0s 1s 2s 5s,consistent
+"L11a452{1,0}",2,2,2,0s 1s 2s 5s,consistent
+"L11a452{1,1}","[0,1]",0,1,0s 3b 9b,consistent
+"L11a453{0,0}","[0,1]",0,1,1s 10b,consistent
+"L11a453{0,1}",0,0,1,0b 1b 2s,consistent
+"L11a453{1,0}","[0,1]",0,1,0s 9b,consistent
+"L11a453{1,1}","[0,1]",0,1,0s 9b,consistent
+"L11a454{0,0}","[0,1]",0,1,0s 1s 8s,consistent
+"L11a454{0,1}","[0,1]",0,1,0s 1s 8s,consistent
+"L11a454{1,0}","[0,1]",0,1,0s 1s 8s,consistent
+"L11a454{1,1}",1,1,1,0b 1b 4s,consistent
+"L11a455{0,0}",0,0,1,0s 1s 2b,consistent
+"L11a455{0,1}",1,1,1,0b 2s 7s,consistent
+"L11a455{1,0}",1,1,1,1b 2s 7s,consistent
+"L11a455{1,1}",1,1,1,0s 1s 2b,consistent
+"L11a456{0,0}","[0,1]",0,1,1b 6s,consistent
+"L11a456{0,1}",1,1,1,0b 3s 7s,consistent
+"L11a456{1,0}","[0,1]",0,1,0b 6s,consistent
+"L11a456{1,1}","[0,1]",0,1,0b 6s,consistent
+"L11a457{0,0}","[0,1]",0,1,0b 1b 4s,consistent
+"L11a457{0,1}","[0,1]",0,1,0b 2s 4s,consistent
+"L11a457{1,0}","[0,1]",0,1,1b 2s 4s,consistent
+"L11a457{1,1}",0,0,2,0s 1s 2b 4s,consistent
+"L11a458{0,0}",0,0,1,0s 1s 3s,consistent
+"L11a458{0,1}",0,0,1,0s 1s 3s,consistent
+"L11a458{1,0}",1,0,1,0s 1s 3s,consistent
+"L11a458{1,1}",0,0,1,0s 1s 3s,consistent
+"L11a459{0,0}",0,0,1,0s 1s 5b,consistent
+"L11a459{0,1}",0,0,1,0s 1s 7s,consistent
+"L11a459{1,0}",1,1,1,0b 1b 4s,consistent
+"L11a459{1,1}",0,0,1,0s 1s 5b,consistent
+L11a45{0},1,0,1,0b 1s,consistent
+L11a45{1},1,0,1,1s 8b,consistent
+"L11a460{0,0}","[0,1]",0,1,0s 1s 2b,consistent
+"L11a460{0,1}",2,2,2,0b 1b 2s 6s,consistent
+"L11a460{1,0}",0,0,1,0b 3s 6s,consistent
+"L11a460{1,1}","[0,1]",0,1,0s 1s 2b,consistent
+"L11a461{0,0}",1,1,1,1s 3b 10b,consistent
+"L11a461{0,1}",1,1,1,0b 1b 3s,consistent
+"L11a461{1,0}",1,0,1,0b 1b 2s,consistent
+"L11a461{1,1}",1,1,1,0s 3b 9b,consistent
+"L11a462{0,0}",1,1,1,0b 2s 5s,consistent
+"L11a462{0,1}",1,0,1,0b 1b 5s,consistent
+"L11a462{1,0}",1,1,1,0b 1b 2b 5b,consistent
+"L11a462{1,1}",1,1,1,1b 2s 5s,consistent
+"L11a463{0,0}","[0,1]",0,1,0s 1s 2b,consistent
+"L11a463{0,1}",2,2,2,0b 1b 5s 6s,consistent
+"L11a463{1,0}",0,0,1,0b 2b 4s,consistent
+"L11a463{1,1}","[0,1]",0,1,0s 1s 2b,consistent
+"L11a464{0,0}",0,0,1,0b 10s,consistent
+"L11a464{0,1}",0,0,1,0b 10s,consistent
+"L11a464{1,0}",0,0,1,0s 10b,consistent
+"L11a464{1,1}",0,0,1,0s 10b,consistent
+"L11a465{0,0}",0,0,1,1b 2s,consistent
+"L11a465{0,1}",0,0,1,1b 2s,consistent
+"L11a465{1,0}",0,0,1,0b 2s,consistent
+"L11a465{1,1}",0,0,1,0b 2s,consistent
+"L11a466{0,0}",0,0,2,2s 4s 6s,consistent
+"L11a466{0,1}",1,0,1,0b 2s 4b,consistent
+"L11a466{1,0}",1,0,1,1b 2s 4b,consistent
+"L11a466{1,1}",0,0,2,2s 4s 6s,consistent
+"L11a467{0,0}",0,0,0,0b 8s,consistent
+"L11a467{0,1}",0,0,0,0b 8s,consistent
+"L11a467{1,0}",0,0,1,0s 1s 2s,consistent
+"L11a467{1,1}",1,1,1,0s 1s 2s,consistent
+"L11a468{0,0}",1,1,2,0s 1s 2s 5s,consistent
+"L11a468{0,1}",0,0,1,0b 2b 3s,consistent
+"L11a468{1,0}",0,0,1,0b 2b 5s,consistent
+"L11a468{1,1}",0,0,1,0s 2s 9b,consistent
+"L11a469{0,0}",0,0,1,0s 1s 2s,consistent
+"L11a469{0,1}",0,0,1,0s 1s 2s,consistent
+"L11a469{1,0}",1,1,1,0s 1s 2s,consistent
+"L11a469{1,1}",0,0,1,0s 1s 2s,consistent
+L11a46{0},0,0,1,0s 1b 7s,consistent
+L11a46{1},0,0,1,0s 1b 7s,consistent
+"L11a470{0,0}",1,1,1,0b 2s 5b,consistent
+"L11a470{0,1}",0,0,1,0b 3s 6s,consistent
+"L11a470{1,0}",0,0,1,0s 2s 9b,consistent
+"L11a470{1,1}",0,0,1,0b 2b 6s,consistent
+"L11a471{0,0}",0,0,1,1s 3s,consistent
+"L11a471{0,1}",0,0,1,1s 3s,consistent
+"L11a471{1,0}",0,0,1,1s 3s,consistent
+"L11a471{1,1}",0,0,1,1s 3s,consistent
+"L11a472{0,0}",0,0,1,0s 3s 4s,consistent
+"L11a472{0,1}",0,0,1,0s 3s 4s,consistent
+"L11a472{1,0}",0,0,1,0s 2b 3b,consistent
+"L11a472{1,1}",0,0,1,0s 2b 5b,consistent
+"L11a473{0,0}",0,0,1,4b 8s,consistent
+"L11a473{0,1}",0,0,1,3b 8s,consistent
+"L11a473{1,0}",0,0,1,3b 8s,consistent
+"L11a473{1,1}",0,0,1,4b 8s,consistent
+"L11a474{0,0}",1,1,1,1s 3s 10b,consistent
+"L11a474{0,1}",0,0,1,1s 3s 10b,consistent
+"L11a474{1,0}",0,0,1,0s 3s 9b,consistent
+"L11a474{1,1}",1,1,1,0s 3s 9b,consistent
+"L11a475{0,0}",1,0,1,0b 4b 6s,consistent
+"L11a475{0,1}",1,0,1,0b 3b 6s,consistent
+"L11a475{1,0}",1,1,2,0s 1s 3s 4s,consistent
+"L11a475{1,1}",1,1,2,0s 1s 3s 4s,consistent
+"L11a476{0,0}",0,0,1,2s 5s,consistent
+"L11a476{0,1}",0,0,1,2s 5s,consistent
+"L11a476{1,0}",0,0,1,2s 5s,consistent
+"L11a476{1,1}",0,0,1,2s 5s,consistent
+"L11a477{0,0}",1,1,1,0b 3s 8b,consistent
+"L11a477{0,1}",0,0,1,0s 1s 3b,consistent
+"L11a477{1,0}",0,0,1,0s 1s 3b,consistent
+"L11a477{1,1}",1,1,1,1b 3s 8b,consistent
+"L11a478{0,0}",0,0,1,3b 4s,consistent
+"L11a478{0,1}",1,1,2,0s 1s 3b 5s,consistent
+"L11a478{1,0}",1,1,2,0s 1s 3b 5s,consistent
+"L11a478{1,1}",0,0,1,3b 4s,consistent
+"L11a479{0,0}",0,0,1,3b 8s,consistent
+"L11a479{0,1}",0,0,1,0s 1s 2s,consistent
+"L11a479{1,0}",0,0,1,0s 1s 2s,consistent
+"L11a479{1,1}",0,0,1,3b 8s,consistent
+L11a47{0},1,0,1,0s 4b,consistent
+L11a47{1},1,0,1,6s 10b,consistent
+"L11a480{0,0}",0,0,0,0b 2s,consistent
+"L11a480{0,1}",0,0,0,0b 2s,consistent
+"L11a480{1,0}",0,0,0,1b 2s,consistent
+"L11a480{1,1}",0,0,0,1b 2s,consistent
+"L11a481{0,0}",0,0,1,0b 2s 3b,consistent
+"L11a481{0,1}",1,0,1,0b 3b 6s,consistent
+"L11a481{1,0}",0,0,1,0b 2s 3b,consistent
+"L11a481{1,1}",2,2,2,0s 1s 3s 4s,consistent
+"L11a482{0,0}",1,0,1,0s 2s,consistent
+"L11a482{0,1}",1,0,1,0s 2s,consistent
+"L11a482{1,0}",0,0,1,0s 2s,consistent
+"L11a482{1,1}",0,0,1,0s 2s,consistent
+"L11a483{0,0}",1,0,1,0s 4s 5b,consistent
+"L11a483{0,1}",0,0,1,0b 3s 5b,consistent
+"L11a483{1,0}",0,0,1,3s 4b 5b,consistent
+"L11a483{1,1}",1,0,1,0s 4s 5b,consistent
+"L11a484{0,0}",0,0,1,4s 10b,consistent
+"L11a484{0,1}",0,0,1,4s 10b,consistent
+"L11a484{1,0}",0,0,1,0s 2b,consistent
+"L11a484{1,1}",0,0,1,0s 2b,consistent
+"L11a485{0,0}",0,0,1,0b 6s 7b,consistent
+"L11a485{0,1}",0,0,1,0b 5s 9b,consistent
+"L11a485{1,0}",0,0,1,0s 2b 6b,consistent
+"L11a485{1,1}",0,0,1,0s 2b 5b,consistent
+"L11a486{0,0}",0,0,1,0b 5b 10s,consistent
+"L11a486{0,1}",1,0,1,0s 4s 5b,consistent
+"L11a486{1,0}",1,0,1,0s 4s 5b,consistent
+"L11a486{1,1}",0,0,1,0s 5b 10b,consistent
+"L11a487{0,0}",0,0,1,0b 3s 7s,consistent
+"L11a487{0,1}",0,0,1,0b 3s 7s,consistent
+"L11a487{1,0}",0,0,1,3s 4b 7s,consistent
+"L11a487{1,1}",0,0,1,3s 4b 7s,consistent
+"L11a488{0,0}",1,1,1,1b 2s 4b,consistent
+"L11a488{0,1}",1,0,1,1s 4b 10b,consistent
+"L11a488{1,0}",1,0,1,0s 4b 9b,consistent
+"L11a488{1,1}",1,1,1,0b 2s 4b,consistent
+"L11a489{0,0}",0,0,2,0s 1s 2b 5s,consistent
+"L11a489{0,1}",1,1,1,0b 2b 3s,consistent
+"L11a489{1,0}",0,0,2,0s 1s 2b 3s,consistent
+"L11a489{1,1}",1,1,1,0b 2s 6b,consistent
+L11a48{0},0,0,1,6b 8s,consistent
+L11a48{1},0,0,1,0b 8s,consistent
+"L11a490{0,0}",1,0,1,0b 2b 6s,consistent
+"L11a490{0,1}",0,0,2,0s 1s 2b 6s,consistent
+"L11a490{1,0}",1,0,1,0b 2b 6s,consistent
+"L11a490{1,1}",2,2,2,0s 1s 2b 5s,consistent
+"L11a491{0,0}",1,1,2,0s 1s 5s 6b,consistent
+"L11a491{0,1}",1,1,2,0s 1s 3s 4b,consistent
+"L11a491{1,0}",1,0,1,0s 3b 9b,consistent
+"L11a491{1,1}",1,0,1,0s 5b 9b,consistent
+"L11a492{0,0}",0,0,1,0s 7s,consistent
+"L11a492{0,1}",0,0,1,0s 7s,consistent
+"L11a492{1,0}",0,0,1,0s 7s,consistent
+"L11a492{1,1}",0,0,1,0s 7s,consistent
+"L11a493{0,0}",1,1,2,3s 6s 10b,consistent
+"L11a493{0,1}",1,0,1,0s 6b 9b,consistent
+"L11a493{1,0}",1,0,1,0s 2b 6b,consistent
+"L11a493{1,1}",1,1,2,3s 6s 10b,consistent
+"L11a494{0,0}",0,0,1,0s 4b,consistent
+"L11a494{0,1}",0,0,1,0s 4b,consistent
+"L11a494{1,0}",0,0,1,6s 10b,consistent
+"L11a494{1,1}",0,0,1,6s 10b,consistent
+"L11a495{0,0}",1,0,1,0s 9b,consistent
+"L11a495{0,1}",1,0,1,0s 9b,consistent
+"L11a495{1,0}",1,0,1,0b 9s,consistent
+"L11a495{1,1}",1,0,1,0b 9s,consistent
+"L11a496{0,0}",1,1,2,1s 2s 10b,consistent
+"L11a496{0,1}",1,1,2,1s 2s 10b,consistent
+"L11a496{1,0}",1,1,2,0s 2s 9b,consistent
+"L11a496{1,1}",1,1,2,0s 2s 9b,consistent
+"L11a497{0,0}",0,0,1,3b 4s,consistent
+"L11a497{0,1}",1,1,1,1s 3b 10b,consistent
+"L11a497{1,0}",1,1,1,0s 3b 9b,consistent
+"L11a497{1,1}",0,0,1,3b 4s,consistent
+"L11a498{0,0}",1,0,1,0b 3s 5b,consistent
+"L11a498{0,1}",1,1,1,0b 1b 3b 5b,consistent
+"L11a498{1,0}",1,0,1,0b 3s 5b,consistent
+"L11a498{1,1}",1,1,2,0s 1s 4s 5b,consistent
+"L11a499{0,0}",1,0,1,0b 4s 5b,consistent
+"L11a499{0,1}",1,0,1,0b 3s 6b,consistent
+"L11a499{1,0}",1,0,1,0s 4b 9b,consistent
+"L11a499{1,1}",1,0,1,0s 3b 9b,consistent
+L11a49{0},0,0,1,0s 4s,consistent
+L11a49{1},0,0,1,0s 4s,consistent
+L11a4{0},1,1,1,4b 9s,consistent
+L11a4{1},1,1,1,0b 9s,consistent
+"L11a500{0,0}",0,0,1,0b 2s 3s,consistent
+"L11a500{0,1}",1,0,1,0b 2s 3s,consistent
+"L11a500{1,0}",0,0,2,0s 1s 2s 4b,consistent
+"L11a500{1,1}",2,2,2,0s 1s 2b 5s,consistent
+"L11a501{0,0}",0,0,1,0b 9s,consistent
+"L11a501{0,1}",0,0,1,0b 9s,consistent
+"L11a501{1,0}",0,0,1,0b 1b 2s,consistent
+"L11a501{1,1}",2,2,2,0s 1b 2b 8s,consistent
+"L11a502{0,0}",2,2,2,0b 2s 3s 5s,consistent
+"L11a502{0,1}",0,0,1,0b 1s 3b,consistent
+"L11a502{1,0}",0,0,1,0b 1s 3b,consistent
+"L11a502{1,1}",0,0,1,0b 1s 5b,consistent
+"L11a503{0,0}",0,0,1,0s 3b 7s,consistent
+"L11a503{0,1}",0,0,1,0s 4b 7s,consistent
+"L11a503{1,0}",0,0,1,0s 3b 7s,consistent
+"L11a503{1,1}",1,1,1,0b 3b 6s,consistent
+"L11a504{0,0}",3,3,,,no surface found
+"L11a504{0,1}",1,1,2,0s 1s 2b 3b,consistent
+"L11a504{1,0}",0,0,1,0b 3s 10b,consistent
+"L11a504{1,1}",0,0,1,0b 7s 8b,consistent
+"L11a505{0,0}",0,0,0,1b 3s,consistent
+"L11a505{0,1}",0,0,0,0s 5b,consistent
+"L11a505{1,0}",0,0,0,0s 5b,consistent
+"L11a505{1,1}",0,0,0,0s 6b,consistent
+"L11a506{0,0}",0,0,0,1b 5s,consistent
+"L11a506{0,1}",0,0,0,6s 10b,consistent
+"L11a506{1,0}",1,1,1,0s 2s 4b,consistent
+"L11a506{1,1}",0,0,0,1b 5s,consistent
+"L11a507{0,0}",0,0,1,0b 1b 7s,consistent
+"L11a507{0,1}",0,0,0,0s 1b,consistent
+"L11a507{1,0}",0,0,0,0s 1b,consistent
+"L11a507{1,1}",0,0,0,0s 8b,consistent
+"L11a508{0,0}",0,0,1,0b 1b 5s,consistent
+"L11a508{0,1}",1,1,1,0s 1b 3b,consistent
+"L11a508{1,0}",0,0,1,2b 9s,consistent
+"L11a508{1,1}",0,0,1,2b 9s,consistent
+"L11a509{0,0}",0,0,0,3s 10s,consistent
+"L11a509{0,1}",0,0,0,3s 10s,consistent
+"L11a509{1,0}",0,0,0,3s 10s,consistent
+"L11a509{1,1}",0,0,0,3s 10s,consistent
+L11a50{0},0,0,1,0s 9b,consistent
+L11a50{1},0,0,1,0b 7s,consistent
+"L11a510{0,0}",1,1,1,2s 3s 7b,consistent
+"L11a510{0,1}",0,0,1,0b 1b 2s,consistent
+"L11a510{1,0}",0,0,1,0s 2s 3b,consistent
+"L11a510{1,1}",2,2,2,0s 1s 3s 8b,consistent
+"L11a511{0,0}",0,0,1,0s 2b 4s,consistent
+"L11a511{0,1}",0,0,1,0b 3s 7s,consistent
+"L11a511{1,0}",0,0,1,0b 1s 3s,consistent
+"L11a511{1,1}",1,1,1,0b 1s 3s,consistent
+"L11a512{0,0}",1,1,1,0b 1s 6s,consistent
+"L11a512{0,1}",0,0,1,0b 1s 3b,consistent
+"L11a512{1,0}",0,0,1,0b 1b 5s,consistent
+"L11a512{1,1}",0,0,1,0b 3s 5s,consistent
+"L11a513{0,0}",0,0,1,0b 4s,consistent
+"L11a513{0,1}",0,0,0,5b 10s,consistent
+"L11a513{1,0}",0,0,0,5b 10s,consistent
+"L11a513{1,1}",2,2,2,0s 1b 5s 6s,consistent
+"L11a514{0,0}",0,0,1,0b 1s 4s,consistent
+"L11a514{0,1}",0,0,1,0b 1s 4s,consistent
+"L11a514{1,0}",1,1,1,1s 2b 4s,consistent
+"L11a514{1,1}",1,1,1,0s 1b 3b,consistent
+"L11a515{0,0}",0,0,1,0b 1s 5s,consistent
+"L11a515{0,1}",0,0,0,1b 5s,consistent
+"L11a515{1,0}",1,1,1,0s 1b 8b,consistent
+"L11a515{1,1}",0,0,0,1b 5s,consistent
+"L11a516{0,0}",0,0,0,1s 8b,consistent
+"L11a516{0,1}",0,0,0,2b 6s,consistent
+"L11a516{1,0}",0,0,0,2b 6s,consistent
+"L11a516{1,1}",0,0,0,1s 8b,consistent
+"L11a517{0,0}",0,0,0,2b 7s,consistent
+"L11a517{0,1}",0,0,1,0s 1s 7s,consistent
+"L11a517{1,0}",0,0,1,0b 1s 4s,consistent
+"L11a517{1,1}",0,0,0,2b 7s,consistent
+"L11a518{0,0}",0,0,1,1s 2b 6s,consistent
+"L11a518{0,1}",0,0,1,1b 2s 6s,consistent
+"L11a518{1,0}",3,3,,,no surface found
+"L11a518{1,1}",0,0,1,0s 1b 2b,consistent
+"L11a519{0,0}",0,0,0,0s 1b,consistent
+"L11a519{0,1}",0,0,0,0s 6b,consistent
+"L11a519{1,0}",0,0,0,0s 1b,consistent
+"L11a519{1,1}",0,0,0,0s 6b,consistent
+L11a51{0},0,0,1,0s 6s,consistent
+L11a51{1},0,0,1,0s 4b,consistent
+"L11a520{0,0}",0,0,1,0s 1b 3s,consistent
+"L11a520{0,1}",0,0,1,0s 2s 4s,consistent
+"L11a520{1,0}",0,0,1,0b 1s 2s,consistent
+"L11a520{1,1}",0,0,1,0b 1s 2s,consistent
+"L11a521{0,0}",1,1,1,1b 2s 10s,consistent
+"L11a521{0,1}",1,1,1,0b 1b 5s,consistent
+"L11a521{1,0}",0,0,1,0s 8b,consistent
+"L11a521{1,1}",0,0,1,0s 8b,consistent
+"L11a522{0,0}",0,0,0,3b 9s,consistent
+"L11a522{0,1}",1,1,1,0s 1b 3b,consistent
+"L11a522{1,0}",0,0,1,0s 2b 3b,consistent
+"L11a522{1,1}",0,0,0,3b 9s,consistent
+"L11a523{0,0}",0,0,0,3b 10s,consistent
+"L11a523{0,1}",0,0,1,0b 5s,consistent
+"L11a523{1,0}",2,2,2,0b 1s 2b 3s,consistent
+"L11a523{1,1}",0,0,0,3b 10s,consistent
+"L11a524{0,0}",0,0,1,0b 1s 4b,consistent
+"L11a524{0,1}",1,1,1,0b 1b 5s,consistent
+"L11a524{1,0}",0,0,1,0s 2s 7s,consistent
+"L11a524{1,1}",0,0,1,0b 1b 3s,consistent
+"L11a525{0,0}",0,0,1,0b 1s 2s,consistent
+"L11a525{0,1}",0,0,1,0b 1s 2s,consistent
+"L11a525{1,0}",0,0,1,1s 2s 5b,consistent
+"L11a525{1,1}",1,1,1,0s 1s 9b,consistent
+"L11a526{0,0}",0,0,1,0b 1b 4s,consistent
+"L11a526{0,1}",0,0,1,0s 3s 5b,consistent
+"L11a526{1,0}",0,0,1,0b 1s 3b,consistent
+"L11a526{1,1}",0,0,1,0b 1s 4s,consistent
+"L11a527{0,0}",0,0,1,0b 1s 4s,consistent
+"L11a527{0,1}",0,0,1,0b 1s 4s,consistent
+"L11a527{1,0}",1,1,1,0b 2s 6s,consistent
+"L11a527{1,1}",0,0,1,0s 2s 4b,consistent
+"L11a528{0,0}",0,0,1,0s 5s 6b,consistent
+"L11a528{0,1}",0,0,1,0s 1s 9b,consistent
+"L11a528{1,0}",1,1,1,0s 3s 4b,consistent
+"L11a528{1,1}",1,1,1,0s 1s 9b,consistent
+"L11a529{0,0}",1,1,1,0b 1b 2b 5b,consistent
+"L11a529{0,1}",1,1,1,1b 2s 10s,consistent
+"L11a529{1,0}",0,0,1,0b 2s 3b,consistent
+"L11a529{1,1}",0,0,1,0b 1s 9b,consistent
+L11a52{0},1,1,2,0s 3s 9b,consistent
+L11a52{1},1,1,2,0s 1s 2b,consistent
+"L11a530{0,0}",0,0,0,0b 4s,consistent
+"L11a530{0,1}",0,0,0,0b 4s,consistent
+"L11a530{1,0}",0,0,1,0s 2b 4s,consistent
+"L11a530{1,1}",2,2,2,0s 1s 2b 6s,consistent
+"L11a531{0,0,0}",1,1,1,0b 2b 3b 8s,consistent
+"L11a531{0,0,1}","[0,1]",0,1,0b 2b 7s,consistent
+"L11a531{0,1,0}","[0,1]",0,1,0b 2b 7s,consistent
+"L11a531{0,1,1}","[0,1]",0,1,0b 3b 7s,consistent
+"L11a531{1,0,0}","[0,1]",0,1,0b 2b 7s,consistent
+"L11a531{1,0,1}","[0,1]",0,1,0b 3b 7s,consistent
+"L11a531{1,1,0}",0,0,,,no surface found
+"L11a531{1,1,1}","[0,1]",0,1,0b 2b 7s,consistent
+"L11a532{0,0,0}","[0,1]",0,1,0b 2s 3b 10b,consistent
+"L11a532{0,0,1}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L11a532{0,1,0}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L11a532{0,1,1}",1,1,,,no surface found
+"L11a532{1,0,0}",1,1,,,no surface found
+"L11a532{1,0,1}","[0,1]",0,1,0s 1b 2b 3b,consistent
+"L11a532{1,1,0}",1,1,,,no surface found
+"L11a532{1,1,1}",1,1,,,no surface found
+"L11a533{0,0,0}",0,0,1,0s 2s 3s 5s,consistent
+"L11a533{0,0,1}",0,0,1,0s 2s 3s 5s,consistent
+"L11a533{0,1,0}",0,0,1,0s 2s 3s 5s,consistent
+"L11a533{0,1,1}","[0,1]",0,1,0s 2s 3s 5s,consistent
+"L11a533{1,0,0}","[0,1]",0,1,0s 2s 3s 5s,consistent
+"L11a533{1,0,1}",0,0,1,0s 2s 3s 5s,consistent
+"L11a533{1,1,0}","[0,1]",0,1,0s 2s 3s 5s,consistent
+"L11a533{1,1,1}","[0,1]",0,1,0s 2s 3s 5s,consistent
+"L11a534{0,0,0}",0,0,0,0b 2s 3b,consistent
+"L11a534{0,0,1}",0,0,0,0b 2s 3b,consistent
+"L11a534{0,1,0}",0,0,0,0b 2s 5b,consistent
+"L11a534{0,1,1}",0,0,0,3b 5b 10s,consistent
+"L11a534{1,0,0}",0,0,0,0b 5b 10s,consistent
+"L11a534{1,0,1}",0,0,0,2s 3b 5b,consistent
+"L11a534{1,1,0}",0,0,0,0b 3b 10s,consistent
+"L11a534{1,1,1}",0,0,0,0b 3b 10s,consistent
+"L11a535{0,0,0}",0,0,1,0b 2s 3b 7s,consistent
+"L11a535{0,0,1}",0,0,1,0b 2b 7s,consistent
+"L11a535{0,1,0}",0,0,1,0b 2b 7s,consistent
+"L11a535{0,1,1}",1,1,,,no surface found
+"L11a535{1,0,0}",1,1,,,no surface found
+"L11a535{1,0,1}",0,0,1,2b 3b 7s,consistent
+"L11a535{1,1,0}",0,0,1,0s 2b 3s 5s,consistent
+"L11a535{1,1,1}",1,1,,,no surface found
+"L11a536{0,0,0}",0,0,0,0b 2s 3b,consistent
+"L11a536{0,0,1}",0,0,0,0b 2s 3b,consistent
+"L11a536{0,1,0}",0,0,0,0b 2s 5b,consistent
+"L11a536{0,1,1}",0,0,1,0s 2b 3s 5s,consistent
+"L11a536{1,0,0}",0,0,1,0s 1b 2s 5b,consistent
+"L11a536{1,0,1}",0,0,0,2s 3b 5b,consistent
+"L11a536{1,1,0}",0,0,1,0s 1b 2s 3b,consistent
+"L11a536{1,1,1}",0,0,1,0s 1b 2s 3b,consistent
+"L11a537{0,0,0}",0,0,1,0b 2b 8s,consistent
+"L11a537{0,0,1}",0,0,1,0b 2s 3b 8s,consistent
+"L11a537{0,1,0}",0,0,1,0b 3s 4b 9s,consistent
+"L11a537{0,1,1}",0,0,1,0b 2b 8s,consistent
+"L11a537{1,0,0}",0,0,1,2b 3b 8s,consistent
+"L11a537{1,0,1}",0,0,1,0s 1b 3b 9s,consistent
+"L11a537{1,1,0}",0,0,1,0s 1b 5b 9s,consistent
+"L11a537{1,1,1}",1,1,1,0b 2s 3b 7b,consistent
+"L11a538{0,0,0}",0,0,1,0b 1b 4s 6s,consistent
+"L11a538{0,0,1}",0,0,1,0b 1b 4s 6s,consistent
+"L11a538{0,1,0}","[0,1]",0,1,0b 1s 10b,consistent
+"L11a538{0,1,1}","[0,1]",0,1,0b 1s 10b,consistent
+"L11a538{1,0,0}","[0,1]",0,1,0s 1b 9b,consistent
+"L11a538{1,0,1}","[0,1]",0,1,0s 1b 9b,consistent
+"L11a538{1,1,0}","[0,1]",0,1,0s 2b 9b,consistent
+"L11a538{1,1,1}","[0,1]",0,1,0s 2b 9b,consistent
+"L11a539{0,0,0}","[0,1]",0,1,0b 2s 4b,consistent
+"L11a539{0,0,1}","[0,1]",0,1,0b 5s 6b,consistent
+"L11a539{0,1,0}","[0,1]",0,1,0b 1s 10b,consistent
+"L11a539{0,1,1}","[0,1]",0,1,0b 1s 10b,consistent
+"L11a539{1,0,0}","[0,1]",0,1,0s 1b 9b,consistent
+"L11a539{1,0,1}","[0,1]",0,1,0s 1b 9b,consistent
+"L11a539{1,1,0}",1,1,1,0b 1b 3s 7b,consistent
+"L11a539{1,1,1}",1,1,1,0b 1b 2b 3s,consistent
+L11a53{0},1,0,1,0b 10s,consistent
+L11a53{1},1,0,1,0s 10b,consistent
+"L11a540{0,0,0}","[0,1]",0,1,0b 5s 8b,consistent
+"L11a540{0,0,1}",0,0,1,0s 1s 3s 5b,consistent
+"L11a540{0,1,0}",0,0,1,0s 1s 3s 5b,consistent
+"L11a540{0,1,1}","[0,1]",0,1,0b 5s 8b,consistent
+"L11a540{1,0,0}","[0,1]",0,1,1b 5s 8b,consistent
+"L11a540{1,0,1}",0,0,1,0s 1s 3s 5b,consistent
+"L11a540{1,1,0}",1,1,1,0s 1s 3s 5b,consistent
+"L11a540{1,1,1}",0,0,,,no surface found
+"L11a541{0,0,0}","[0,1]",0,1,0b 2s 3s,consistent
+"L11a541{0,0,1}","[0,1]",0,1,0b 2s 3s,consistent
+"L11a541{0,1,0}","[0,1]",0,1,0b 2s 3s,consistent
+"L11a541{0,1,1}","[0,1]",0,1,0b 2s 3s,consistent
+"L11a541{1,0,0}","[0,1]",0,1,1b 2s 3s,consistent
+"L11a541{1,0,1}","[0,1]",0,1,1b 2s 3s,consistent
+"L11a541{1,1,0}",0,0,1,0b 1b 2b 8s,consistent
+"L11a541{1,1,1}",0,0,1,0b 1b 2s 8b,consistent
+"L11a542{0,0,0}",0,0,0,1b 2b 8s,consistent
+"L11a542{0,0,1}",0,0,0,1b 2b 8s,consistent
+"L11a542{0,1,0}",0,0,1,1b 4s 5s,consistent
+"L11a542{0,1,1}",0,0,0,2b 6b 8s,consistent
+"L11a542{1,0,0}",0,0,0,0b 6b 8s,consistent
+"L11a542{1,0,1}",0,0,1,1b 4s 5s,consistent
+"L11a542{1,1,0}",0,0,0,0b 1b 8s,consistent
+"L11a542{1,1,1}",0,0,0,0b 1b 8s,consistent
+"L11a543{0,0,0}",1,1,1,0b 1b 3s 7s,consistent
+"L11a543{0,0,1}",0,0,0,0b 3b 4s,consistent
+"L11a543{0,1,0}",0,0,0,0b 4s 7b,consistent
+"L11a543{0,1,1}",0,0,0,0b 3b 4s,consistent
+"L11a543{1,0,0}",0,0,0,0b 4s 7b,consistent
+"L11a543{1,0,1}",0,0,0,0b 3b 4s,consistent
+"L11a543{1,1,0}",0,0,1,0b 1b 2s 3b,consistent
+"L11a543{1,1,1}",0,0,0,0b 3b 4s,consistent
+"L11a544{0,0,0}",1,1,1,1b 2b 3s 5b,consistent
+"L11a544{0,0,1}",0,0,1,2b 3b 6s,consistent
+"L11a544{0,1,0}",0,0,1,0b 1b 6s,consistent
+"L11a544{0,1,1}",0,0,1,0b 1b 6s,consistent
+"L11a544{1,0,0}",0,0,1,0s 1s 2b 6s,consistent
+"L11a544{1,0,1}",0,0,1,0s 1s 6s 7b,consistent
+"L11a544{1,1,0}",0,0,1,2b 3b 6s,consistent
+"L11a544{1,1,1}",1,1,1,0b 2b 3s 5b,consistent
+"L11a545{0,0,0}",0,0,1,0s 1b 2s 4b,consistent
+"L11a545{0,0,1}",0,0,0,0b 4b 10s,consistent
+"L11a545{0,1,0}",0,0,0,0s 8b 10b,consistent
+"L11a545{0,1,1}",0,0,0,0s 4b 10b,consistent
+"L11a545{1,0,0}",0,0,1,0b 1b 4s 8s,consistent
+"L11a545{1,0,1}",0,0,1,0b 1b 4s 8s,consistent
+"L11a545{1,1,0}",0,0,0,0s 4b 10b,consistent
+"L11a545{1,1,1}",0,0,1,0s 1b 2s 4b,consistent
+"L11a546{0,0,0}",0,0,1,0s 1s 2s 3b,consistent
+"L11a546{0,0,1}",0,0,1,0b 2s 3s 4s,consistent
+"L11a546{0,1,0}",0,0,1,0b 1b 2s,consistent
+"L11a546{0,1,1}",0,0,1,0b 1b 2s,consistent
+"L11a546{1,0,0}",0,0,1,0b 1b 2s,consistent
+"L11a546{1,0,1}",0,0,1,0b 1b 2s,consistent
+"L11a546{1,1,0}",2,2,,,no surface found
+"L11a546{1,1,1}",0,0,1,0s 1s 2s 3b,consistent
+"L11a547{0,0,0}",1,1,1,0b 1b 2b 7s,consistent
+"L11a547{0,0,1}",0,0,1,0b 1b 2s 5b,consistent
+"L11a547{0,1,0}",0,0,0,1b 2s 4s,consistent
+"L11a547{0,1,1}",0,0,0,1b 2s 4s,consistent
+"L11a547{1,0,0}",0,0,0,0b 2s 4s,consistent
+"L11a547{1,0,1}",0,0,0,0b 2s 4s,consistent
+"L11a547{1,1,0}",0,0,0,0b 2s 4s,consistent
+"L11a547{1,1,1}",0,0,0,0b 2s 4s,consistent
+"L11a548{0,0,0,0}","[0,1]",0,1,0b 2b 3b 7s,consistent
+"L11a548{0,0,0,1}","[0,1]",0,1,0b 3b 5b 7s,consistent
+"L11a548{0,0,1,0}","[0,1]",0,1,0b 2b 3b 7s,consistent
+"L11a548{0,0,1,1}",0,0,,,no surface found
+"L11a548{0,1,0,0}",0,0,,,no surface found
+"L11a548{0,1,0,1}","[0,1]",0,1,0b 2b 5b 7s,consistent
+"L11a548{0,1,1,0}",0,0,,,no surface found
+"L11a548{0,1,1,1}",0,0,,,no surface found
+"L11a548{1,0,0,0}",0,0,,,no surface found
+"L11a548{1,0,0,1}",0,0,,,no surface found
+"L11a548{1,0,1,0}","[0,1]",0,1,2b 3b 5b 7s,consistent
+"L11a548{1,0,1,1}",0,0,,,no surface found
+"L11a548{1,1,0,0}",1,1,,,no surface found
+"L11a548{1,1,0,1}",0,0,,,no surface found
+"L11a548{1,1,1,0}",0,0,,,no surface found
+"L11a548{1,1,1,1}",0,0,,,no surface found
+L11a54{0},0,0,1,0s 4s,consistent
+L11a54{1},0,0,1,0s 4s,consistent
+L11a55{0},0,0,1,0b 3s,consistent
+L11a55{1},0,0,1,1b 3s,consistent
+L11a56{0},2,2,2,1b 2s 3s,consistent
+L11a56{1},2,2,2,0b 2s 3s,consistent
+L11a57{0},0,0,2,3s 7s,consistent
+L11a57{1},0,0,2,3s 7s,consistent
+L11a58{0},1,0,1,0b 8s,consistent
+L11a58{1},1,1,1,0b 2s 3b,consistent
+L11a59{0},1,0,1,0b 8s,consistent
+L11a59{1},2,2,2,0s 1s 2s,consistent
+L11a5{0},1,0,1,0s 4s,consistent
+L11a5{1},1,0,1,0s 4s,consistent
+L11a60{0},0,0,1,0b 2s,consistent
+L11a60{1},1,1,2,0s 1s 4s,consistent
+L11a61{0},2,2,2,0b 3s 4s,consistent
+L11a61{1},1,0,1,0b 3s 7b,consistent
+L11a62{0},1,1,1,0b 3s,consistent
+L11a62{1},0,0,1,0b 5s,consistent
+L11a63{0},1,1,1,1b 3s,consistent
+L11a63{1},1,1,1,0b 3s,consistent
+L11a64{0},2,2,2,1b 2s 3s,consistent
+L11a64{1},2,2,2,0b 2s 3s,consistent
+L11a65{0},1,1,1,1b 2s,consistent
+L11a65{1},1,1,1,0b 2s,consistent
+L11a66{0},1,1,1,1b 2b 5s,consistent
+L11a66{1},1,1,1,0b 2b 5s,consistent
+L11a67{0},1,0,1,0b 2s,consistent
+L11a67{1},1,1,1,0b 3s,consistent
+L11a68{0},1,1,2,0s 1s 3s,consistent
+L11a68{1},1,1,2,0s 1s 3s,consistent
+L11a69{0},0,0,1,0b 2s,consistent
+L11a69{1},0,0,1,1b 2s,consistent
+L11a6{0},1,1,1,3s 4b 5b,consistent
+L11a6{1},1,1,1,0b 3s 5b,consistent
+L11a70{0},1,1,1,0b 4s 5b,consistent
+L11a70{1},0,0,1,0b 3s 4b,consistent
+L11a71{0},1,1,2,0b 2s 5s,consistent
+L11a71{1},3,3,3,0s 1s 2s 6s,consistent
+L11a72{0},3,3,3,0b 2s 3s 4s,consistent
+L11a72{1},1,1,2,0b 2s 7s,consistent
+L11a73{0},2,2,2,0b 1b 2s 3b,consistent
+L11a73{1},0,0,1,0b 3s 4b,consistent
+L11a74{0},1,0,1,0b 4s,consistent
+L11a74{1},1,1,1,0b 8s,consistent
+L11a75{0},2,2,2,0b 3s 4s,consistent
+L11a75{1},0,0,2,0b 2s 7s,consistent
+L11a76{0},1,1,1,0b 1b 3b,consistent
+L11a76{1},1,0,2,0b 2s 3s,consistent
+L11a77{0},0,0,1,0b 3s,consistent
+L11a77{1},0,0,1,1b 3s,consistent
+L11a78{0},0,0,1,1b 3s,consistent
+L11a78{1},0,0,1,0b 3s,consistent
+L11a79{0},0,0,1,0b 3s,consistent
+L11a79{1},2,2,2,0s 1s 2b 4b,consistent
+L11a7{0},1,1,1,4s 10b,consistent
+L11a7{1},1,1,1,0s 2b,consistent
+L11a80{0},1,0,1,0b 2s 3b,consistent
+L11a80{1},2,2,2,0s 1s 8s,consistent
+L11a81{0},2,2,2,0b 1b 2s 3b,consistent
+L11a81{1},1,0,1,0b 7s,consistent
+L11a82{0},1,0,1,0b 2b 4s,consistent
+L11a82{1},1,1,2,0s 1s 4s,consistent
+L11a83{0},1,1,2,0s 1s 3s,consistent
+L11a83{1},1,1,2,0s 1s 3s,consistent
+L11a84{0},0,0,2,0s 1s 4s,consistent
+L11a84{1},2,2,2,0s 1s 4s,consistent
+L11a85{0},2,2,2,0b 4s 7s,consistent
+L11a85{1},0,0,2,0b 2s 5s 6b,consistent
+L11a86{0},1,1,2,0s 1s 5s,consistent
+L11a86{1},1,0,2,0s 1s 5s,consistent
+L11a87{0},1,0,1,0b 4s,consistent
+L11a87{1},1,1,1,0b 6s,consistent
+L11a88{0},1,0,1,0b 3s,consistent
+L11a88{1},2,2,2,0s 1s 4s,consistent
+L11a89{0},1,1,1,0b 6s,consistent
+L11a89{1},0,0,2,0s 1s 6s,consistent
+L11a8{0},0,0,2,1s 5s,consistent
+L11a8{1},0,0,2,1s 5s,consistent
+L11a90{0},1,1,2,0s 1s 8s,consistent
+L11a90{1},1,1,2,0s 1s 8s,consistent
+L11a91{0},1,0,1,0b 3s,consistent
+L11a91{1},1,0,1,0b 7s,consistent
+L11a92{0},1,1,2,0b 2s 6s,consistent
+L11a92{1},1,0,1,0b 5s,consistent
+L11a93{0},1,1,2,0b 5s 6s,consistent
+L11a93{1},1,1,2,0s 2s 9b,consistent
+L11a94{0},0,0,2,0s 1s 2s,consistent
+L11a94{1},0,0,2,0s 1s 2s,consistent
+L11a95{0},1,1,1,0b 3s,consistent
+L11a95{1},1,1,1,1b 3s,consistent
+L11a96{0},1,0,1,0b 6s,consistent
+L11a96{1},1,0,1,1b 6s,consistent
+L11a97{0},2,2,2,0b 1b 3s 6b,consistent
+L11a97{1},1,0,1,0b 2s,consistent
+L11a98{0},1,0,2,0s 2s 6s,consistent
+L11a98{1},2,2,2,0s 2s 6s,consistent
+L11a99{0},0,0,1,0s 5b,consistent
+L11a99{1},1,1,2,0b 1s 2s,consistent
+L11a9{0},1,0,1,0b 3b 10s,consistent
+L11a9{1},1,0,1,0s 3b 10b,consistent
+L11n100{0},1,1,1,0b 2s 3b,consistent
+L11n100{1},0,0,0,0b 4b,consistent
+L11n101{0},1,0,1,0b 3s,consistent
+L11n101{1},1,1,2,0s 1s 2s,consistent
+L11n102{0},1,1,1,0b 3s,consistent
+L11n102{1},1,1,1,1b 3s,consistent
+L11n103{0},2,2,2,0b 1b 2b 3s,consistent
+L11n103{1},1,0,1,0b 5s,consistent
+L11n104{0},1,1,2,0s 1s 2s,consistent
+L11n104{1},1,0,1,0b 2s,consistent
+L11n105{0},1,1,1,0b 2s 3b,consistent
+L11n105{1},1,1,1,1b 2s 3b,consistent
+L11n106{0},2,2,2,0s 1s 8s,consistent
+L11n106{1},0,0,0,0b 3b,consistent
+L11n107{0},1,1,1,1b 2s,consistent
+L11n107{1},1,1,1,0b 2s,consistent
+L11n108{0},0,0,1,0b 2s,consistent
+L11n108{1},3,3,3,0s 1s 2s 5s,consistent
+L11n109{0},2,2,2,0s 1s 4s,consistent
+L11n109{1},0,0,0,0b 2b,consistent
+L11n10{0},3,3,3,0b 1s 5s 9s,consistent
+L11n10{1},1,1,1,0b 5s,consistent
+L11n110{0},1,0,1,0b 3s,consistent
+L11n110{1},1,1,1,0b 6s,consistent
+L11n111{0},2,2,2,0b 2s 7s,consistent
+L11n111{1},0,0,1,0b 4s,consistent
+L11n112{0},"[0,1]",0,1,0b 6s,consistent
+L11n112{1},0,0,1,0b 4s,consistent
+L11n113{0},0,0,1,0b 4s,consistent
+L11n113{1},"[0,1]",0,1,1b 4s,consistent
+L11n114{0},1,1,1,1b 3s,consistent
+L11n114{1},1,1,1,0b 3s,consistent
+L11n115{0},0,0,1,0b 2s,consistent
+L11n115{1},2,2,2,0b 6s 7s,consistent
+L11n116{0},1,1,1,0b 3s,consistent
+L11n116{1},1,0,1,0s 5b,consistent
+L11n117{0},1,0,1,0b 1b 3b,consistent
+L11n117{1},1,1,1,0s 5b,consistent
+L11n118{0},0,0,1,4s,consistent
+L11n118{1},"[0,1]",0,1,4s,consistent
+L11n119{0},1,1,1,1b 2s,consistent
+L11n119{1},1,1,1,0b 2s,consistent
+L11n11{0},1,1,1,0b 5s,consistent
+L11n11{1},1,1,1,2b 5s,consistent
+L11n120{0},0,0,1,0b 2s,consistent
+L11n120{1},2,2,2,0s 1s 4s,consistent
+L11n121{0},0,0,1,0b 2s,consistent
+L11n121{1},3,3,3,0s 1s 2s 5s,consistent
+L11n122{0},0,0,0,0b 2b,consistent
+L11n122{1},2,2,2,0s 1s 2s,consistent
+L11n123{0},2,2,2,0b 1b 2s 3b,consistent
+L11n123{1},1,0,1,0b 3s,consistent
+L11n124{0},0,0,1,1b 8s,consistent
+L11n124{1},0,0,1,0b 8s,consistent
+L11n125{0},0,0,1,0b 8s,consistent
+L11n125{1},1,1,1,0b 3s,consistent
+L11n126{0},0,0,0,1b 4b,consistent
+L11n126{1},0,0,1,1s 4b,consistent
+L11n127{0},0,0,0,1b 7b,consistent
+L11n127{1},1,1,1,0s 1b,consistent
+L11n128{0},1,1,1,1s 10s,consistent
+L11n128{1},0,0,0,4b,consistent
+L11n129{0},1,0,1,0s 1b,consistent
+L11n129{1},0,0,0,4b,consistent
+L11n12{0},2,2,2,1s 5s,consistent
+L11n12{1},2,2,2,1s 5s,consistent
+L11n130{0},1,1,1,0b 9s,consistent
+L11n130{1},0,0,0,4b 6b,consistent
+L11n131{0},0,0,0,1b 4b,consistent
+L11n131{1},1,1,1,0b 7s,consistent
+L11n132{0},2,2,2,0b 1s 2s,consistent
+L11n132{1},0,0,0,3b,consistent
+L11n133{0},4,4,,,no surface found
+L11n133{1},0,0,0,3b,consistent
+L11n134{0},0,0,0,1b 3b,consistent
+L11n134{1},1,1,1,0s 7s,consistent
+L11n135{0},0,0,0,9b,consistent
+L11n135{1},1,1,1,0b 7s,consistent
+L11n136{0},0,0,0,3b,consistent
+L11n136{1},3,3,3,0b 1s 2s 7s,consistent
+L11n137{0},1,1,1,0s 1s,consistent
+L11n137{1},0,0,1,0s 1s,consistent
+L11n138{0},0,0,0,2s,consistent
+L11n138{1},0,0,0,2s,consistent
+L11n139{0},0,0,0,3b,consistent
+L11n139{1},1,1,1,0s 1s,consistent
+L11n13{0},2,2,2,0b 1s 9s,consistent
+L11n13{1},0,0,0,0b,consistent
+L11n140{0},1,1,1,0s 2b,consistent
+L11n140{1},1,0,1,0b 1s,consistent
+L11n141{0},3,3,3,0s 1s 2s 3s,consistent
+L11n141{1},0,0,0,0b,consistent
+L11n142{0},0,0,0,0b 6b,consistent
+L11n142{1},1,0,1,0s 3b,consistent
+L11n143{0},0,0,1,0s 3b,consistent
+L11n143{1},0,0,0,0b,consistent
+L11n144{0},0,0,0,10b,consistent
+L11n144{1},2,2,2,0b 1s 3s,consistent
+L11n145{0},1,1,1,1s 3b,consistent
+L11n145{1},0,0,1,0b 2s,consistent
+L11n146{0},0,0,0,0b,consistent
+L11n146{1},1,1,1,3s 5s,consistent
+L11n147{0},2,2,2,0s 1s 5b,consistent
+L11n147{1},1,1,1,3s 10b,consistent
+L11n148{0},0,0,0,6b,consistent
+L11n148{1},3,3,3,0b 1s 3s 6s,consistent
+L11n149{0},1,1,1,0b 8s,consistent
+L11n149{1},1,1,1,0s 4b,consistent
+L11n14{0},0,0,0,0b,consistent
+L11n14{1},0,0,0,2b,consistent
+L11n150{0},1,1,1,0s 8s,consistent
+L11n150{1},0,0,0,10b,consistent
+L11n151{0},3,3,3,0b 1s 4s 8s,consistent
+L11n151{1},0,0,0,6b,consistent
+L11n152{0},0,0,0,4b 5b,consistent
+L11n152{1},1,1,1,0s 4b,consistent
+L11n153{0},1,1,1,0s 1b,consistent
+L11n153{1},0,0,0,4b 5b,consistent
+L11n154{0},2,2,2,0s 1b 3s,consistent
+L11n154{1},1,1,2,0s 3s 4s,consistent
+L11n155{0},2,2,2,0s 1b 3s,consistent
+L11n155{1},1,1,1,3s 4b 10b,consistent
+L11n156{0},0,0,0,4b 10b,consistent
+L11n156{1},2,2,2,0b 3s 7s,consistent
+L11n157{0},0,0,1,3s 9b,consistent
+L11n157{1},1,1,1,0b 3s,consistent
+L11n158{0},0,0,0,3b,consistent
+L11n158{1},2,2,2,0s 2b 5s,consistent
+L11n159{0},2,2,2,1s 2s 4s,consistent
+L11n159{1},1,1,1,0b 1s,consistent
+L11n15{0},1,1,1,1s,consistent
+L11n15{1},1,1,1,1s,consistent
+L11n160{0},0,0,0,0s,consistent
+L11n160{1},0,0,0,0s,consistent
+L11n161{0},1,0,1,0s 1s,consistent
+L11n161{1},0,0,0,0b 8b,consistent
+L11n162{0},0,0,0,0b 2b,consistent
+L11n162{1},3,3,3,0s 1b 2s 6s,consistent
+L11n163{0},1,1,1,0b 3s,consistent
+L11n163{1},1,1,1,0b 1s 2b,consistent
+L11n164{0},0,0,0,0b 2b,consistent
+L11n164{1},2,2,2,0s 1s 3s,consistent
+L11n165{0},3,3,3,0b 1s 2s 7s,consistent
+L11n165{1},0,0,0,3b 7b,consistent
+L11n166{0},0,0,1,0s 1b 4b,consistent
+L11n166{1},2,2,2,0b 3s 6s,consistent
+L11n167{0},2,2,2,0s 1s 3s,consistent
+L11n167{1},0,0,1,0b 3s,consistent
+L11n168{0},1,1,1,0s 1b 4b,consistent
+L11n168{1},1,1,1,0b 3s,consistent
+L11n169{0},4,4,,,no surface found
+L11n169{1},0,0,1,0b 4s,consistent
+L11n16{0},3,3,3,0b 1s 3s 6s,consistent
+L11n16{1},1,1,1,0b 6s,consistent
+L11n170{0},0,0,0,2b 10b,consistent
+L11n170{1},1,1,1,0b 1b 3b,consistent
+L11n171{0},0,0,1,1s 3b,consistent
+L11n171{1},1,1,1,3s 8s,consistent
+L11n172{0},0,0,0,0b 8b,consistent
+L11n172{1},1,1,1,4s 9b,consistent
+L11n173{0},0,0,1,1s 2s,consistent
+L11n173{1},0,0,1,0b 8s,consistent
+L11n174{0},2,2,2,0b 1s 3s,consistent
+L11n174{1},0,0,0,0b,consistent
+L11n175{0},1,1,1,0b 2s,consistent
+L11n175{1},1,1,1,0b 3s,consistent
+L11n176{0},3,3,3,0b 1s 2s 3s,consistent
+L11n176{1},0,0,1,0b 1s,consistent
+L11n177{0},1,1,1,4s 5s,consistent
+L11n177{1},0,0,1,0b 3s,consistent
+L11n178{0},0,0,0,0b,consistent
+L11n178{1},0,0,0,4s,consistent
+L11n179{0},0,0,1,0s 1b,consistent
+L11n179{1},0,0,1,0s 5b,consistent
+L11n17{0},1,1,1,0b 6s,consistent
+L11n17{1},1,1,1,2b 6s,consistent
+L11n180{0},1,1,1,0b 2s,consistent
+L11n180{1},2,2,2,0b 2s 3s,consistent
+L11n181{0},0,0,0,1b,consistent
+L11n181{1},3,3,3,0s 1s 2s 3s,consistent
+L11n182{0},1,0,1,0s 4b,consistent
+L11n182{1},2,2,2,0b 1b 2b 4s,consistent
+L11n183{0},1,1,1,0b 6s,consistent
+L11n183{1},0,0,1,2b 6s,consistent
+L11n184{0},1,0,1,0s 2b,consistent
+L11n184{1},2,2,2,0s 1s 2b,consistent
+L11n185{0},0,0,1,1s 4s,consistent
+L11n185{1},1,0,1,0b 5s,consistent
+L11n186{0},0,0,0,0s,consistent
+L11n186{1},0,0,0,0s,consistent
+L11n187{0},1,1,1,1s 4s,consistent
+L11n187{1},0,0,1,1s 4s,consistent
+L11n188{0},1,1,1,0b 4s,consistent
+L11n188{1},1,0,1,3s 10b,consistent
+L11n189{0},1,0,1,0s 1b,consistent
+L11n189{1},3,3,3,0b 1s 2s 5s,consistent
+L11n18{0},1,1,1,0b 6s,consistent
+L11n18{1},1,1,1,4b 6s,consistent
+L11n190{0},1,1,1,0b 5s,consistent
+L11n190{1},1,1,1,2s 4b,consistent
+L11n191{0},1,1,2,0b 2s 6s,consistent
+L11n191{1},2,2,2,0b 1s 2s,consistent
+L11n192{0},0,0,0,9s,consistent
+L11n192{1},0,0,0,9s,consistent
+L11n193{0},1,1,1,0b 8s,consistent
+L11n193{1},1,1,2,0b 1s 2s,consistent
+L11n194{0},0,0,0,0b 2b,consistent
+L11n194{1},1,0,1,0b 9s,consistent
+L11n195{0},1,1,1,0s 1b,consistent
+L11n195{1},1,1,1,0b 1s,consistent
+L11n196{0},0,0,1,0b 4s,consistent
+L11n196{1},2,2,2,0s 1s 7s,consistent
+L11n197{0},1,1,1,0s 1b,consistent
+L11n197{1},0,0,1,0s 4b,consistent
+L11n198{0},0,0,0,3b,consistent
+L11n198{1},1,1,1,0s 1b,consistent
+L11n199{0},3,3,3,0b 1s 2s 4s,consistent
+L11n199{1},1,1,1,0s 1b,consistent
+L11n19{0},3,3,3,0b 1s 7s 8s,consistent
+L11n19{1},1,1,1,0b 1s,consistent
+L11n1{0},2,2,2,0b 1s 3s,consistent
+L11n1{1},1,0,1,0b 5s,consistent
+L11n200{0},0,0,0,0b 1b,consistent
+L11n200{1},1,1,1,0s 1s,consistent
+L11n201{0},0,0,0,3b,consistent
+L11n201{1},3,3,3,0s 1b 2s 3s,consistent
+L11n202{0},1,0,1,0s 3s,consistent
+L11n202{1},1,0,1,0s 3s,consistent
+L11n203{0},0,0,0,3b,consistent
+L11n203{1},0,0,0,0b 8b,consistent
+L11n204{0},4,4,,,no surface found
+L11n204{1},0,0,0,0b,consistent
+L11n205{0},1,1,1,0s 4b,consistent
+L11n205{1},3,3,3,0s 1b 2s 5s,consistent
+L11n206{0},1,0,1,8s,consistent
+L11n206{1},1,0,1,8s,consistent
+L11n207{0},1,1,1,0s 3s,consistent
+L11n207{1},1,0,1,0s 3s,consistent
+L11n208{0},1,1,1,0s 5b,consistent
+L11n208{1},0,0,0,0b,consistent
+L11n209{0},1,1,1,0s 1s,consistent
+L11n209{1},0,0,0,0b 10b,consistent
+L11n20{0},1,1,1,0b 7s,consistent
+L11n20{1},1,1,1,2b 7s,consistent
+L11n210{0},1,1,1,0s 5b,consistent
+L11n210{1},2,2,2,0b 3s 4s,consistent
+L11n211{0},1,1,1,0s 5b,consistent
+L11n211{1},2,2,2,0b 1s 5s,consistent
+L11n212{0},1,1,1,0s 6b,consistent
+L11n212{1},2,2,2,0b 1s 3s,consistent
+L11n213{0},2,2,2,0s 1s 2b,consistent
+L11n213{1},0,0,1,0b 4s,consistent
+L11n214{0},2,2,2,0s 1b 7s,consistent
+L11n214{1},1,0,1,0b 5s,consistent
+L11n215{0},1,1,1,0s 1b,consistent
+L11n215{1},1,0,1,0s 5b,consistent
+L11n216{0},0,0,0,2b,consistent
+L11n216{1},0,0,1,0s 3s,consistent
+L11n217{0},1,0,1,0b 5s,consistent
+L11n217{1},1,0,1,2s 6s,consistent
+L11n218{0},1,0,1,7s,consistent
+L11n218{1},1,0,1,7s,consistent
+L11n219{0},0,0,0,5b,consistent
+L11n219{1},0,0,0,0b,consistent
+L11n21{0},1,1,1,0b 1b 3b,consistent
+L11n21{1},1,1,1,1b 3b 4b,consistent
+L11n220{0},3,3,3,0s 1s 2b 3s,consistent
+L11n220{1},0,0,0,0b,consistent
+L11n221{0},1,0,1,0s 1b,consistent
+L11n221{1},1,1,1,0b 9s,consistent
+L11n222{0},4,4,,,no surface found
+L11n222{1},1,0,1,0b 3s,consistent
+L11n223{0},1,1,1,4s 7b,consistent
+L11n223{1},1,1,1,4s 6b,consistent
+L11n224{0},3,3,3,0b 1s 2s 4s,consistent
+L11n224{1},1,1,1,0b 1s,consistent
+L11n225{0},1,1,1,0b 1s 3b,consistent
+L11n225{1},1,1,2,1s 2s 7s,consistent
+L11n226{0},1,1,1,5s,consistent
+L11n226{1},1,1,1,5s,consistent
+L11n227{0},1,1,1,1b 4s,consistent
+L11n227{1},1,1,1,0s 1b,consistent
+L11n228{0},0,0,1,0s 8b,consistent
+L11n228{1},1,1,1,0s 5b,consistent
+L11n229{0},3,3,3,0s 1s 2s 3s,consistent
+L11n229{1},0,0,0,0b,consistent
+L11n22{0},1,1,2,0b 1s 5s,consistent
+L11n22{1},1,1,1,0b 3s,consistent
+L11n230{0},1,0,1,0b 4s,consistent
+L11n230{1},1,1,2,0b 1s 2s,consistent
+L11n231{0},1,1,1,2b 6s,consistent
+L11n231{1},0,0,0,3b,consistent
+L11n232{0},0,0,0,6b,consistent
+L11n232{1},2,2,2,1s 3s 4b,consistent
+L11n233{0},4,4,,,no surface found
+L11n233{1},1,0,1,0s 4b,consistent
+L11n234{0},1,0,1,0b 9s,consistent
+L11n234{1},1,0,1,0b 2s,consistent
+L11n235{0},2,2,2,0s 1b 2s,consistent
+L11n235{1},2,2,2,0s 1s 2b,consistent
+L11n236{0},3,3,3,0s 1s 2s 6s,consistent
+L11n236{1},1,1,1,0s 2b,consistent
+L11n237{0},2,2,2,0s 1s 2b,consistent
+L11n237{1},2,2,2,0s 1b 2s,consistent
+L11n238{0},1,0,1,0b 6s,consistent
+L11n238{1},1,1,1,0b 2s,consistent
+L11n239{0},0,0,1,0b 2s,consistent
+L11n239{1},2,2,2,0b 2s 6s,consistent
+L11n23{0},1,0,1,0b 3s,consistent
+L11n23{1},1,0,1,2b 3s,consistent
+L11n240{0},0,0,1,0b 2s,consistent
+L11n240{1},0,0,1,0b 7s,consistent
+L11n241{0},1,1,1,1b 6s,consistent
+L11n241{1},1,1,1,0b 6s,consistent
+L11n242{0},0,0,1,0b 2s,consistent
+L11n242{1},0,0,1,1b 2s,consistent
+L11n243{0},0,0,1,0b 5s,consistent
+L11n243{1},2,2,2,0b 2s 4s,consistent
+L11n244{0},1,1,1,6s,consistent
+L11n244{1},1,1,1,6s,consistent
+L11n245{0},1,0,1,0b 2s,consistent
+L11n245{1},1,0,1,0s 5s,consistent
+L11n246{0},0,0,0,0b 7b,consistent
+L11n246{1},1,1,1,0s 7s,consistent
+L11n247{0},"[0,1]",0,1,1s,consistent
+L11n247{1},"[0,1]",0,1,1s,consistent
+L11n248{0},1,0,1,2b 3s,consistent
+L11n248{1},1,0,1,0s 7b,consistent
+L11n249{0},1,0,1,0b 5s,consistent
+L11n249{1},1,1,1,0b 6s,consistent
+L11n24{0},0,0,0,0b 3b,consistent
+L11n24{1},0,0,0,3b 4b,consistent
+L11n250{0},1,1,1,1s 2s,consistent
+L11n250{1},0,0,0,1b,consistent
+L11n251{0},1,0,1,0s 7s,consistent
+L11n251{1},1,0,1,0s 7s,consistent
+L11n252{0},2,2,2,0b 1s 2s,consistent
+L11n252{1},3,3,3,0s 1s 2b 3s,consistent
+L11n253{0},3,3,3,0b 1s 2s 3s,consistent
+L11n253{1},2,2,2,0s 1s 2b,consistent
+L11n254{0},4,4,,,no surface found
+L11n254{1},1,1,1,0b 4s,consistent
+"L11n255{0,0}",1,1,1,0b 2s 7b,consistent
+"L11n255{0,1}",1,1,1,0b 1b 2s,consistent
+"L11n255{1,0}",1,0,1,0b 1b 3s,consistent
+"L11n255{1,1}",1,1,1,1b 2s 7b,consistent
+"L11n256{0,0}","[0,1]",0,1,0b 4s,consistent
+"L11n256{0,1}","[0,1]",0,1,0b 4s,consistent
+"L11n256{1,0}",2,2,2,0b 1b 2s 4s,consistent
+"L11n256{1,1}","[0,1]",0,1,1b 4s,consistent
+"L11n257{0,0}",1,1,1,0b 4s,consistent
+"L11n257{0,1}",1,1,1,0b 4s,consistent
+"L11n257{1,0}",1,1,1,1b 4s,consistent
+"L11n257{1,1}",0,0,0,0b 1b 2b,consistent
+"L11n258{0,0}","[0,1]",0,1,0b 1b 5s,consistent
+"L11n258{0,1}",2,2,2,0s 1s 2s 6s,consistent
+"L11n258{1,0}","[0,1]",0,1,0b 2b 5s,consistent
+"L11n258{1,1}","[0,1]",0,1,0b 1b 5s,consistent
+"L11n259{0,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L11n259{0,1}",0,0,0,0b 1b 4b,consistent
+"L11n259{1,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L11n259{1,1}","[0,1]",0,1,0s 1s 2s,consistent
+L11n25{0},1,0,1,3s 4b,consistent
+L11n25{1},1,0,1,0b 3s,consistent
+"L11n260{0,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L11n260{0,1}",1,1,1,0s 1s 2s,consistent
+"L11n260{1,0}","[0,1]",0,1,0s 1s 2s,consistent
+"L11n260{1,1}","[0,1]",0,1,0s 1s 2s,consistent
+"L11n261{0,0}",1,1,1,1b 2b 5s,consistent
+"L11n261{0,1}",0,0,0,0b 1b 4b,consistent
+"L11n261{1,0}",1,1,1,0b 1b 5s,consistent
+"L11n261{1,1}",1,1,1,0b 2b 5s,consistent
+"L11n262{0,0}",2,2,2,0s 1s 2s 6s,consistent
+"L11n262{0,1}",0,0,0,0b 1b 4b,consistent
+"L11n262{1,0}",0,0,0,0b 1b 4b,consistent
+"L11n262{1,1}",0,0,0,0b 2b 4b,consistent
+"L11n263{0,0}",1,0,1,0s 1s 2s,consistent
+"L11n263{0,1}",0,0,1,1b 6s,consistent
+"L11n263{1,0}",0,0,1,0b 6s,consistent
+"L11n263{1,1}",0,0,1,0b 6s,consistent
+"L11n264{0,0}",1,1,1,0s 1s 2s,consistent
+"L11n264{0,1}",0,0,0,0b 1b 4b,consistent
+"L11n264{1,0}",0,0,0,0b 1b 4b,consistent
+"L11n264{1,1}",0,0,0,0b 2b 4b,consistent
+"L11n265{0,0}",1,1,1,1b 2b 5s,consistent
+"L11n265{0,1}",1,0,1,0b 1b 4s 8b,consistent
+"L11n265{1,0}",1,1,1,0b 1b 5s,consistent
+"L11n265{1,1}",1,1,1,0b 2b 5s,consistent
+"L11n266{0,0}",0,0,1,0b 1b 5s,consistent
+"L11n266{0,1}",3,3,,,no surface found
+"L11n266{1,0}",0,0,1,0b 2b 5s,consistent
+"L11n266{1,1}",0,0,1,0b 1b 5s,consistent
+"L11n267{0,0}",0,0,1,0b 1b 5s,consistent
+"L11n267{0,1}",2,2,2,1b 2s 3b 5s,consistent
+"L11n267{1,0}",2,2,2,0b 2s 3b 5s,consistent
+"L11n267{1,1}",2,2,2,0s 1b 5s 9b,consistent
+"L11n268{0,0}",1,1,1,1b 2b 4s,consistent
+"L11n268{0,1}",0,0,1,0b 1b 5s,consistent
+"L11n268{1,0}",1,1,1,0b 1b 4s,consistent
+"L11n268{1,1}",1,1,1,0b 2b 4s,consistent
+"L11n269{0,0}","[0,1]",1,1,0b 1b 4s,consistent
+"L11n269{0,1}",3,3,,,no surface found
+"L11n269{1,0}","[0,1]",1,1,0b 2b 4s,consistent
+"L11n269{1,1}","[0,1]",1,1,0b 1b 4s,consistent
+L11n26{0},2,2,2,0s 1b 3b 4s,consistent
+L11n26{1},1,0,1,0b 3s,consistent
+"L11n270{0,0}",1,0,1,0b 1b 4s,consistent
+"L11n270{0,1}",2,2,2,1b 2s 3b 4s,consistent
+"L11n270{1,0}",2,2,2,0b 2s 3b 4s,consistent
+"L11n270{1,1}",2,2,2,0s 1b 4s 9b,consistent
+"L11n271{0,0}",0,0,0,1b 2b,consistent
+"L11n271{0,1}",1,0,1,0b 1b 4s,consistent
+"L11n271{1,0}",0,0,0,0b 1b,consistent
+"L11n271{1,1}",0,0,0,0b 2b,consistent
+"L11n272{0,0}",0,0,0,0b 1b,consistent
+"L11n272{0,1}",2,2,2,0b 1b 2s 3s,consistent
+"L11n272{1,0}",0,0,0,0b 2b,consistent
+"L11n272{1,1}",0,0,0,0b 1b,consistent
+"L11n273{0,0}",0,0,0,0b 1b,consistent
+"L11n273{0,1}",1,1,1,1b 2s 3b,consistent
+"L11n273{1,0}",1,1,1,0b 2s 3b,consistent
+"L11n273{1,1}",1,1,1,0s 1b 9b,consistent
+"L11n274{0,0}",1,1,1,0b 5s 10b,consistent
+"L11n274{0,1}","[0,1]",1,1,1b 6s,consistent
+"L11n274{1,0}","[0,1]",1,1,1b 6s,consistent
+"L11n274{1,1}",0,0,0,0b 1b,consistent
+"L11n275{0,0}",0,0,0,0b 1b,consistent
+"L11n275{0,1}",0,0,1,0b 1s 5b,consistent
+"L11n275{1,0}",2,2,2,0s 1b 2s 6s,consistent
+"L11n275{1,1}",0,0,0,1b 3b,consistent
+"L11n276{0,0}",3,3,,,no surface found
+"L11n276{0,1}",0,0,0,1b,consistent
+"L11n276{1,0}",0,0,0,1b,consistent
+"L11n276{1,1}",0,0,1,0b 1s 5b,consistent
+"L11n277{0,0}",1,1,1,0b 1s 5b,consistent
+"L11n277{0,1}",0,0,0,0b 1b,consistent
+"L11n277{1,0}",0,0,0,0b 5b,consistent
+"L11n277{1,1}",1,1,1,1s 3b 5b,consistent
+"L11n278{0,0}",0,0,0,0b 5b,consistent
+"L11n278{0,1}",0,0,0,1b,consistent
+"L11n278{1,0}",0,0,0,1b,consistent
+"L11n278{1,1}",1,1,1,0s 3s 5b,consistent
+"L11n279{0,0}",0,0,1,4b 6s,consistent
+"L11n279{0,1}",0,0,0,0b 1b,consistent
+"L11n279{1,0}",1,1,1,0s 1b 2s,consistent
+"L11n279{1,1}",0,0,1,4b 6s,consistent
+L11n27{0},1,1,1,0b 3s,consistent
+L11n27{1},1,1,1,1b 3b,consistent
+"L11n280{0,0}",0,0,0,0b 4b,consistent
+"L11n280{0,1}",1,1,1,1s 2b 5b,consistent
+"L11n280{1,0}",1,1,1,0b 1s 5b,consistent
+"L11n280{1,1}",0,0,0,2b 3b,consistent
+"L11n281{0,0}",1,1,1,0b 1s 5b,consistent
+"L11n281{0,1}",1,0,1,1b 4s,consistent
+"L11n281{1,0}",1,0,1,1b 4s,consistent
+"L11n281{1,1}",1,1,1,1s 2b 5b,consistent
+"L11n282{0,0}",1,0,1,2b 7s,consistent
+"L11n282{0,1}",1,0,1,1b 4s,consistent
+"L11n282{1,0}",1,0,1,0b 7s,consistent
+"L11n282{1,1}",1,0,1,0b 7s,consistent
+"L11n283{0,0}",0,0,0,1b 2b 5b,consistent
+"L11n283{0,1}",0,0,0,2b 5b,consistent
+"L11n283{1,0}",0,0,0,0b 5b,consistent
+"L11n283{1,1}",0,0,0,0b 1b 5b,consistent
+"L11n284{0,0}",1,1,1,1s 2b 7s,consistent
+"L11n284{0,1}",0,0,0,2b 5b,consistent
+"L11n284{1,0}",0,0,0,0b 5b,consistent
+"L11n284{1,1}",1,1,1,0b 1s 7s,consistent
+"L11n285{0,0}",1,1,2,0s 1s 2b 6s,consistent
+"L11n285{0,1}",0,0,0,3b 7s,consistent
+"L11n285{1,0}",0,0,0,0b 7s,consistent
+"L11n285{1,1}",0,0,0,0b 7s,consistent
+"L11n286{0,0}",0,0,0,0b 7s,consistent
+"L11n286{0,1}",0,0,0,0b 7s,consistent
+"L11n286{1,0}",0,0,1,0b 1s 6s,consistent
+"L11n286{1,1}",0,0,0,3b 7s,consistent
+"L11n287{0,0}",1,0,1,0b 6s,consistent
+"L11n287{0,1}",1,0,1,0b 6s,consistent
+"L11n287{1,0}",1,0,1,2b 6s,consistent
+"L11n287{1,1}",1,0,1,2b 6s,consistent
+"L11n288{0,0}",2,2,2,0s 1s 2b 3b,consistent
+"L11n288{0,1}",1,1,1,2s 3b 5s,consistent
+"L11n288{1,0}",1,1,1,0b 5s 6s,consistent
+"L11n288{1,1}",0,0,0,0b 1b,consistent
+"L11n289{0,0}",0,0,0,0b 1b,consistent
+"L11n289{0,1}",1,1,1,0b 5s 6s,consistent
+"L11n289{1,0}",0,0,1,0b 1s 5s,consistent
+"L11n289{1,1}",0,0,0,1b 3b,consistent
+L11n28{0},1,1,2,1s 3s,consistent
+L11n28{1},1,1,2,1s 3s,consistent
+"L11n290{0,0}",0,0,0,0b 4b,consistent
+"L11n290{0,1}",0,0,0,0b 6b,consistent
+"L11n290{1,0}",0,0,0,2b 6b,consistent
+"L11n290{1,1}",0,0,0,2b 3b,consistent
+"L11n291{0,0}",0,0,0,0b 8s,consistent
+"L11n291{0,1}",0,0,0,0b 8s,consistent
+"L11n291{1,0}",0,0,0,0b 7s,consistent
+"L11n291{1,1}",0,0,0,0b 7s,consistent
+"L11n292{0,0}",0,0,0,0b 7s,consistent
+"L11n292{0,1}",0,0,0,0b 7s,consistent
+"L11n292{1,0}",1,1,1,0s 2b 8s,consistent
+"L11n292{1,1}",0,0,0,3b 7s,consistent
+"L11n293{0,0}",0,0,0,0b 5b,consistent
+"L11n293{0,1}",0,0,0,0b 8b 9b,consistent
+"L11n293{1,0}",0,0,0,0b 1b 3b,consistent
+"L11n293{1,1}",0,0,0,0b 8b,consistent
+"L11n294{0,0}",2,2,2,1b 2s 3s 5s,consistent
+"L11n294{0,1}",0,0,0,0b 1b,consistent
+"L11n294{1,0}",1,1,1,0s 1s 3b,consistent
+"L11n294{1,1}",2,2,2,0b 2s 3s 5s,consistent
+"L11n295{0,0}",0,0,1,3b 5s,consistent
+"L11n295{0,1}",0,0,1,0s 1s 4b,consistent
+"L11n295{1,0}",1,1,1,0s 1s 4b,consistent
+"L11n295{1,1}",0,0,1,3b 5s,consistent
+"L11n296{0,0}",0,0,0,8b,consistent
+"L11n296{0,1}",2,2,2,0b 1b 2s 4s,consistent
+"L11n296{1,0}",0,0,1,0b 2s 3s,consistent
+"L11n296{1,1}",0,0,0,8b,consistent
+"L11n297{0,0}",0,0,0,4b,consistent
+"L11n297{0,1}",0,0,0,0b 1b,consistent
+"L11n297{1,0}",0,0,1,0s 1s 3b,consistent
+"L11n297{1,1}",0,0,0,4b,consistent
+"L11n298{0,0}",0,0,0,1b 5s,consistent
+"L11n298{0,1}",0,0,1,0b 2s 4s,consistent
+"L11n298{1,0}",0,0,0,0b 5s,consistent
+"L11n298{1,1}",0,0,0,0b 5s,consistent
+"L11n299{0,0}",0,0,0,0b 5s,consistent
+"L11n299{0,1}",0,0,0,0b 5s,consistent
+"L11n299{1,0}",0,0,0,1b 5s,consistent
+"L11n299{1,1}",1,1,1,0b 4s 8b,consistent
+L11n29{0},2,2,2,0s 1b 3b 4s,consistent
+L11n29{1},0,0,1,0b 5s,consistent
+L11n2{0},1,0,1,0b 5s,consistent
+L11n2{1},1,0,1,0b 9s,consistent
+"L11n300{0,0}",0,0,0,0s 1s,consistent
+"L11n300{0,1}",0,0,0,0s 1s,consistent
+"L11n300{1,0}",0,0,0,0s 1s,consistent
+"L11n300{1,1}",0,0,0,0s 1s,consistent
+"L11n301{0,0}",1,1,1,1b 2s 5s,consistent
+"L11n301{0,1}",0,0,1,0b 1b 3s,consistent
+"L11n301{1,0}",0,0,1,0b 1b 2s,consistent
+"L11n301{1,1}",1,1,1,0b 2s 5s,consistent
+"L11n302{0,0}",0,0,0,0b 1b,consistent
+"L11n302{0,1}",2,2,2,0s 1s 2s 4b,consistent
+"L11n302{1,0}",0,0,0,0b 5b,consistent
+"L11n302{1,1}",0,0,0,0b 1b,consistent
+"L11n303{0,0}",0,0,1,0b 2s 5s,consistent
+"L11n303{0,1}",0,0,0,1b 5b,consistent
+"L11n303{1,0}",0,0,0,0b 5b,consistent
+"L11n303{1,1}",3,3,,,no surface found
+"L11n304{0,0}",0,0,0,0b 1b,consistent
+"L11n304{0,1}",0,0,0,0b 5b,consistent
+"L11n304{1,0}",0,0,0,1b 5b,consistent
+"L11n304{1,1}",1,1,1,0s 1b 9b,consistent
+"L11n305{0,0}",0,0,0,0b 1b,consistent
+"L11n305{0,1}",1,1,1,1b 2s 4s,consistent
+"L11n305{1,0}",1,1,1,0b 2s 4s,consistent
+"L11n305{1,1}",0,0,1,0b 1b 4s,consistent
+"L11n306{0,0}",2,2,2,0b 2s 3s 5s,consistent
+"L11n306{0,1}",1,1,2,0b 1b 2s 3s,consistent
+"L11n306{1,0}",0,0,0,0b 5b,consistent
+"L11n306{1,1}",2,2,2,1b 2s 3s 5s,consistent
+"L11n307{0,0}",0,0,0,1b 2b,consistent
+"L11n307{0,1}",1,1,2,0s 1s 2s 4b,consistent
+"L11n307{1,0}",0,0,0,0b 2b 7b,consistent
+"L11n307{1,1}",0,0,0,0b 2b,consistent
+"L11n308{0,0}",0,0,0,0b 2b,consistent
+"L11n308{0,1}",0,0,0,0b 2b 7b,consistent
+"L11n308{1,0}",0,0,0,1b 2b 7b,consistent
+"L11n308{1,1}",2,2,2,0s 1s 2b 6s,consistent
+"L11n309{0,0}",0,0,0,0b 2s,consistent
+"L11n309{0,1}",0,0,0,0b 2s,consistent
+"L11n309{1,0}",0,0,0,1b 2s,consistent
+"L11n309{1,1}",1,1,1,0s 2b 9b,consistent
+L11n30{0},1,1,1,0b 1s,consistent
+L11n30{1},1,1,1,1s 2b,consistent
+"L11n310{0,0}",0,0,0,1b 3b 7b,consistent
+"L11n310{0,1}",0,0,1,0b 2s 4s,consistent
+"L11n310{1,0}",1,1,1,0b 1b 5s,consistent
+"L11n310{1,1}",0,0,0,0b 3b 7b,consistent
+"L11n311{0,0}",0,0,0,0b 3b 7b,consistent
+"L11n311{0,1}","[0,1]",0,1,5s 6b,consistent
+"L11n311{1,0}",0,0,1,5s 6b,consistent
+"L11n311{1,1}",2,2,2,0s 1s 2s 3s,consistent
+"L11n312{0,0}",1,1,1,0b 2b 7s,consistent
+"L11n312{0,1}",0,0,1,0b 1b 6s,consistent
+"L11n312{1,0}",0,0,0,0b 3b,consistent
+"L11n312{1,1}",1,1,1,1b 2b 7s,consistent
+"L11n313{0,0}",2,2,2,0s 1s 2b 4s,consistent
+"L11n313{0,1}",0,0,0,0b 3b,consistent
+"L11n313{1,0}",0,0,0,1b 3b,consistent
+"L11n313{1,1}",0,0,0,0b 3b,consistent
+"L11n314{0,0}",1,1,1,0b 1s 10b,consistent
+"L11n314{0,1}",0,0,1,0b 3s 8s,consistent
+"L11n314{1,0}",0,0,1,0b 2s 4s,consistent
+"L11n314{1,1}",0,0,0,0b 1b,consistent
+"L11n315{0,0}",0,0,0,0b 1b,consistent
+"L11n315{0,1}",1,1,1,0b 2s 4s,consistent
+"L11n315{1,0}",0,0,0,0b 3s,consistent
+"L11n315{1,1}",0,0,0,0b 1b,consistent
+"L11n316{0,0}",0,0,0,1b 2b,consistent
+"L11n316{0,1}",1,1,1,0s 1s 2b,consistent
+"L11n316{1,0}",0,0,0,0b 3s,consistent
+"L11n316{1,1}",0,0,0,0b 2b,consistent
+"L11n317{0,0}",0,0,1,2b 4s,consistent
+"L11n317{0,1}",0,0,1,0s 1s 2b,consistent
+"L11n317{1,0}",1,1,1,0s 1s 2b,consistent
+"L11n317{1,1}",0,0,1,2b 4s,consistent
+"L11n318{0,0}",1,1,1,0b 2s 4s,consistent
+"L11n318{0,1}",0,0,1,0s 1s 2b,consistent
+"L11n318{1,0}",0,0,1,0s 1s 2b,consistent
+"L11n318{1,1}",1,1,1,1b 2s 4s,consistent
+"L11n319{0,0}",0,0,1,0s 1s 4s,consistent
+"L11n319{0,1}",0,0,0,0b 7b,consistent
+"L11n319{1,0}",1,1,1,0s 1s 2b,consistent
+"L11n319{1,1}",0,0,1,0s 1s 4s,consistent
+L11n31{0},1,1,1,0b 9s,consistent
+L11n31{1},1,1,1,4b 9s,consistent
+"L11n320{0,0}",1,1,1,0b 1s 8s,consistent
+"L11n320{0,1}","[0,1]",0,1,1b 7s,consistent
+"L11n320{1,0}","[0,1]",0,1,0b 7s,consistent
+"L11n320{1,1}","[0,1]",0,1,0b 7s,consistent
+"L11n321{0,0}","[0,1]",0,1,0b 7s,consistent
+"L11n321{0,1}","[0,1]",0,1,0b 7s,consistent
+"L11n321{1,0}",1,1,1,0s 3s 8s,consistent
+"L11n321{1,1}","[0,1]",0,1,1b 7s,consistent
+"L11n322{0,0}",0,0,0,0b 1b,consistent
+"L11n322{0,1}",0,0,0,1s 2b,consistent
+"L11n322{1,0}",0,0,0,0b 1s,consistent
+"L11n322{1,1}",0,0,0,0b 1s,consistent
+"L11n323{0,0}",2,2,2,0b 1s 2s 3s,consistent
+"L11n323{0,1}","[0,1]",0,1,1b 6s,consistent
+"L11n323{1,0}","[0,1]",0,1,0b 7s,consistent
+"L11n323{1,1}","[0,1]",0,1,0b 7s,consistent
+"L11n324{0,0}","[0,1]",0,1,0b 7s,consistent
+"L11n324{0,1}","[0,1]",0,1,0b 7s,consistent
+"L11n324{1,0}",0,0,1,0b 1s 5s,consistent
+"L11n324{1,1}","[0,1]",0,1,1b 7s,consistent
+"L11n325{0,0}",0,0,0,0b 1s,consistent
+"L11n325{0,1}",0,0,0,0b 1s,consistent
+"L11n325{1,0}",0,0,0,1s 2b,consistent
+"L11n325{1,1}",0,0,0,1s 2b,consistent
+"L11n326{0,0}",0,0,1,0b 5s,consistent
+"L11n326{0,1}",0,0,0,2b 3b,consistent
+"L11n326{1,0}",0,0,0,0b 6b,consistent
+"L11n326{1,1}",1,1,1,0b 1b 6s,consistent
+"L11n327{0,0}","[0,1]",0,1,4b 7s,consistent
+"L11n327{0,1}",0,0,0,0b 6b,consistent
+"L11n327{1,0}","[0,1]",0,1,0b 1s 3b,consistent
+"L11n327{1,1}","[0,1]",0,1,4b 7s,consistent
+"L11n328{0,0}",0,0,0,0b 6s,consistent
+"L11n328{0,1}",0,0,0,0b 4b,consistent
+"L11n328{1,0}",0,0,0,0b 10b,consistent
+"L11n328{1,1}",0,0,0,0b 1b,consistent
+"L11n329{0,0}",1,1,2,0s 2b 5s,consistent
+"L11n329{0,1}",1,1,1,2s 3b 6s,consistent
+"L11n329{1,0}",1,1,1,0b 6s 7s,consistent
+"L11n329{1,1}",0,0,0,0b 1b,consistent
+L11n32{0},1,1,1,0b 7s,consistent
+L11n32{1},0,0,0,0b,consistent
+"L11n330{0,0}",0,0,0,0b 1b,consistent
+"L11n330{0,1}",1,1,1,0b 6s 7s,consistent
+"L11n330{1,0}",0,0,1,0b 5s,consistent
+"L11n330{1,1}",0,0,0,1b 3b,consistent
+"L11n331{0,0}",0,0,0,0b 4b,consistent
+"L11n331{0,1}",0,0,0,0b 6s,consistent
+"L11n331{1,0}",0,0,0,2b 6s,consistent
+"L11n331{1,1}",0,0,0,2b 3b,consistent
+"L11n332{0,0}",1,1,1,0b 1b 7s,consistent
+"L11n332{0,1}",0,0,0,3b,consistent
+"L11n332{1,0}",0,0,0,0b,consistent
+"L11n332{1,1}",0,0,0,0b,consistent
+"L11n333{0,0}",0,0,0,0b,consistent
+"L11n333{0,1}",0,0,0,0b,consistent
+"L11n333{1,0}",1,1,1,0b 1s 4s,consistent
+"L11n333{1,1}",0,0,0,3b,consistent
+"L11n334{0,0}",0,0,0,5s,consistent
+"L11n334{0,1}",0,0,0,5s,consistent
+"L11n334{1,0}",0,0,0,5s,consistent
+"L11n334{1,1}",0,0,0,5s,consistent
+"L11n335{0,0}",0,0,1,0s 1b 2s,consistent
+"L11n335{0,1}",1,1,1,1s 2b 5b,consistent
+"L11n335{1,0}",1,1,1,0b 1s 3b,consistent
+"L11n335{1,1}",0,0,1,0s 1b 2s,consistent
+"L11n336{0,0}",0,0,0,1b 2b,consistent
+"L11n336{0,1}",1,1,1,0s 1s 3b,consistent
+"L11n336{1,0}",1,1,1,1s 2b 4s,consistent
+"L11n336{1,1}",0,0,0,0b 1b,consistent
+"L11n337{0,0}",2,2,2,0s 1s 2b 6s,consistent
+"L11n337{0,1}",0,0,0,0b 2b,consistent
+"L11n337{1,0}",1,1,1,0b 2b 3s 4b,consistent
+"L11n337{1,1}",0,0,0,0b 2b 3b,consistent
+"L11n338{0,0}",1,0,1,0s 1s 2b,consistent
+"L11n338{0,1}",0,0,1,0b 2b 6s,consistent
+"L11n338{1,0}",3,3,,,no surface found
+"L11n338{1,1}",0,0,1,0s 1s 2b,consistent
+"L11n339{0,0}",1,1,1,0s 1s 3b,consistent
+"L11n339{0,1}",1,1,1,0s 1s 2b,consistent
+"L11n339{1,0}",0,0,0,0b 2b 3b,consistent
+"L11n339{1,1}",0,0,0,0b 2b 3b,consistent
+L11n33{0},0,0,0,0b 5b,consistent
+L11n33{1},0,0,0,4b 5b,consistent
+"L11n340{0,0}",1,0,1,0b 5s,consistent
+"L11n340{0,1}",1,0,1,0b 5s,consistent
+"L11n340{1,0}",1,1,1,0s 1s 3b,consistent
+"L11n340{1,1}",1,1,1,0s 1s 2b,consistent
+"L11n341{0,0}",1,0,1,0s 1s 2b,consistent
+"L11n341{0,1}",2,2,2,0b 2s 3s 5s,consistent
+"L11n341{1,0}",1,0,1,0b 2b 3s 4b,consistent
+"L11n341{1,1}",0,0,0,0b 2b 3b,consistent
+"L11n342{0,0}",0,0,0,0b 2b,consistent
+"L11n342{0,1}",0,0,0,0b 3b,consistent
+"L11n342{1,0}",2,2,2,0s 1s 3s 4b,consistent
+"L11n342{1,1}",2,2,2,0s 1s 2s 8b,consistent
+"L11n343{0,0}",1,0,1,0b 5s,consistent
+"L11n343{0,1}",1,0,1,0b 5s,consistent
+"L11n343{1,0}",1,1,2,0s 1s 2s 3s,consistent
+"L11n343{1,1}",1,1,2,0s 1s 2s 3s,consistent
+"L11n344{0,0}",0,0,0,0b 8b,consistent
+"L11n344{0,1}",0,0,0,0b 6b,consistent
+"L11n344{1,0}",1,0,1,0s 1b 3s,consistent
+"L11n344{1,1}",0,0,0,1b 8b,consistent
+"L11n345{0,0}",2,2,2,1b 2s 3b 5s,consistent
+"L11n345{0,1}",1,1,1,0s 1s 2b,consistent
+"L11n345{1,0}",0,0,0,0b 2b,consistent
+"L11n345{1,1}",2,2,2,0b 2s 3b 5s,consistent
+"L11n346{0,0}","[0,1]",0,1,2b 8s,consistent
+"L11n346{0,1}","[0,1]",0,1,0s 1s 8s,consistent
+"L11n346{1,0}",0,0,0,0b 1b,consistent
+"L11n346{1,1}","[0,1]",0,1,2b 8s,consistent
+"L11n347{0,0}",1,1,1,0b 2s 3s,consistent
+"L11n347{0,1}",0,0,0,0b 5b,consistent
+"L11n347{1,0}",2,2,2,0s 1s 2s 3b,consistent
+"L11n347{1,1}",1,1,1,1b 2s 3s,consistent
+"L11n348{0,0}",1,1,1,0s 1s 8s,consistent
+"L11n348{0,1}",0,0,0,0b 1b,consistent
+"L11n348{1,0}",0,0,0,0b 1b,consistent
+"L11n348{1,1}",0,0,0,0b 2b,consistent
+"L11n349{0,0}",1,0,1,0b 2s 3s,consistent
+"L11n349{0,1}",0,0,0,0b 5b,consistent
+"L11n349{1,0}",0,0,0,1b 5b,consistent
+"L11n349{1,1}",2,2,2,0s 1s 2b 4s,consistent
+L11n34{0},1,0,1,4b 7s,consistent
+L11n34{1},1,0,1,0b 7s,consistent
+"L11n350{0,0}",0,0,0,0b 1b,consistent
+"L11n350{0,1}",0,0,0,0b 7b,consistent
+"L11n350{1,0}",2,2,2,0s 1s 3s 6s,consistent
+"L11n350{1,1}",0,0,0,0b 1b,consistent
+"L11n351{0,0}","[0,1]",0,1,2b 4s,consistent
+"L11n351{0,1}","[0,1]",0,1,0b 2s 4s,consistent
+"L11n351{1,0}",1,1,1,0b 1b 5s,consistent
+"L11n351{1,1}","[0,1]",0,1,2b 4s,consistent
+"L11n352{0,0}",1,0,1,0b 1b 4s,consistent
+"L11n352{0,1}",0,0,1,1b 5s,consistent
+"L11n352{1,0}","[0,1]",0,1,0b 5s,consistent
+"L11n352{1,1}",0,0,1,0b 5s,consistent
+"L11n353{0,0}",1,0,1,0b 5b 7s,consistent
+"L11n353{0,1}",1,0,1,0b 3b 7s,consistent
+"L11n353{1,0}",1,0,1,0b 5s 6b,consistent
+"L11n353{1,1}",1,0,1,0b 3b 7s,consistent
+"L11n354{0,0}",1,1,1,0s 1s 2s,consistent
+"L11n354{0,1}",0,0,0,0b 8b,consistent
+"L11n354{1,0}",1,1,1,0s 1s 2s,consistent
+"L11n354{1,1}",0,0,0,0b 3b,consistent
+"L11n355{0,0}",0,0,1,0s 1s 2b,consistent
+"L11n355{0,1}",0,0,1,0s 1s 5s,consistent
+"L11n355{1,0}",1,1,1,0s 1s 5s,consistent
+"L11n355{1,1}",0,0,1,0s 1s 2b,consistent
+"L11n356{0,0}",0,0,1,0s 1s 2b,consistent
+"L11n356{0,1}",1,1,1,0s 1s 5s,consistent
+"L11n356{1,0}",0,0,0,0b 3b 8b,consistent
+"L11n356{1,1}",0,0,0,0b 3b,consistent
+"L11n357{0,0}",0,0,0,0b 2s,consistent
+"L11n357{0,1}",0,0,0,0b 2s,consistent
+"L11n357{1,0}",1,1,2,0s 1s 2b 3s,consistent
+"L11n357{1,1}",2,2,2,0s 1s 2s 5s,consistent
+"L11n358{0,0}",0,0,0,0b 3b,consistent
+"L11n358{0,1}",0,0,0,0b 6s,consistent
+"L11n358{1,0}",0,0,1,0s 1s 2s,consistent
+"L11n358{1,1}",1,1,1,0s 1s 2s,consistent
+"L11n359{0,0}",0,0,0,0b 2s,consistent
+"L11n359{0,1}",0,0,0,0b 2s,consistent
+"L11n359{1,0}",0,0,1,0b 2b 6s,consistent
+"L11n359{1,1}",2,2,2,0s 1s 2s 6s,consistent
+L11n35{0},0,0,0,0b 5b,consistent
+L11n35{1},0,0,0,4b 5b,consistent
+"L11n360{0,0}",0,0,0,4b 7b,consistent
+"L11n360{0,1}",0,0,0,4b 5b,consistent
+"L11n360{1,0}",0,0,0,0b 5b,consistent
+"L11n360{1,1}",0,0,0,0b 7b,consistent
+"L11n361{0,0}",0,0,0,0b 7b,consistent
+"L11n361{0,1}",1,1,1,4b 5s 6b,consistent
+"L11n361{1,0}",1,1,1,0s 2b 5b,consistent
+"L11n361{1,1}",0,0,0,4b 7b,consistent
+"L11n362{0,0}",0,0,1,0b 3b 10s,consistent
+"L11n362{0,1}",1,1,1,0b 3b 7s,consistent
+"L11n362{1,0}",1,1,1,3b 4b 7s,consistent
+"L11n362{1,1}",0,0,1,0s 2b 7b,consistent
+"L11n363{0,0}","[0,1]",0,1,1s 3s,consistent
+"L11n363{0,1}",0,0,0,0b 3b,consistent
+"L11n363{1,0}",0,0,0,3b 4b,consistent
+"L11n363{1,1}",0,0,1,1s 3s,consistent
+"L11n364{0,0}",0,0,1,3s 6b,consistent
+"L11n364{0,1}",0,0,0,1b 2b 3b,consistent
+"L11n364{1,0}",0,0,0,0b 2b 3b,consistent
+"L11n364{1,1}",0,0,1,3s 6b,consistent
+"L11n365{0,0}",0,0,0,0b 4b,consistent
+"L11n365{0,1}",1,1,1,1b 2s 8b,consistent
+"L11n365{1,0}",1,1,1,0b 2s 8b,consistent
+"L11n365{1,1}",0,0,0,1b 4b,consistent
+"L11n366{0,0}",2,2,2,1b 2s 3b 8s,consistent
+"L11n366{0,1}",0,0,0,3b,consistent
+"L11n366{1,0}",0,0,0,3b,consistent
+"L11n366{1,1}",2,2,2,0b 2s 3b 8s,consistent
+"L11n367{0,0}",0,0,0,0b 4b,consistent
+"L11n367{0,1}",0,0,0,3b,consistent
+"L11n367{1,0}",0,0,0,3b,consistent
+"L11n367{1,1}",0,0,0,1b 4b,consistent
+"L11n368{0,0}",1,1,1,0b 3b 6s,consistent
+"L11n368{0,1}",1,1,1,0b 4s 5b,consistent
+"L11n368{1,0}",0,0,0,0b 2b 3b,consistent
+"L11n368{1,1}",0,0,0,0b 2b 4b,consistent
+"L11n369{0,0}",1,0,1,0s 1s,consistent
+"L11n369{0,1}",1,0,1,0s 1s,consistent
+"L11n369{1,0}",0,0,1,0s 1s,consistent
+"L11n369{1,1}",0,0,1,0s 1s,consistent
+L11n36{0},1,0,1,0b 7s,consistent
+L11n36{1},1,1,1,0b 8s,consistent
+"L11n370{0,0}",1,0,1,0s 1s,consistent
+"L11n370{0,1}",1,0,1,0s 1s,consistent
+"L11n370{1,0}",0,0,0,0b 2b 3b,consistent
+"L11n370{1,1}",0,0,0,0b 2b 4b,consistent
+"L11n371{0,0}",0,0,1,0s 1s 8s,consistent
+"L11n371{0,1}",1,1,1,0s 1s 8s,consistent
+"L11n371{1,0}",0,0,0,0b 6s,consistent
+"L11n371{1,1}",0,0,0,0b 6s,consistent
+"L11n372{0,0}",0,0,1,0s 1s 2s,consistent
+"L11n372{0,1}",1,1,1,0s 1s 2s,consistent
+"L11n372{1,0}",0,0,0,0b 8b,consistent
+"L11n372{1,1}",0,0,0,0b 2b,consistent
+"L11n373{0,0}",0,0,0,0b 2s,consistent
+"L11n373{0,1}",0,0,0,0b 2s,consistent
+"L11n373{1,0}",0,0,0,0b 1b 4b,consistent
+"L11n373{1,1}",1,1,1,0b 2b 3s,consistent
+"L11n374{0,0}",1,1,1,0b 6b 9s,consistent
+"L11n374{0,1}",1,1,1,0b 7s 8b,consistent
+"L11n374{1,0}",0,0,0,0b 6b,consistent
+"L11n374{1,1}",0,0,0,0b 7b,consistent
+"L11n375{0,0}",2,2,2,0b 1s 5b 9s,consistent
+"L11n375{0,1}",0,0,1,0b 3s 5b,consistent
+"L11n375{1,0}",1,1,1,0b 5s 6s,consistent
+"L11n375{1,1}",0,0,0,0b 5b,consistent
+"L11n376{0,0}",1,1,1,0b 1s 6b,consistent
+"L11n376{0,1}",1,1,1,0b 1s 5b,consistent
+"L11n376{1,0}",0,0,0,0b,consistent
+"L11n376{1,1}",0,0,0,0b,consistent
+"L11n377{0,0}",0,0,0,0b 5b,consistent
+"L11n377{0,1}",1,0,1,5s 8b,consistent
+"L11n377{1,0}",1,0,1,5s 8b,consistent
+"L11n377{1,1}",0,0,0,2b 5b,consistent
+"L11n378{0,0}",0,0,0,0b,consistent
+"L11n378{0,1}",0,0,0,0b,consistent
+"L11n378{1,0}",0,0,0,2b,consistent
+"L11n378{1,1}",0,0,0,2b,consistent
+"L11n379{0,0}",1,1,1,0b 1s 5b,consistent
+"L11n379{0,1}",3,3,,,no surface found
+"L11n379{1,0}",1,1,1,0b 1s 5b,consistent
+"L11n379{1,1}",0,0,0,0b 5b,consistent
+L11n37{0},0,0,0,4b 5b,consistent
+L11n37{1},0,0,0,0b 5b,consistent
+"L11n380{0,0}",1,1,1,1s 5b,consistent
+"L11n380{0,1}",0,0,0,0b 5b,consistent
+"L11n380{1,0}",0,0,0,4b 5b,consistent
+"L11n380{1,1}",1,1,1,1s 5b,consistent
+"L11n381{0,0}",1,0,1,1s,consistent
+"L11n381{0,1}",1,0,1,1s,consistent
+"L11n381{1,0}",1,0,1,1s,consistent
+"L11n381{1,1}",1,0,1,1s,consistent
+"L11n382{0,0}",1,0,1,1s 5b,consistent
+"L11n382{0,1}",1,1,1,0b 5s 6s,consistent
+"L11n382{1,0}",1,1,1,4b 5s 6s,consistent
+"L11n382{1,1}",1,0,1,1s 5b,consistent
+"L11n383{0,0}",1,0,1,1s 5b,consistent
+"L11n383{0,1}",1,1,1,4s 5b 10b,consistent
+"L11n383{1,0}",1,1,1,0s 2b 5b,consistent
+"L11n383{1,1}",1,0,1,1s 5b,consistent
+"L11n384{0,0}",1,0,1,0s 4s,consistent
+"L11n384{0,1}",1,0,1,0s 4s,consistent
+"L11n384{1,0}",1,0,1,0s 4s,consistent
+"L11n384{1,1}",1,0,1,0s 4s,consistent
+"L11n385{0,0}",2,2,2,0b 1s 7s 8b,consistent
+"L11n385{0,1}",2,2,2,0b 1s 6s 9b,consistent
+"L11n385{1,0}",1,0,1,0b 1s,consistent
+"L11n385{1,1}",1,0,1,0b 1s,consistent
+"L11n386{0,0}",1,0,1,0b 3s,consistent
+"L11n386{0,1}",1,0,1,0b 3s,consistent
+"L11n386{1,0}",1,0,1,2b 3s,consistent
+"L11n386{1,1}",1,0,1,2b 3s,consistent
+"L11n387{0,0}",0,0,0,0b 6b,consistent
+"L11n387{0,1}",0,0,0,0b 5b,consistent
+"L11n387{1,0}",0,0,0,4b 5b,consistent
+"L11n387{1,1}",0,0,0,4b 6b,consistent
+"L11n388{0,0}",1,0,1,0s 4s 5b,consistent
+"L11n388{0,1}",1,0,1,0s 4s 6b,consistent
+"L11n388{1,0}",1,0,1,0s 4s 6b,consistent
+"L11n388{1,1}",1,0,1,0s 4s 5b,consistent
+"L11n389{0,0}",2,2,2,0b 1s 3s 5b,consistent
+"L11n389{0,1}",1,0,1,0b 3s 5b 9b,consistent
+"L11n389{1,0}",0,0,0,0b 5b,consistent
+"L11n389{1,1}",1,0,1,0b 3s 5b,consistent
+L11n38{0},2,2,2,0s 1s 10s,consistent
+L11n38{1},0,0,0,0b,consistent
+"L11n390{0,0}",0,0,1,0b 1s 5b,consistent
+"L11n390{0,1}",3,3,,,no surface found
+"L11n390{1,0}",0,0,1,0b 5s 6s,consistent
+"L11n390{1,1}",1,0,1,0s 2s 5b,consistent
+"L11n391{0,0}",1,1,1,0b 5s 6s,consistent
+"L11n391{0,1}",0,0,0,3b 4b 5b,consistent
+"L11n391{1,0}",0,0,0,0b 3b 5b,consistent
+"L11n391{1,1}",1,1,1,4b 5s 6s,consistent
+"L11n392{0,0}",1,0,1,0s 4s 5b,consistent
+"L11n392{0,1}",1,1,1,0b 5s 6s,consistent
+"L11n392{1,0}",1,1,1,4b 5s 6s,consistent
+"L11n392{1,1}",1,0,1,0s 4s 5b,consistent
+"L11n393{0,0}",0,0,0,4b 5b,consistent
+"L11n393{0,1}",1,1,1,3s 4b 5b 9b,consistent
+"L11n393{1,0}",1,1,1,0s 2b 3b 5b,consistent
+"L11n393{1,1}",0,0,0,0b 5b,consistent
+"L11n394{0,0}",0,0,1,0b 3s 7s,consistent
+"L11n394{0,1}",0,0,1,0b 3s 7s,consistent
+"L11n394{1,0}",1,1,1,0b 6s,consistent
+"L11n394{1,1}",1,1,1,0b 6s,consistent
+"L11n395{0,0}",1,0,1,0b 6s,consistent
+"L11n395{0,1}",1,0,1,0b 6s,consistent
+"L11n395{1,0}",1,0,1,2b 6s,consistent
+"L11n395{1,1}",1,0,1,2b 6s,consistent
+"L11n396{0,0}",0,0,0,0b 5b,consistent
+"L11n396{0,1}",0,0,0,0b 3b,consistent
+"L11n396{1,0}",0,0,0,0b 5b,consistent
+"L11n396{1,1}",0,0,0,0b 3b,consistent
+"L11n397{0,0}",0,0,0,1b 2b 4b,consistent
+"L11n397{0,1}",2,2,2,1b 2s 4s 7b,consistent
+"L11n397{1,0}",2,2,2,0b 2s 4s 7b,consistent
+"L11n397{1,1}",0,0,0,0b 2b 4b,consistent
+"L11n398{0,0}",2,2,2,0s 1s 2b 5s,consistent
+"L11n398{0,1}",0,0,0,0b 2b,consistent
+"L11n398{1,0}",1,1,1,0b 2b 3s 4b,consistent
+"L11n398{1,1}",0,0,0,0b 2b 3b,consistent
+"L11n399{0,0}",1,1,1,0s 1s 3b,consistent
+"L11n399{0,1}",1,1,1,0s 1s 2b,consistent
+"L11n399{1,0}",0,0,0,0b 2b 3b,consistent
+"L11n399{1,1}",0,0,0,0b 2b 3b,consistent
+L11n39{0},"[0,1]",0,1,1s,consistent
+L11n39{1},0,0,1,1s,consistent
+L11n3{0},0,0,0,0b,consistent
+L11n3{1},0,0,0,4b,consistent
+"L11n400{0,0}",1,0,1,0s 1s 2b,consistent
+"L11n400{0,1}",0,0,1,0b 2b 5s,consistent
+"L11n400{1,0}",3,3,,,no surface found
+"L11n400{1,1}",0,0,1,0s 1s 2b,consistent
+"L11n401{0,0}",1,0,1,0b 6s,consistent
+"L11n401{0,1}",1,0,1,0b 6s,consistent
+"L11n401{1,0}",1,1,1,0s 1s 3b,consistent
+"L11n401{1,1}",1,1,1,0s 1s 2b,consistent
+"L11n402{0,0}",1,0,1,0s 1s 2b,consistent
+"L11n402{0,1}",2,2,2,0b 2s 3s 5s,consistent
+"L11n402{1,0}",1,0,1,0b 2b 3s 4b,consistent
+"L11n402{1,1}",0,0,0,0b 2b 3b,consistent
+"L11n403{0,0}",0,0,0,0b 5b,consistent
+"L11n403{0,1}",0,0,0,0b 3b,consistent
+"L11n403{1,0}",2,2,2,0s 1s 3s 4b,consistent
+"L11n403{1,1}",2,2,2,0s 1s 5s 6b,consistent
+"L11n404{0,0}",1,1,1,0b 1s 7b,consistent
+"L11n404{0,1}",1,1,1,0b 1s 5b,consistent
+"L11n404{1,0}",1,1,1,0b 1s 7b,consistent
+"L11n404{1,1}",1,1,1,0b 1s 5b,consistent
+"L11n405{0,0}",0,0,1,0s 4b 5b,consistent
+"L11n405{0,1}",1,1,1,0b 1s 5b,consistent
+"L11n405{1,0}",1,1,1,1s 5b 6b,consistent
+"L11n405{1,1}",0,0,1,0s 5b 6s,consistent
+"L11n406{0,0}",0,0,0,0b 5b,consistent
+"L11n406{0,1}",0,0,0,0b 3b,consistent
+"L11n406{1,0}",0,0,0,0b 5b,consistent
+"L11n406{1,1}",0,0,0,0b 3b,consistent
+"L11n407{0,0}",1,0,1,0s 3b 9b,consistent
+"L11n407{0,1}",0,0,0,0b 3b,consistent
+"L11n407{1,0}",0,0,0,3b 4b,consistent
+"L11n407{1,1}",1,0,1,0s 2b 3b,consistent
+"L11n408{0,0}",0,0,0,0b 3b,consistent
+"L11n408{0,1}",0,0,0,0b 4b,consistent
+"L11n408{1,0}",0,0,0,1b 4b,consistent
+"L11n408{1,1}",0,0,0,1b 3b,consistent
+"L11n409{0,0}",1,0,1,0b 4s 5b,consistent
+"L11n409{0,1}",1,0,1,0b 3s 6b,consistent
+"L11n409{1,0}",1,0,1,0s 4b 9b,consistent
+"L11n409{1,1}",1,0,1,0s 3b 9b,consistent
+L11n40{0},3,3,3,0b 1s 3s 6s,consistent
+L11n40{1},1,1,2,0b 3s 6s,consistent
+"L11n410{0,0}",1,1,1,0b 2s 3s,consistent
+"L11n410{0,1}",1,0,1,2b 6s,consistent
+"L11n410{1,0}",1,0,1,2b 6s,consistent
+"L11n410{1,1}",1,1,1,1b 2s 3s,consistent
+"L11n411{0,0}",2,2,2,0s 1s 2b 5s,consistent
+"L11n411{0,1}",1,0,1,0b 2b 5s,consistent
+"L11n411{1,0}",1,1,1,0b 2s 4b,consistent
+"L11n411{1,1}",1,0,1,0b 2b 5s,consistent
+"L11n412{0,0}",0,0,0,0b 6b,consistent
+"L11n412{0,1}",0,0,0,0b 1b,consistent
+"L11n412{1,0}",1,1,1,1s 3b 6b,consistent
+"L11n412{1,1}",0,0,0,1b 6b,consistent
+"L11n413{0,0}",0,0,0,0b 1b,consistent
+"L11n413{0,1}",0,0,0,0b 6b,consistent
+"L11n413{1,0}",3,3,,,no surface found
+"L11n413{1,1}",0,0,1,0s 1b 2b,consistent
+"L11n414{0,0}",0,0,0,0b 1b,consistent
+"L11n414{0,1}",2,2,2,0b 1b 2s 8s,consistent
+"L11n414{1,0}",0,0,0,1b 6b,consistent
+"L11n414{1,1}",0,0,0,1b 6b,consistent
+"L11n415{0,0}",0,0,1,0s 1b 6b,consistent
+"L11n415{0,1}",0,0,1,0b 1b 2s,consistent
+"L11n415{1,0}",1,1,1,0s 1b 2b,consistent
+"L11n415{1,1}",1,1,1,0s 2b 6b,consistent
+"L11n416{0,0}",1,1,1,0b 1b 2s,consistent
+"L11n416{0,1}",1,1,1,0b 2s 6b,consistent
+"L11n416{1,0}",0,0,1,1b 2s 6b,consistent
+"L11n416{1,1}",0,0,0,1b 6b,consistent
+"L11n417{0,0}",1,1,1,1b 2s 3b,consistent
+"L11n417{0,1}",0,0,0,0b 3b,consistent
+"L11n417{1,0}",2,2,2,0s 1b 3s 4b,consistent
+"L11n417{1,1}",2,2,2,0s 1b 5s 6b,consistent
+"L11n418{0,0}",0,0,0,1b 2b,consistent
+"L11n418{0,1}",0,0,0,0b 5b,consistent
+"L11n418{1,0}",1,1,1,0b 1s 3s,consistent
+"L11n418{1,1}",0,0,0,1b 3b,consistent
+"L11n419{0,0}",0,0,0,3b 4b,consistent
+"L11n419{0,1}",0,0,0,0s 1b,consistent
+"L11n419{1,0}",0,0,0,0s 1b,consistent
+"L11n419{1,1}",1,1,1,0b 1s 6s,consistent
+L11n41{0},2,2,2,0b 5s 6s,consistent
+L11n41{1},2,2,2,4b 5s 6s,consistent
+"L11n420{0,0}",2,2,2,0s 1s 2b 3s,consistent
+"L11n420{0,1}",0,0,0,0s 1b,consistent
+"L11n420{1,0}",0,0,0,0s 1b,consistent
+"L11n420{1,1}",1,1,1,0b 1s 6s,consistent
+"L11n421{0,0}",0,0,0,0b 4b,consistent
+"L11n421{0,1}",0,0,0,1b 6s,consistent
+"L11n421{1,0}",0,0,0,1b 6s,consistent
+"L11n421{1,1}",1,1,1,0s 1b 3b,consistent
+"L11n422{0,0}",0,0,0,1s 6b,consistent
+"L11n422{0,1}",2,2,2,0s 1b 2s 6s,consistent
+"L11n422{1,0}",0,0,0,1s 6b,consistent
+"L11n422{1,1}",0,0,1,0b 7s,consistent
+"L11n423{0,0}",0,0,0,2s 3b,consistent
+"L11n423{0,1}",0,0,0,1b 2s,consistent
+"L11n423{1,0}",0,0,0,1b 2s,consistent
+"L11n423{1,1}",1,1,1,0s 1b 5s,consistent
+"L11n424{0,0}",0,0,0,3b 6b,consistent
+"L11n424{0,1}",0,0,0,3b 5b,consistent
+"L11n424{1,0}",0,0,1,3s 9s,consistent
+"L11n424{1,1}",0,0,0,1b 5b,consistent
+"L11n425{0,0}",0,0,0,2b 7s,consistent
+"L11n425{0,1}",0,0,0,1b 2s,consistent
+"L11n425{1,0}",0,0,0,1b 2s,consistent
+"L11n425{1,1}",2,2,2,0s 1s 2b 3b,consistent
+"L11n426{0,0}",0,0,0,0b,consistent
+"L11n426{0,1}",0,0,0,0b,consistent
+"L11n426{1,0}",1,1,1,0s 9s,consistent
+"L11n426{1,1}",1,1,1,0s 9s,consistent
+"L11n427{0,0}",0,0,0,1b 10s,consistent
+"L11n427{0,1}",0,0,1,0b 1s 5s,consistent
+"L11n427{1,0}",1,1,1,0b 1s 8s,consistent
+"L11n427{1,1}",0,0,0,1b 10s,consistent
+"L11n428{0,0}",0,0,0,2b 7b,consistent
+"L11n428{0,1}",0,0,0,2b 7b,consistent
+"L11n428{1,0}",0,0,0,0b,consistent
+"L11n428{1,1}",0,0,0,0b,consistent
+"L11n429{0,0}",1,1,1,0b 2s 7s,consistent
+"L11n429{0,1}",0,0,0,0b 1b,consistent
+"L11n429{1,0}",0,0,1,0b 1b 3s,consistent
+"L11n429{1,1}",0,0,0,0b 2b,consistent
+L11n42{0},2,2,2,0b 1s 3s,consistent
+L11n42{1},0,0,1,0b 3s,consistent
+"L11n430{0,0}",0,0,0,0b 1b,consistent
+"L11n430{0,1}",0,0,0,0s 2b,consistent
+"L11n430{1,0}",0,0,0,0s 10b,consistent
+"L11n430{1,1}",0,0,0,0s 2b,consistent
+"L11n431{0,0}",0,0,0,2b 6s,consistent
+"L11n431{0,1}",0,0,0,3b 9s,consistent
+"L11n431{1,0}",0,0,0,2b 6s,consistent
+"L11n431{1,1}",0,0,0,3b 6s,consistent
+"L11n432{0,0}",1,1,1,1s 2s 4b,consistent
+"L11n432{0,1}",2,2,2,0b 1s 4b 6s,consistent
+"L11n432{1,0}",0,0,0,1b 8b,consistent
+"L11n432{1,1}",0,0,0,1b 8b,consistent
+"L11n433{0,0}",2,2,2,1s 2s 4b 5b,consistent
+"L11n433{0,1}",1,1,1,0b 1s 4b,consistent
+"L11n433{1,0}",1,1,1,0s 3b,consistent
+"L11n433{1,1}",1,1,1,0s 3b,consistent
+"L11n434{0,0}",0,0,0,0s 1b,consistent
+"L11n434{0,1}",1,1,1,0b 1s 4s,consistent
+"L11n434{1,0}",0,0,0,0s 1b,consistent
+"L11n434{1,1}",0,0,1,0b 1s 8s,consistent
+"L11n435{0,0}",0,0,1,0s 1b 2b,consistent
+"L11n435{0,1}",0,0,0,1s 4b,consistent
+"L11n435{1,0}",0,0,0,1s 4b,consistent
+"L11n435{1,1}",1,1,1,0s 2b 6s,consistent
+"L11n436{0,0}",0,0,0,2b 8b,consistent
+"L11n436{0,1}",0,0,0,2b 8b,consistent
+"L11n436{1,0}",0,0,0,1b 4b,consistent
+"L11n436{1,1}",0,0,0,1b 4b,consistent
+"L11n437{0,0}",1,1,1,0b 1s 3s,consistent
+"L11n437{0,1}",0,0,0,0b 4b,consistent
+"L11n437{1,0}",2,2,2,0s 1b 2s 3b,consistent
+"L11n437{1,1}",0,0,0,0b 4b,consistent
+"L11n438{0,0,0}",0,0,0,2b 3b 5b,consistent
+"L11n438{0,0,1}","[0,1]",0,1,0b 2b 7s,consistent
+"L11n438{0,1,0}","[0,1]",0,1,0b 2b 7s,consistent
+"L11n438{0,1,1}","[0,1]",0,1,0b 3b 7s,consistent
+"L11n438{1,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n438{1,0,1}",0,0,0,0b 3b 5b,consistent
+"L11n438{1,1,0}","[0,1]",0,1,2b 3b 7s,consistent
+"L11n438{1,1,1}",0,0,0,0b 2b 5b,consistent
+"L11n439{0,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n439{0,0,1}",1,1,1,0b 2b 5s 6b,consistent
+"L11n439{0,1,0}",1,1,1,0b 2b 3s 4b,consistent
+"L11n439{0,1,1}",1,1,1,0b 3s 4b 5b,consistent
+"L11n439{1,0,0}",0,0,0,0b 2b 5b,consistent
+"L11n439{1,0,1}",0,0,0,0b 2b 3b,consistent
+"L11n439{1,1,0}",1,1,1,2b 3s 4b 5b,consistent
+"L11n439{1,1,1}",0,0,0,0b 2b 3b,consistent
+L11n43{0},1,1,2,1s 3s,consistent
+L11n43{1},1,1,2,1s 3s,consistent
+"L11n440{0,0,0}",0,0,0,0b 3b 5b,consistent
+"L11n440{0,0,1}",0,0,0,0b 2b 3b,consistent
+"L11n440{0,1,0}",0,0,0,0b 2b 5b,consistent
+"L11n440{0,1,1}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L11n440{1,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n440{1,0,1}",2,2,,,no surface found
+"L11n440{1,1,0}",0,0,0,0b 2b 3b,consistent
+"L11n440{1,1,1}",0,0,0,0b 2b 5b,consistent
+"L11n441{0,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n441{0,0,1}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L11n441{0,1,0}","[0,1]",0,1,0b 2b 3s 4b,consistent
+"L11n441{0,1,1}","[0,1]",0,1,0b 3s 4b 5b,consistent
+"L11n441{1,0,0}","[0,1]",0,1,0s 1b 2b 5b,consistent
+"L11n441{1,0,1}","[0,1]",0,1,0s 1b 2b 3b,consistent
+"L11n441{1,1,0}",2,2,,,no surface found
+"L11n441{1,1,1}","[0,1]",0,1,0s 1b 2b 3b,consistent
+"L11n442{0,0,0}",0,0,0,0b 2s 3b,consistent
+"L11n442{0,0,1}",0,0,0,0b 2s 3b,consistent
+"L11n442{0,1,0}",0,0,0,0b 2s 5b,consistent
+"L11n442{0,1,1}",0,0,1,0b 2b 3s 4b,consistent
+"L11n442{1,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n442{1,0,1}",0,0,0,0b 3b 7s,consistent
+"L11n442{1,1,0}",0,0,0,0b 2s 3b,consistent
+"L11n442{1,1,1}",0,0,0,0b 2s 3b,consistent
+"L11n443{0,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n443{0,0,1}",0,0,0,0b 3b 7s,consistent
+"L11n443{0,1,0}",0,0,0,0b 3b 10b,consistent
+"L11n443{0,1,1}",1,1,1,0b 2s 3s 4b,consistent
+"L11n443{1,0,0}",0,0,0,0b 2s 3b,consistent
+"L11n443{1,0,1}",0,0,0,0b 2s 3b,consistent
+"L11n443{1,1,0}",0,0,0,0b 3b 7s,consistent
+"L11n443{1,1,1}",0,0,0,0b 2b 3b,consistent
+"L11n444{0,0,0}",0,0,0,0b 2b 3b,consistent
+"L11n444{0,0,1}",0,0,0,0b 3b 7s,consistent
+"L11n444{0,1,0}",0,0,0,0b 3b 10b,consistent
+"L11n444{0,1,1}",0,0,1,2b 3b 8s,consistent
+"L11n444{1,0,0}",0,0,1,0b 2b 8s,consistent
+"L11n444{1,0,1}",0,0,0,0b 3b 10b,consistent
+"L11n444{1,1,0}",1,1,1,0s 1b 3b 7s,consistent
+"L11n444{1,1,1}",0,0,1,0b 2b 8s,consistent
+"L11n445{0,0,0}",0,0,0,1b 2b,consistent
+"L11n445{0,0,1}",0,0,0,1b 2b,consistent
+"L11n445{0,1,0}","[0,1]",0,1,0b 1s 10b,consistent
+"L11n445{0,1,1}","[0,1]",0,1,0b 1s 10b,consistent
+"L11n445{1,0,0}",0,0,0,0b 1b,consistent
+"L11n445{1,0,1}",0,0,0,0b 1b,consistent
+"L11n445{1,1,0}",0,0,0,0b 2b,consistent
+"L11n445{1,1,1}",0,0,0,0b 2b,consistent
+"L11n446{0,0,0}",0,0,0,0b 1b,consistent
+"L11n446{0,0,1}",0,0,0,0b 1b,consistent
+"L11n446{0,1,0}",1,1,1,0b 1b 4b 5s,consistent
+"L11n446{0,1,1}",1,1,1,0b 1b 5s 6b,consistent
+"L11n446{1,0,0}",0,0,0,0b 2b,consistent
+"L11n446{1,0,1}",0,0,0,0b 2b,consistent
+"L11n446{1,1,0}",0,0,0,0b 1b,consistent
+"L11n446{1,1,1}",0,0,0,0b 1b,consistent
+"L11n447{0,0,0}",0,0,0,0b 1b,consistent
+"L11n447{0,0,1}",0,0,0,0b 1b,consistent
+"L11n447{0,1,0}","[0,1]",0,1,1b 2s 3b,consistent
+"L11n447{0,1,1}","[0,1]",0,1,1b 2s 3b,consistent
+"L11n447{1,0,0}","[0,1]",0,1,0b 2s 3b,consistent
+"L11n447{1,0,1}","[0,1]",0,1,0b 2s 3b,consistent
+"L11n447{1,1,0}","[0,1]",0,1,0s 1b 9b,consistent
+"L11n447{1,1,1}","[0,1]",0,1,0s 1b 9b,consistent
+"L11n448{0,0,0}",0,0,0,0b 7b,consistent
+"L11n448{0,0,1}",0,0,0,0b 2b,consistent
+"L11n448{0,1,0}",0,0,0,0b 2b,consistent
+"L11n448{0,1,1}",0,0,0,0b 7b,consistent
+"L11n448{1,0,0}",0,0,0,1b 7b,consistent
+"L11n448{1,0,1}",0,0,0,1b 2b,consistent
+"L11n448{1,1,0}","[0,1]",1,1,0s 1s 5s,consistent
+"L11n448{1,1,1}","[0,1]",1,1,0s 1s 5s,consistent
+"L11n449{0,0,0}",0,0,0,0b 2b,consistent
+"L11n449{0,0,1}","[0,1]",0,1,0b 2b 5s 6b,consistent
+"L11n449{0,1,0}","[0,1]",0,1,0b 1s 2b 10b,consistent
+"L11n449{0,1,1}",0,0,0,0b 2b,consistent
+"L11n449{1,0,0}",0,0,0,1b 2b,consistent
+"L11n449{1,0,1}","[0,1]",0,1,0s 1b 2b 9b,consistent
+"L11n449{1,1,0}",2,2,,,no surface found
+"L11n449{1,1,1}","[0,1]",0,1,0s 1s 2b 5s,consistent
+L11n44{0},4,4,,,no surface found
+L11n44{1},2,2,2,0b 1s 3s,consistent
+"L11n450{0,0,0}","[0,1]",0,1,0b 2s 3s,consistent
+"L11n450{0,0,1}","[0,1]",0,1,0b 2s 3s,consistent
+"L11n450{0,1,0}","[0,1]",0,1,0b 2s 3s,consistent
+"L11n450{0,1,1}","[0,1]",0,1,0b 2s 3s,consistent
+"L11n450{1,0,0}",0,0,0,0b 1b 3b,consistent
+"L11n450{1,0,1}",0,0,0,0b 1b 2b,consistent
+"L11n450{1,1,0}","[0,1]",0,1,1b 2s 3s,consistent
+"L11n450{1,1,1}","[0,1]",0,1,1b 2s 3s,consistent
+"L11n451{0,0,0}",0,0,0,0b 1b 3b,consistent
+"L11n451{0,0,1}",0,0,0,0b 1b 2b,consistent
+"L11n451{0,1,0}",0,0,0,0b 1b 3b,consistent
+"L11n451{0,1,1}",0,0,0,0b 1b 2b,consistent
+"L11n451{1,0,0}","[0,1]",0,1,0b 1b 2s 3s,consistent
+"L11n451{1,0,1}","[0,1]",0,1,0b 1b 2s 3s,consistent
+"L11n451{1,1,0}",0,0,0,0b 1b 2b,consistent
+"L11n451{1,1,1}",0,0,0,0b 1b 3b,consistent
+"L11n452{0,0,0}",0,0,0,0b 1b 3b,consistent
+"L11n452{0,0,1}",0,0,0,0b 1b 2b,consistent
+"L11n452{0,1,0}",0,0,0,0b 1b 3b,consistent
+"L11n452{0,1,1}",0,0,0,0b 1b 2b,consistent
+"L11n452{1,0,0}",0,0,0,0b 1b 2b,consistent
+"L11n452{1,0,1}",0,0,0,0b 1b 3b,consistent
+"L11n452{1,1,0}",1,1,1,0s 1b 2b 9b,consistent
+"L11n452{1,1,1}",1,1,1,0s 1b 3b 9b,consistent
+"L11n453{0,0,0}",2,2,,,no surface found
+"L11n453{0,0,1}",0,0,0,2b 3b,consistent
+"L11n453{0,1,0}",0,0,1,0b 1b 2s 3s,consistent
+"L11n453{0,1,1}",0,0,0,2b 3b,consistent
+"L11n453{1,0,0}",0,0,0,2b 3b,consistent
+"L11n453{1,0,1}",0,0,0,0b 1b 4b,consistent
+"L11n453{1,1,0}",0,0,0,2b 3b,consistent
+"L11n453{1,1,1}",0,0,0,0b 1s 6s,consistent
+"L11n454{0,0,0}",0,0,0,0b 1s 6s,consistent
+"L11n454{0,0,1}",0,0,0,0b 1s 6s,consistent
+"L11n454{0,1,0}",0,0,0,0b 1s 6s,consistent
+"L11n454{0,1,1}",0,0,0,0b 1s 6s,consistent
+"L11n454{1,0,0}",0,0,0,0b 1b 8s,consistent
+"L11n454{1,0,1}",0,0,0,0b 1b 8s,consistent
+"L11n454{1,1,0}",0,0,0,0b 6b 8s,consistent
+"L11n454{1,1,1}",0,0,0,1s 3b 6s,consistent
+"L11n455{0,0,0}",0,0,0,0s 4b 10b,consistent
+"L11n455{0,0,1}",1,1,1,0b 1s 4s 5b,consistent
+"L11n455{0,1,0}",0,0,1,0b 2b 3s,consistent
+"L11n455{0,1,1}",0,0,1,0b 2b 3s,consistent
+"L11n455{1,0,0}",0,0,0,0b 1b,consistent
+"L11n455{1,0,1}",0,0,0,0b 1b,consistent
+"L11n455{1,1,0}",1,1,1,1s 2b 4s 5b,consistent
+"L11n455{1,1,1}",0,0,0,0b 1s 4b,consistent
+"L11n456{0,0,0}",0,0,0,0b 3b 7s,consistent
+"L11n456{0,0,1}",2,2,,,no surface found
+"L11n456{0,1,0}",0,0,0,0b 7b,consistent
+"L11n456{0,1,1}",0,0,0,0b 7b,consistent
+"L11n456{1,0,0}",0,0,0,1b 7b,consistent
+"L11n456{1,0,1}",0,0,0,1b 7b,consistent
+"L11n456{1,1,0}",0,0,0,0b 3s 4s,consistent
+"L11n456{1,1,1}",0,0,0,0b 3s 4s,consistent
+"L11n457{0,0,0}",1,1,1,0b 1b 2s 3b,consistent
+"L11n457{0,0,1}",0,0,0,0s 1s 3b,consistent
+"L11n457{0,1,0}",0,0,0,0s 1s 4b,consistent
+"L11n457{0,1,1}",0,0,0,0s 1s 3b,consistent
+"L11n457{1,0,0}",0,0,0,0s 1s 3b,consistent
+"L11n457{1,0,1}",0,0,0,0s 1s 4b,consistent
+"L11n457{1,1,0}",0,0,0,0s 1s 3b,consistent
+"L11n457{1,1,1}",0,0,0,0b 3s 4s,consistent
+"L11n458{0,0,0}",0,0,0,1b 2b 7s,consistent
+"L11n458{0,0,1}",0,0,0,1b 2s 5b,consistent
+"L11n458{0,1,0}",0,0,1,0b 1b 2s 4s,consistent
+"L11n458{0,1,1}",0,0,1,0b 1b 2s 4s,consistent
+"L11n458{1,0,0}",0,0,0,0b 2b 5s,consistent
+"L11n458{1,0,1}",0,0,0,0b 2s 5b,consistent
+"L11n458{1,1,0}",0,0,0,0b 2s 5b,consistent
+"L11n458{1,1,1}",0,0,0,0b 2b 7s,consistent
+"L11n459{0,0,0}",0,0,0,0b 2b 7s,consistent
+"L11n459{0,0,1}",0,0,0,0b 2s 5b,consistent
+"L11n459{0,1,0}",0,0,0,0b 2s 5b,consistent
+"L11n459{0,1,1}",0,0,0,0b 2b 5s,consistent
+"L11n459{1,0,0}",0,0,0,0b 2b 5b,consistent
+"L11n459{1,0,1}",0,0,0,0b 2b 5b,consistent
+"L11n459{1,1,0}",0,0,0,0b 2b 7s,consistent
+"L11n459{1,1,1}",0,2,,,no surface found
+L11n45{0},2,2,2,0b 3s 5s,consistent
+L11n45{1},2,2,2,2b 3s 5s,consistent
+L11n46{0},2,2,2,0b 3s 5s,consistent
+L11n46{1},2,2,2,3s 4b 5s,consistent
+L11n47{0},3,3,3,0b 1s 3s 7s,consistent
+L11n47{1},1,1,2,0b 1s 5s,consistent
+L11n48{0},2,2,2,3s 7s,consistent
+L11n48{1},2,2,2,3s 7s,consistent
+L11n49{0},2,2,2,0b 3s 5s,consistent
+L11n49{1},2,2,2,3s 4b 5s,consistent
+L11n4{0},1,1,1,0b 3s,consistent
+L11n4{1},1,0,1,0b 6s,consistent
+L11n50{0},0,0,0,1b 4b,consistent
+L11n50{1},0,0,0,0b 4b,consistent
+L11n51{0},1,1,1,1b 2b 6s,consistent
+L11n51{1},1,1,1,0b 2b 6s,consistent
+L11n52{0},0,0,0,1b 4b,consistent
+L11n52{1},0,0,0,0b 4b,consistent
+L11n53{0},0,0,1,4s,consistent
+L11n53{1},0,0,1,4s,consistent
+L11n54{0},1,1,1,0b 5s,consistent
+L11n54{1},3,3,3,0s 1s 2s 5s,consistent
+L11n55{0},1,1,1,0b 2s,consistent
+L11n55{1},1,0,1,0s 2b 9b,consistent
+L11n56{0},0,0,0,0b 2b,consistent
+L11n56{1},1,1,1,0b 5s,consistent
+L11n57{0},0,0,0,0b 3b,consistent
+L11n57{1},2,2,2,0s 1s 4s,consistent
+L11n58{0},2,2,2,0b 2s 5s,consistent
+L11n58{1},1,0,1,0b 2b 4s,consistent
+L11n59{0},0,0,1,0b 5s,consistent
+L11n59{1},3,3,3,0s 1s 2s 5s,consistent
+L11n5{0},1,0,1,8s,consistent
+L11n5{1},1,0,1,8s,consistent
+L11n60{0},1,0,1,0b 2s,consistent
+L11n60{1},1,1,1,0s 3b 9b,consistent
+L11n61{0},0,0,1,0b 2s,consistent
+L11n61{1},2,2,2,0s 1s 2s,consistent
+L11n62{0},3,3,3,0s 1s 3s 4s,consistent
+L11n62{1},0,0,1,0b 2b 3s,consistent
+L11n63{0},1,0,1,0b 4s 5b,consistent
+L11n63{1},2,2,2,0s 1s 3s,consistent
+L11n64{0},2,2,2,0s 1s 3s,consistent
+L11n64{1},0,0,1,0b 2b 3s,consistent
+L11n65{0},2,2,2,0s 1s 4s,consistent
+L11n65{1},1,0,1,0b 4s,consistent
+L11n66{0},1,1,1,0b 2s 3b,consistent
+L11n66{1},0,0,1,0b 5s,consistent
+L11n67{0},2,2,2,0s 1s 2b 4b,consistent
+L11n67{1},1,0,1,0b 2s 4b,consistent
+L11n68{0},3,3,3,0s 1s 4s 5s,consistent
+L11n68{1},1,1,1,0b 2b 4s,consistent
+L11n69{0},0,0,1,0b 3s,consistent
+L11n69{1},2,2,2,0s 1s 4s,consistent
+L11n6{0},0,0,0,4b,consistent
+L11n6{1},0,0,0,0b,consistent
+L11n70{0},2,2,2,0s 1s 4s,consistent
+L11n70{1},1,0,1,0b 2b 4s,consistent
+L11n71{0},2,2,2,0b 2s 3s,consistent
+L11n71{1},0,0,1,0b 1b 2b,consistent
+L11n72{0},1,0,1,0s 1s,consistent
+L11n72{1},1,1,1,0s 1s,consistent
+L11n73{0},1,1,1,0s 1s,consistent
+L11n73{1},0,0,1,0s 1s,consistent
+L11n74{0},1,1,2,0b 2s 5s,consistent
+L11n74{1},4,4,,,no surface found
+L11n75{0},0,0,1,0b 2b 3b,consistent
+L11n75{1},3,3,3,0s 1s 2s 3s,consistent
+L11n76{0},1,0,1,0b 3s,consistent
+L11n76{1},1,1,1,0b 8s,consistent
+L11n77{0},1,1,1,0b 2b 8s,consistent
+L11n77{1},0,0,0,0b 3b,consistent
+L11n78{0},1,1,1,0b 1s,consistent
+L11n78{1},1,1,1,1s 4b,consistent
+L11n79{0},0,0,1,0b 1s,consistent
+L11n79{1},1,1,1,0b 9s,consistent
+L11n7{0},2,2,2,0b 1s 7s,consistent
+L11n7{1},1,0,1,0b 6s,consistent
+L11n80{0},2,2,2,0b 1s 5s,consistent
+L11n80{1},2,2,2,1s 4b 5s,consistent
+L11n81{0},2,2,2,0b 1s 7s,consistent
+L11n81{1},2,2,2,1s 6b 7s,consistent
+L11n82{0},2,2,2,0s 3s 4s,consistent
+L11n82{1},1,0,1,0b 5s,consistent
+L11n83{0},1,1,1,0b 5s,consistent
+L11n83{1},1,1,1,4b 5s,consistent
+L11n84{0},0,0,1,0s 1s,consistent
+L11n84{1},1,1,1,0s 1s,consistent
+L11n85{0},1,1,1,0b 5s,consistent
+L11n85{1},1,0,1,0b 2b 4s,consistent
+L11n86{0},1,1,2,0b 2s 4s,consistent
+L11n86{1},3,3,3,0s 1s 2s 5s,consistent
+L11n87{0},1,1,1,0s 1s,consistent
+L11n87{1},1,1,1,0s 1s,consistent
+L11n88{0},1,0,1,0b 2s,consistent
+L11n88{1},1,0,1,1b 2s,consistent
+L11n89{0},1,1,1,0b 2s 5b,consistent
+L11n89{1},0,0,1,0b 4s,consistent
+L11n8{0},1,1,1,7s,consistent
+L11n8{1},1,1,1,7s,consistent
+L11n90{0},0,0,0,0b 1b,consistent
+L11n90{1},1,1,1,0b 5s,consistent
+L11n91{0},1,1,1,0b 4s,consistent
+L11n91{1},1,1,1,1b 4s,consistent
+L11n92{0},0,0,1,0s 1s,consistent
+L11n92{1},0,0,1,0s 1s,consistent
+L11n93{0},1,0,1,0s 1s,consistent
+L11n93{1},1,0,1,0s 1s,consistent
+L11n94{0},1,1,1,0b 7s,consistent
+L11n94{1},1,1,1,0b 4s,consistent
+L11n95{0},3,3,3,0s 1s 2s 6s,consistent
+L11n95{1},1,1,1,0b 6s,consistent
+L11n96{0},1,1,1,0s 1s,consistent
+L11n96{1},1,0,1,0s 1s,consistent
+L11n97{0},0,0,1,0s 1s,consistent
+L11n97{1},1,1,1,0s 1s,consistent
+L11n98{0},1,1,2,0b 2s 3s,consistent
+L11n98{1},4,4,,,no surface found
+L11n99{0},1,1,1,0b 2s,consistent
+L11n99{1},3,3,3,0s 1s 2s 3s,consistent
+L11n9{0},1,1,1,4b 6s,consistent
+L11n9{1},1,1,1,0b 6s,consistent
+L2a1{0},0,0,0,0s,consistent
+L2a1{1},0,0,0,0s,consistent
+L4a1{0},0,0,0,0b,consistent
+L4a1{1},1,1,1,0s 1s,consistent
+L5a1{0},1,0,1,1s,consistent
+L5a1{1},1,0,1,1s,consistent
+L6a1{0},1,0,1,0s 1s,consistent
+L6a1{1},1,1,1,0s 1s,consistent
+L6a2{0},1,1,1,0b 1s,consistent
+L6a2{1},1,1,1,0s 1b,consistent
+L6a3{0},2,2,2,0s 1s 2s,consistent
+L6a3{1},0,0,0,0b,consistent
+"L6a4{0,0}",1,0,1,0s 4s,consistent
+"L6a4{0,1}",1,0,1,0s 4s,consistent
+"L6a4{1,0}",1,0,1,0s 4s,consistent
+"L6a4{1,1}",1,0,1,0s 4s,consistent
+"L6a5{0,0}",0,0,0,0b 1b,consistent
+"L6a5{0,1}","[0,1]",0,1,1s 5b,consistent
+"L6a5{1,0}","[0,1]",0,1,0s 4b,consistent
+"L6a5{1,1}","[0,1]",0,1,0s 4b,consistent
+"L6n1{0,0}",0,0,0,1b,consistent
+"L6n1{0,1}",1,1,1,0b 1s 3s,consistent
+"L6n1{1,0}",0,0,0,0b,consistent
+"L6n1{1,1}",0,0,0,0b,consistent
+L7a1{0},1,0,1,0s 4s,consistent
+L7a1{1},1,0,1,0s 2b,consistent
+L7a2{0},1,1,1,0b 3s,consistent
+L7a2{1},1,0,1,0b 2s,consistent
+L7a3{0},1,1,1,1s 6b,consistent
+L7a3{1},1,1,1,0s 5b,consistent
+L7a4{0},0,0,1,0s 1s,consistent
+L7a4{1},0,0,1,0s 1s,consistent
+L7a5{0},0,0,0,1s,consistent
+L7a5{1},0,0,0,1s,consistent
+L7a6{0},1,1,1,1s 2s,consistent
+L7a6{1},0,0,1,0s 1b,consistent
+"L7a7{0,0}","[0,1]",0,1,0b 2s,consistent
+"L7a7{0,1}","[0,1]",0,1,0b 2s,consistent
+"L7a7{1,0}","[0,1]",0,1,1b 2s,consistent
+"L7a7{1,1}",1,1,1,0s 1s 3s,consistent
+L7n1{0},2,2,2,0b 1s 3s,consistent
+L7n1{1},0,0,0,0b,consistent
+L7n2{0},0,0,0,0b,consistent
+L7n2{1},0,0,0,2b,consistent
+L8a10{0},1,1,1,0b 3s,consistent
+L8a10{1},1,1,1,0b 1s,consistent
+L8a11{0},2,2,2,0s 1s 3s,consistent
+L8a11{1},0,0,1,0b 3s,consistent
+L8a12{0},2,2,2,0b 1s 2s,consistent
+L8a12{1},1,1,1,0s 1b,consistent
+L8a13{0},1,1,1,0b 1s,consistent
+L8a13{1},2,2,2,0s 1b 3s,consistent
+L8a14{0},3,3,3,0s 1s 2s 3s,consistent
+L8a14{1},0,0,0,0b,consistent
+"L8a15{0,0}",1,0,1,0s 1s 2s,consistent
+"L8a15{0,1}",0,0,1,0s 1s 2s,consistent
+"L8a15{1,0}",0,0,1,0s 1s 2s,consistent
+"L8a15{1,1}",0,0,1,0s 1s 2s,consistent
+"L8a16{0,0}",0,0,0,2s 3b,consistent
+"L8a16{0,1}",0,0,0,0s 7b,consistent
+"L8a16{1,0}",0,0,0,0b 7s,consistent
+"L8a16{1,1}",0,0,0,0s 7b,consistent
+"L8a17{0,0}",1,1,1,0b 1b 3s,consistent
+"L8a17{0,1}",0,0,0,1b 2s,consistent
+"L8a17{1,0}",0,0,0,0b 2s,consistent
+"L8a17{1,1}",0,0,0,0b 2s,consistent
+"L8a18{0,0}",1,1,1,1s 2s 7b,consistent
+"L8a18{0,1}",0,0,0,0b 1b,consistent
+"L8a18{1,0}",0,0,1,0s 1s 2b,consistent
+"L8a18{1,1}",1,1,1,0s 2s 6b,consistent
+"L8a19{0,0}",0,0,0,0s 1s,consistent
+"L8a19{0,1}",0,0,0,0s 1s,consistent
+"L8a19{1,0}",0,0,0,0s 1s,consistent
+"L8a19{1,1}",0,0,0,0s 1s,consistent
+L8a1{0},1,0,1,0b 3s,consistent
+L8a1{1},1,0,1,0s 4s,consistent
+"L8a20{0,0}",1,0,1,0s 1s 2b,consistent
+"L8a20{0,1}",1,1,1,0b 2s 3s,consistent
+"L8a20{1,0}",1,0,1,0b 2s 5b,consistent
+"L8a20{1,1}",1,1,1,0s 1s 2b,consistent
+"L8a21{0,0,0}",0,0,0,0b 2b 3b,consistent
+"L8a21{0,0,1}","[0,1]",0,1,0b 2s 7b,consistent
+"L8a21{0,1,0}","[0,1]",0,1,0b 2s 7b,consistent
+"L8a21{0,1,1}","[0,1]",0,1,0b 3s 4b,consistent
+"L8a21{1,0,0}","[0,1]",0,1,0s 1b 2b,consistent
+"L8a21{1,0,1}","[0,1]",0,1,0s 1b 3b,consistent
+"L8a21{1,1,0}",1,1,1,0s 2s 3s 5s,consistent
+"L8a21{1,1,1}","[0,1]",0,1,0s 1b 2b,consistent
+L8a2{0},1,0,1,3s,consistent
+L8a2{1},1,0,1,3s,consistent
+L8a3{0},0,0,1,0b 2s,consistent
+L8a3{1},1,1,1,0s 6b,consistent
+L8a4{0},1,0,1,3s,consistent
+L8a4{1},1,0,1,3s,consistent
+L8a5{0},1,0,1,0b 5s,consistent
+L8a5{1},2,2,2,0s 1s 2s,consistent
+L8a6{0},0,0,1,0s 1s,consistent
+L8a6{1},1,1,1,0s 1s,consistent
+L8a7{0},1,1,1,0b 1b 3b,consistent
+L8a7{1},1,0,1,0s 2b,consistent
+L8a8{0},0,0,1,0s 4s,consistent
+L8a8{1},1,1,1,0s 4s,consistent
+L8a9{0},0,0,1,0b 4s,consistent
+L8a9{1},0,0,1,0b 1s,consistent
+L8n1{0},1,1,1,0b 3s,consistent
+L8n1{1},0,0,0,0b,consistent
+L8n2{0},0,0,0,0b,consistent
+L8n2{1},0,0,0,2b,consistent
+"L8n3{0,0}",2,2,2,0s 1s 2s 3b,consistent
+"L8n3{0,1}",0,0,0,1b,consistent
+"L8n3{1,0}",0,0,0,1b,consistent
+"L8n3{1,1}",0,0,0,0b 1s,consistent
+"L8n4{0,0}",0,0,0,0b 1s,consistent
+"L8n4{0,1}",0,0,0,0b 1s,consistent
+"L8n4{1,0}",1,1,1,0s 1b 2s,consistent
+"L8n4{1,1}",0,0,0,1s 3b,consistent
+"L8n5{0,0}",0,0,0,0b 1b,consistent
+"L8n5{0,1}",1,0,1,1s 4s,consistent
+"L8n5{1,0}",1,0,1,1s 4s,consistent
+"L8n5{1,1}",0,0,0,1b 2b,consistent
+"L8n6{0,0}",1,1,1,0s 1s 2b,consistent
+"L8n6{0,1}",0,0,0,0b 2b,consistent
+"L8n6{1,0}",2,2,2,0s 1s 2s 3s,consistent
+"L8n6{1,1}",0,0,0,0b 2b,consistent
+"L8n7{0,0,0}",0,0,0,2b 3b,consistent
+"L8n7{0,0,1}","[0,1]",0,1,0b 2s 7b,consistent
+"L8n7{0,1,0}","[0,1]",0,1,0b 2s 7b,consistent
+"L8n7{0,1,1}","[0,1]",0,1,0b 3s 4b,consistent
+"L8n7{1,0,0}",0,0,0,0b 2b,consistent
+"L8n7{1,0,1}",0,0,0,0b 3b,consistent
+"L8n7{1,1,0}","[0,1]",0,1,2b 3s 4b,consistent
+"L8n7{1,1,1}",0,0,0,0b 2b,consistent
+"L8n8{0,0,0}",0,0,0,0b 3b,consistent
+"L8n8{0,0,1}",0,0,0,0b 2b,consistent
+"L8n8{0,1,0}",0,0,0,0b 2b,consistent
+"L8n8{0,1,1}",1,1,1,0b 2b 3s 4s,consistent
+"L8n8{1,0,0}",0,0,0,0b 2b,consistent
+"L8n8{1,0,1}",1,1,1,0s 1s 2b 3b,consistent
+"L8n8{1,1,0}",0,0,0,0b 3b,consistent
+"L8n8{1,1,1}",0,0,0,0b 2b,consistent
+L9a10{0},1,0,1,0s 7b,consistent
+L9a10{1},1,0,1,0s 2b,consistent
+L9a11{0},1,0,1,0b 3s,consistent
+L9a11{1},1,1,1,0b 2s,consistent
+L9a12{0},2,2,2,0b 3s 4s,consistent
+L9a12{1},0,0,1,0b 2s,consistent
+L9a13{0},1,1,1,0b 1b 3b,consistent
+L9a13{1},1,0,1,0b 3s,consistent
+L9a14{0},2,2,2,1s 2s 8b,consistent
+L9a14{1},2,2,2,0s 2s 7b,consistent
+L9a15{0},1,1,1,1s 8b,consistent
+L9a15{1},1,1,1,0s 7b,consistent
+L9a16{0},1,1,1,0b 4s,consistent
+L9a16{1},0,0,2,0s 1s 4s,consistent
+L9a17{0},1,1,2,0s 1s 2s,consistent
+L9a17{1},1,1,2,0s 1s 2s,consistent
+L9a18{0},1,0,1,0s 1s,consistent
+L9a18{1},1,0,1,0s 1s,consistent
+L9a19{0},1,0,1,0s 2s,consistent
+L9a19{1},1,1,1,0s 2s,consistent
+L9a1{0},1,0,1,0s 4s,consistent
+L9a1{1},1,0,1,0s 4s,consistent
+L9a20{0},0,0,1,1s 3b,consistent
+L9a20{1},1,0,1,0b 2s,consistent
+L9a21{0},0,0,0,5s,consistent
+L9a21{1},0,0,0,5s,consistent
+L9a22{0},1,1,1,5s 6s,consistent
+L9a22{1},0,0,1,0b 4s,consistent
+L9a23{0},0,0,1,0b 1s,consistent
+L9a23{1},2,2,2,0s 1b 5s,consistent
+L9a24{0},1,1,1,0b 1s,consistent
+L9a24{1},0,0,1,1s 2b,consistent
+L9a25{0},0,0,1,0b 2s,consistent
+L9a25{1},0,0,1,1s 3s,consistent
+L9a26{0},1,1,1,1s 7b,consistent
+L9a26{1},0,0,1,2s 3s,consistent
+L9a27{0},0,0,0,5s,consistent
+L9a27{1},0,0,0,5s,consistent
+L9a28{0},1,1,1,3s 8b,consistent
+L9a28{1},1,1,1,0b 5s,consistent
+L9a29{0},2,2,2,0s 1s 2b,consistent
+L9a29{1},1,1,2,0b 4s 5s,consistent
+L9a2{0},1,1,1,4s 8b,consistent
+L9a2{1},1,1,1,0s 2b,consistent
+L9a30{0},1,1,2,0s 1s 5s,consistent
+L9a30{1},1,0,1,0b 5s,consistent
+L9a31{0},0,0,1,0b 1s,consistent
+L9a31{1},1,1,1,1s 5s,consistent
+L9a32{0},1,1,1,0b 1b 3b,consistent
+L9a32{1},1,1,2,0b 1s 3s,consistent
+L9a33{0},0,0,1,0b 3s,consistent
+L9a33{1},2,2,2,0s 1s 4s,consistent
+L9a34{0},1,1,1,0b 4s,consistent
+L9a34{1},0,0,1,1s 2s,consistent
+L9a35{0},1,0,1,0s 6s,consistent
+L9a35{1},1,0,1,0b 1s,consistent
+L9a36{0},2,2,2,1s 2s 3s,consistent
+L9a36{1},1,0,1,0s 1b,consistent
+L9a37{0},1,1,1,1s 5s,consistent
+L9a37{1},1,0,1,0b 1s,consistent
+L9a38{0},0,0,1,5s,consistent
+L9a38{1},0,0,1,5s,consistent
+L9a39{0},1,1,1,0s 4s,consistent
+L9a39{1},1,0,1,0s 4s,consistent
+L9a3{0},0,0,1,0b 8s,consistent
+L9a3{1},0,0,1,0s 8b,consistent
+L9a40{0},1,1,2,0s 1s 2b,consistent
+L9a40{1},1,1,2,0s 4s 5s,consistent
+L9a41{0},1,1,1,0s 1s,consistent
+L9a41{1},0,0,1,0s 1s,consistent
+L9a42{0},1,0,1,0s 1s,consistent
+L9a42{1},1,0,1,0s 1s,consistent
+"L9a43{0,0}",1,1,1,0b 1b 4s,consistent
+"L9a43{0,1}","[0,1]",0,1,1b 5s,consistent
+"L9a43{1,0}","[0,1]",0,1,0b 5s,consistent
+"L9a43{1,1}","[0,1]",0,1,0b 5s,consistent
+"L9a44{0,0}","[0,1]",0,1,0b 5s 6b,consistent
+"L9a44{0,1}","[0,1]",0,1,0b 1s 8b,consistent
+"L9a44{1,0}","[0,1]",0,1,0s 1b 7b,consistent
+"L9a44{1,1}",2,2,2,0s 1s 2s 5s,consistent
+"L9a45{0,0}",0,0,1,0s 1s 4s,consistent
+"L9a45{0,1}",0,0,1,0s 1s 4s,consistent
+"L9a45{1,0}",0,0,1,0s 1s 4s,consistent
+"L9a45{1,1}",1,1,1,0s 1s 4s,consistent
+"L9a46{0,0}",0,0,1,4s 5s,consistent
+"L9a46{0,1}",0,0,1,4s 5s,consistent
+"L9a46{1,0}",0,0,1,4s 5s,consistent
+"L9a46{1,1}",0,0,1,4s 5s,consistent
+"L9a47{0,0}",0,0,0,0b 4s,consistent
+"L9a47{0,1}",0,0,0,0b 4s,consistent
+"L9a47{1,0}",0,0,0,1b 4s,consistent
+"L9a47{1,1}",0,0,1,0b 1b 2s,consistent
+"L9a48{0,0}",0,0,1,0b 2s 3s,consistent
+"L9a48{0,1}",0,0,1,2s 3b,consistent
+"L9a48{1,0}",0,0,1,2s 3b,consistent
+"L9a48{1,1}",2,2,2,0s 1s 3s 4s,consistent
+"L9a49{0,0}",0,0,0,0b 3s,consistent
+"L9a49{0,1}",0,0,0,0b 3s,consistent
+"L9a49{1,0}",0,0,0,1b 3s,consistent
+"L9a49{1,1}",1,1,1,0s 1s 2b,consistent
+L9a4{0},1,1,1,1b 2s,consistent
+L9a4{1},1,1,1,0b 2s,consistent
+"L9a50{0,0}",0,0,1,2s 3b,consistent
+"L9a50{0,1}",0,0,1,0s 1s 2s,consistent
+"L9a50{1,0}",1,1,1,0s 1s 2s,consistent
+"L9a50{1,1}",0,0,1,2s 3b,consistent
+"L9a51{0,0}",0,0,1,0s 1s 2b,consistent
+"L9a51{0,1}",1,1,1,0b 1b 5s,consistent
+"L9a51{1,0}",0,0,1,0b 1b 4s,consistent
+"L9a51{1,1}",0,0,1,0s 1s 2b,consistent
+"L9a52{0,0}",0,0,1,0b 2s 3s,consistent
+"L9a52{0,1}",0,0,1,0b 2s 3s,consistent
+"L9a52{1,0}",1,0,1,0s 7b,consistent
+"L9a52{1,1}",1,0,1,0s 7b,consistent
+"L9a53{0,0}",1,0,1,0s 4s,consistent
+"L9a53{0,1}",1,0,1,0s 4s,consistent
+"L9a53{1,0}",1,0,1,0s 4s,consistent
+"L9a53{1,1}",1,0,1,0s 4s,consistent
+"L9a54{0,0}",1,0,1,1s 8b,consistent
+"L9a54{0,1}",1,0,1,1s 8b,consistent
+"L9a54{1,0}",1,0,1,0s 7b,consistent
+"L9a54{1,1}",1,0,1,0s 7b,consistent
+"L9a55{0,0,0}","[0,1]",0,1,0b 3b 7s,consistent
+"L9a55{0,0,1}","[0,1]",0,1,0b 2b 7s,consistent
+"L9a55{0,1,0}","[0,1]",0,1,0b 2b 7s,consistent
+"L9a55{0,1,1}",0,0,1,0s 2s 3s 5s,consistent
+"L9a55{1,0,0}",0,0,1,0s 2s 3s 5s,consistent
+"L9a55{1,0,1}","[0,1]",0,1,2b 3b 7s,consistent
+"L9a55{1,1,0}",0,0,1,0s 2s 3s 5s,consistent
+"L9a55{1,1,1}",0,0,1,0s 2s 3s 5s,consistent
+L9a5{0},1,0,1,0b 3s,consistent
+L9a5{1},2,2,2,0s 1s 4s,consistent
+L9a6{0},2,2,2,0b 2s 3s,consistent
+L9a6{1},1,0,1,0b 3s 4b,consistent
+L9a7{0},1,1,1,0b 3s,consistent
+L9a7{1},0,0,2,0s 1s 3s,consistent
+L9a8{0},1,0,1,0b 5s,consistent
+L9a8{1},1,0,1,1b 5s,consistent
+L9a9{0},0,0,1,0s 4b,consistent
+L9a9{1},0,0,1,0s 6s,consistent
+L9n10{0},1,0,1,0s 1s,consistent
+L9n10{1},1,1,1,0s 1s,consistent
+L9n11{0},1,1,1,0s 1s,consistent
+L9n11{1},0,0,0,0b 2b,consistent
+L9n12{0},0,0,1,0b 2s,consistent
+L9n12{1},3,3,3,0s 1s 2s 3s,consistent
+L9n13{0},0,0,0,2s,consistent
+L9n13{1},0,0,0,2s,consistent
+L9n14{0},0,0,0,3b,consistent
+L9n14{1},0,0,0,0b,consistent
+L9n15{0},3,3,3,0s 1s 2s 3s,consistent
+L9n15{1},0,0,0,0b,consistent
+L9n16{0},0,0,0,3b,consistent
+L9n16{1},2,2,2,0b 1s 2s,consistent
+L9n17{0},1,1,1,0s 1b,consistent
+L9n17{1},0,0,1,0s 3s,consistent
+L9n18{0},3,3,3,0s 1s 2s 3s,consistent
+L9n18{1},1,1,1,0s 3b,consistent
+L9n19{0},2,2,2,0b 1s 2s,consistent
+L9n19{1},2,2,2,0s 1s 2b,consistent
+L9n1{0},2,2,2,0b 1s 7s,consistent
+L9n1{1},0,0,0,0b,consistent
+"L9n20{0,0}",0,0,0,1b 2b,consistent
+"L9n20{0,1}",1,0,1,0b 1b 5s,consistent
+"L9n20{1,0}",0,0,0,0b 1b,consistent
+"L9n20{1,1}",0,0,0,0b 2b,consistent
+"L9n21{0,0}",0,0,0,0b 1b,consistent
+"L9n21{0,1}",2,2,2,0b 1b 2s 3s,consistent
+"L9n21{1,0}",0,0,0,0b 2b,consistent
+"L9n21{1,1}",0,0,0,0b 1b,consistent
+"L9n22{0,0}",0,0,0,0b 1b,consistent
+"L9n22{0,1}",1,1,1,1b 2s 3b,consistent
+"L9n22{1,0}",1,1,1,0b 2s 3b,consistent
+"L9n22{1,1}",1,1,1,0s 1b 7b,consistent
+"L9n23{0,0}",1,1,1,0s 1s 2b,consistent
+"L9n23{0,1}",0,0,0,2s 3b,consistent
+"L9n23{1,0}",0,0,0,0b 6s,consistent
+"L9n23{1,1}",0,0,0,0b 1b,consistent
+"L9n24{0,0}",0,0,0,0b 1b,consistent
+"L9n24{0,1}",0,0,0,0b 6s,consistent
+"L9n24{1,0}",0,0,0,0b 1s,consistent
+"L9n24{1,1}",0,0,0,0b 1s,consistent
+"L9n25{0,0}",0,0,0,0b,consistent
+"L9n25{0,1}",0,0,0,0b,consistent
+"L9n25{1,0}",0,0,0,2b,consistent
+"L9n25{1,1}",0,0,0,2b,consistent
+"L9n26{0,0}",0,0,0,0b,consistent
+"L9n26{0,1}",0,0,0,0b,consistent
+"L9n26{1,0}",1,1,1,0b 3s 4b,consistent
+"L9n26{1,1}",1,1,1,0b 2b 5s,consistent
+"L9n27{0,0}",0,0,0,0b 5b,consistent
+"L9n27{0,1}",0,0,0,0b 3b,consistent
+"L9n27{1,0}",0,0,0,0b 5b,consistent
+"L9n27{1,1}",0,0,0,0b 3b,consistent
+"L9n28{0,0}",1,0,1,0s 3b 4s,consistent
+"L9n28{0,1}",0,0,0,0b 3b,consistent
+"L9n28{1,0}",0,0,0,3b 4b,consistent
+"L9n28{1,1}",1,0,1,0s 2b 3b,consistent
+L9n2{0},0,0,0,0b,consistent
+L9n2{1},0,0,0,2b,consistent
+L9n3{0},1,1,1,1s,consistent
+L9n3{1},1,1,1,1s,consistent
+L9n4{0},3,3,3,0b 1s 3s 5s,consistent
+L9n4{1},1,1,1,0b 1s,consistent
+L9n5{0},1,1,1,0b 3s,consistent
+L9n5{1},1,1,1,2b 3s,consistent
+L9n6{0},1,1,1,0b 3s,consistent
+L9n6{1},1,1,1,3s 4b,consistent
+L9n7{0},2,2,2,0b 1s 3s,consistent
+L9n7{1},1,0,1,0b 3s,consistent
+L9n8{0},1,1,1,0b 5s,consistent
+L9n8{1},1,1,1,4b 5s,consistent
+L9n9{0},2,2,2,0s 1s 4s,consistent
+L9n9{1},0,0,0,0b 2b,consistent

@@ -13,7 +13,8 @@ Bounds for a connected surface F with boundary L (B = a lower bound for 1 - chi(
   plausible, so the NEW counts are conservative.
 A genus gain means ceil((B_refined - mu + 1)/2) > ceil((B_classical - mu + 1)/2) (both clipped at 0).
 Output tools/links/link_explore2_<MINC>_<MAXC>.csv and a summary per crossing number.
-Usage: link_explore2.py MINC MAXC [THREADS=8] [WORKERS=6]"""
+Usage: link_explore2.py MINC MAXC [THREADS=8] [WORKERS=6]; environment STRIDE=k keeps every k-th link of the table
+(a sample; output and run directory get the suffix _s<k>)."""
 import csv, itertools, json, math, os, re, subprocess, sys, time
 import multiprocessing as mp
 from collections import Counter, defaultdict
@@ -29,11 +30,18 @@ PRIME_POWERS = [q for q in range(2, 65)
 OMEGAS = [np.exp(2j * np.pi * a / q) for q in PRIME_POWERS for a in range(1, q) if math.gcd(a, q) == 1]
 
 
+STRIDE = int(os.environ.get('STRIDE', '1'))
+SUF = f'_s{STRIDE}' if STRIDE > 1 else ''
+
+
 def names_in(minc, maxc):
     for c in range(minc, maxc + 1):
         for t in 'an':
             i = 1
             while True:
+                if (i - 1) % STRIDE:
+                    i += 1
+                    continue
                 name = f'L{c}{t}{i}'
                 try:
                     L = snappy.Link(name)
@@ -83,7 +91,7 @@ if __name__ == '__main__':
     minc, maxc = int(sys.argv[1]), int(sys.argv[2])
     threads = int(sys.argv[3]) if len(sys.argv) > 3 else 8
     workers = int(sys.argv[4]) if len(sys.argv) > 4 else 6
-    run = os.path.expanduser(f'~/spc4-lab/runs/link_explore2_{minc}_{maxc}')
+    run = os.path.expanduser(f'~/spc4-lab/runs/link_explore2_{minc}_{maxc}{SUF}')
     os.makedirs(run, exist_ok=True)
     info, khi_lines, s_lines, sm_lines = {}, [], [], []
     for c, name, L in names_in(minc, maxc):
@@ -140,7 +148,7 @@ if __name__ == '__main__':
             for kind in ('vs_s', 'vs_all'):
                 if row[f'gain_{nm}_{kind}']: summ[(d['crossings'], nm, kind)] += 1
         rows.append(row)
-    out = f'{HERE}/link_explore2_{minc}_{maxc}.csv'
+    out = f'{HERE}/link_explore2_{minc}_{maxc}{SUF}.csv'
     keys = list(dict.fromkeys(k for r in rows for k in r))
     with open(out, 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=keys); w.writeheader(); w.writerows(rows)

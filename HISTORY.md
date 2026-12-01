@@ -3,6 +3,16 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.8 — 1 December 2026
+
+- **Citation and archiving:** a `CITATION.cff` file; from this release on, every release is archived on Zenodo with a
+  DOI.
+- **Certificates:** the four 11-crossing orientations (L11n269 and L11n68) are now certified directly on the diagrams
+  the genus table uses (`tools/exact_links_l11/`); L11n269 had been certified on LinkInfo's diagram before.
+- `tools/links/link_explore2.py` can run on a sample of the links with a given crossing number (used for a 20% sample
+  of the 14-crossing links).
+- The paper text is unchanged.
+
 ## v1.7 — 30 November 2026 (evening)
 
 - **Links:** L13n2337 is settled at genus 1 on another diagram (orientation-checked, saved), so every one of the 123

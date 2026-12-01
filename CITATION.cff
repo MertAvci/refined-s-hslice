@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint below."
+type: software
+title: "refined-s-hslice: paper, code and data on refined Rasmussen invariants of H-slice knots"
+version: "1.8"
+date-released: "2026-12-01"
+authors:
+  - family-names: "Avci"
+    given-names: "Mert"
+repository-code: "https://github.com/MertAvci/refined-s-hslice"
+url: "https://mertavci.se"
+license:
+  - GPL-3.0-only
+  - CC-BY-4.0
+keywords:
+  - knot theory
+  - Khovanov homology
+  - Rasmussen invariant
+  - smooth 4-manifolds
+  - four-ball genus
+preferred-citation:
+  type: unpublished
+  title: "Refined Rasmussen invariants of H-slice knots, with an application to Dunfield and Gong's exotic 4-sphere candidates"
+  authors:
+    - family-names: "Avci"
+      given-names: "Mert"
+  year: 2026
+  notes: "Preprint draft; AI-assisted; not yet checked by an expert"
+  url: "https://github.com/MertAvci/refined-s-hslice"

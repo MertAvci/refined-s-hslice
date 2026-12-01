@@ -1,17 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the preprint below."
+message: "Public domain (CC0 1.0), except tools/fastfinish/src (GPL-3.0, extends KnotJob). If you use this work, please cite the preprint below."
 type: software
 title: "refined-s-hslice: paper, code and data on refined Rasmussen invariants of H-slice knots"
-version: "1.8"
+version: "1.8.1"
 date-released: "2026-12-01"
 authors:
   - family-names: "Avci"
     given-names: "Mert"
 repository-code: "https://github.com/MertAvci/refined-s-hslice"
 url: "https://mertavci.se"
-license:
-  - GPL-3.0-only
-  - CC-BY-4.0
+license: CC0-1.0
 keywords:
   - knot theory
   - Khovanov homology

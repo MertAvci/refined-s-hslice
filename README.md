@@ -152,8 +152,14 @@ redistributed here; the scripts that read them expect a copy under `data/dg_data
 
 ## License
 
-- Program code: GNU General Public License v3.0, see [`LICENSE`](LICENSE).
-- Paper, documentation and data: CC BY 4.0, see [`LICENSE-CC-BY-4.0.md`](LICENSE-CC-BY-4.0.md).
+Everything in this repository is dedicated to the public domain under **CC0 1.0** (see [`LICENSE`](LICENSE)): anyone may
+use, copy, change and share it for any purpose, without asking and without conditions. Credit is welcome (see
+[`CITATION.cff`](CITATION.cff)) but not required.
+
+The one exception is `tools/fastfinish/src`, which extends KnotJob and contains code copied from it; it stays under
+KnotJob's license, GPL-3.0 (see [`tools/fastfinish/src/LICENSE`](tools/fastfinish/src/LICENSE)). Dunfield and Gong's
+code and data, which our friend and RBG searches port, are themselves CC0 (doi:10.7910/DVN/YBDTBT). Releases up to v1.8
+keep the licenses they were published under (GPL-3.0 for code, CC BY 4.0 for text and data).
 
 ## Citation
 

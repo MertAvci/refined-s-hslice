@@ -3,6 +3,15 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.8.1 — 1 December 2026
+
+- **License:** everything in the repository is now dedicated to the public domain under CC0 1.0 (free for everyone,
+  for any purpose, no conditions), except `tools/fastfinish/src`, which extends KnotJob and contains code copied from
+  it, and so stays under KnotJob's license, GPL-3.0. Dunfield and Gong's code and data, which our friend and RBG
+  searches port, are themselves CC0. Releases up to v1.8 keep the licenses they were published under.
+- `CITATION.cff` now names a single license; Zenodo could not archive v1.8, and two licenses there were the likely cause.
+- **Paper:** the appendix states the new license; otherwise unchanged.
+
 ## v1.8 — 1 December 2026
 
 - **Citation and archiving:** a `CITATION.cff` file; from this release on, every release is archived on Zenodo with a

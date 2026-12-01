@@ -1,5 +1,7 @@
 # Refined Rasmussen invariants of H-slice knots
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24714564.svg)](https://doi.org/10.5281/zenodo.24714564)
+
 *with an application to Dunfield and Gong's exotic 4-sphere candidates*
 
 Mert Avci · preprint draft, 29 November 2026 · **[Paper (PDF)](paper/main.pdf)** · project page: [mertavci.se](https://mertavci.se)
@@ -169,6 +171,10 @@ keep the licenses they were published under (GPL-3.0 for code, CC BY 4.0 for tex
   title  = {Refined {R}asmussen invariants of {H}-slice knots, with an application to
             {D}unfield and {G}ong's exotic 4-sphere candidates},
   year   = {2026},
+  doi    = {10.5281/zenodo.24714564},
   note   = {Preprint draft, \url{https://github.com/MertAvci/refined-s-hslice}}
 }
 ```
+
+The DOI always points to the latest version; each release also has its own DOI on
+[Zenodo](https://doi.org/10.5281/zenodo.24714564).

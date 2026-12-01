@@ -3,6 +3,13 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.9 — 1 December 2026
+
+- **Paper:** a new Section 8, "Surfaces bounded by links": the genus bounds for links as a proposition with proof (in
+  the 4-ball, in #ⁿCP² and in #ⁿCP²-bar), the genus of the surfaces built from crossing changes and band moves as a
+  lemma with proof, and the computations (83 links with exact genus, the two checks, the 4-genus table). One sentence
+  each in the abstract and the introduction. This section has not been reviewed yet.
+
 ## v1.8.1 — 1 December 2026
 
 - **License:** everything in the repository is now dedicated to the public domain under CC0 1.0 (free for everyone,

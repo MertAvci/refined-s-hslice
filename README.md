@@ -41,7 +41,7 @@ Schütz (computed by Schütz's KnotJob).
 
 Extending $\tilde s_c$ and its upward version $\tilde s_c^{+}$ to based links gives lower bounds on the Euler
 characteristic of connected surfaces bounded by a link. These link bounds are our own derivation from the paper's
-cobordism inequality; they are not in the paper yet and have not been checked by an expert. We computed them for
+cobordism inequality; since v1.9 they are proved in Section 8 of the paper, but nobody has reviewed them yet. We computed them for
 every prime link with up to 12 crossings and compared them with $s$ over $\mathbb{Q}$, $\mathbb{F}_2$,
 $\mathbb{F}_3$, the Levine–Tristram signatures and LinkInfo. One outcome: for the orientations {0,0}, {1,0} and
 {1,1} of the three-component link L11n269, LinkInfo lists the smooth four-genus as [0,1]; our bound gives at least 1,
@@ -92,7 +92,8 @@ does not check the inputs themselves.
 | 147 knots where our inequality obstructs and the standard invariants we compared do not | Computation | KnotJob; an independent program agrees with KnotJob on about 13,000 knots |
 | 284 knots where the genus version beats the standard bounds we compared | Computation | KnotJob and SnapPy; criteria and numbers rechecked by an AI reviewer |
 | No exotic $\\#^n\mathbb{CP}^2$ candidate among 78,507 zero-surgery friends | Computation | A negative result; wider searches are still running |
-| Genus bounds for links | Our derivation, not in the paper | Not reviewed yet |
+| Genus bounds for links (Section 8) | Proof | Written up with proof in v1.9; not reviewed yet |
+| Genus of the surfaces built from crossing changes and band moves (Section 8) | Proof | Written up with proof in v1.9; not reviewed yet; agrees with LinkInfo's data |
 | L11n269 has 4-ball genus 1 | Computation and the link bounds | Values certified by a third, exact implementation (`tools/exact_links/`); the link bounds are unreviewed |
 | Four 12-crossing links have 4-ball genus exactly 1 | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l12/`); surfaces checked by computer (`tools/links/unlink_upper2.py`); the link bounds and the genus count for the surfaces are unreviewed |
 | 77 links with 13 crossings (113 orientations) have better 4-ball genus bounds than the classical invariants give; the exact genus is known for all of them | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l13/`); surfaces checked by computer; the link bounds and the genus count for the surfaces are unreviewed |

@@ -1,0 +1,79 @@
+\section{Surfaces bounded by links}\label{sec:links}
+
+The invariants $\sct(L,k)$ and $\scp(L,k)$ are defined for based links, and Theorem~\ref{thm:cob} holds for links, so
+the arguments of Section~\ref{sec:main} also bound the genus of surfaces bounded by links. For an oriented link $L$
+with $\mu$ components, a connected oriented surface $F$ of genus $g$ with $\partial F=L$ has $1-\chi(F)=2g+\mu-1$.
+
+\begin{proposition}\label{prop:links}
+Let $L$ be an oriented link, $k$ a component of $L$, and $F$ a smooth, compact, connected, oriented, properly embedded
+surface with $\partial F=L$.
+\begin{enumerate}[label=(\roman*)]
+\item If $F\subset B^4$, then $1-\chi(F)\ge\max\{\scp(L,k),\,-\sct(L,k),\,\scp(\overline L,k),\,-\sct(\overline L,k)\}$.
+\item If $F$ is null-homologous in a punctured $\nCPb$, then $1-\chi(F)\ge\scp(L,k)$.
+\item If $F$ is null-homologous in a punctured $\nCP$, then $1-\chi(F)\ge\scp(\overline L,k)$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Removing a small ball centred at an interior point of $F$ leaves a connected cobordism in $S^3\times I$ from the
+unknot $U$ to $L$ of Euler characteristic $\chi(F)-1$. It satisfies (H1) and (H2) for every $k$, and so does its
+reverse from $L$ to $U$, since reversing time together with the orientation of the surface keeps the orientations of
+both links. As $\sct(U)=\scp(U)=0$, Theorem~\ref{thm:cob} gives $\sct(L,k)\ge\chi(F)-1$ and
+$0\ge\scp(L,k)+\chi(F)-1$. The mirror image of $F$ is a surface in $B^4$ bounded by $\overline L$.
+(ii) If all $p_i=0$, $F$ lies in a $4$-ball and (i) applies. Otherwise run the proof of Theorem~\ref{thm:genus}(i)
+with $L$ and $k$ in place of $\Kb$; that proof uses only that the surface is connected and the value of its Euler
+characteristic. Removing every $\nu(E_i)$ and tubing their boundaries to the incoming end gives a connected surface
+$P\subset S^3\times I$ from $T_1\sqcup\dots\sqcup T_m$ to $L$ with $\chi(P)=\chi(F)-\sum2p_i$, and
+Theorem~\ref{thm:cob} on $P$ reversed, Proposition~\ref{prop:cK} and Proposition~\ref{prop:torus} give
+$\scp(L,k)\le(1-\sum2p_i)-\chi(P)=1-\chi(F)$.
+(iii) Reversing the orientation of the $4$-manifold turns $F$ into a surface bounded by $\overline L$ in a punctured
+$\nCPb$.
+\end{proof}
+
+Writing $B$ for the right-hand side, a connected $F$ has genus at least $\lceil(B-\mu+1)/2\rceil$. The same bound holds
+for surfaces that are not connected, since tubing their components together does not change the genus. For knots,
+(ii) and (iii) are Theorem~\ref{thm:genus}(i), by Proposition~\ref{prop:knots}.
+
+Upper bounds come from explicit surfaces.
+
+\begin{lemma}\label{lem:unlink}
+Let $D$ be a diagram of an oriented link $L$ with $\mu$ components, and $S$, $T$ disjoint sets of crossings of $D$.
+Suppose that changing the crossings in $S$ and taking the oriented resolution at the crossings in $T$ gives a diagram
+of the unlink with $\mu'$ components. Let $c$ be the number of connected components of the graph whose vertices are
+the components of $L$, with an edge for every crossing in $S\cup T$ between two different components. Then $L$ bounds
+a smooth, compact, oriented surface in $B^4$ of genus $\frac12\bigl(2c-\mu-\mu'+2|S|+|T|\bigr)$.
+\end{lemma}
+
+\begin{proof}
+The oriented resolution at a crossing is an oriented saddle, and a crossing change is an oriented saddle to the
+oriented resolution followed by the reverse of one. Performing these moves gives an oriented cobordism
+$\Sigma\subset S^3\times I$ from $L$ to the unlink with $\chi(\Sigma)=-2|S|-|T|$, and capping the unlink with disjoint
+disks gives a surface $F\subset B^4$ with $\partial F=L$ and $\chi(F)=\mu'-2|S|-|T|$. Each arc of $D$ belongs to one
+component of $L$, and a saddle at a crossing joins the parts of $F$ containing its two arcs; so the components of $F$
+correspond to those of the graph, each contains a component of $L$, and $\chi(F)=2c-2g(F)-\mu$.
+\end{proof}
+
+\subsection{Computations}
+We computed $\sct(L,k)$ and $\scp(L,k)$, and the same for $\overline L$, with $k$ the first component, for every
+orientation of every prime link with at most $13$ crossings in SnapPy's table \cite{SnapPy}, and compared the genus
+bound of Proposition~\ref{prop:links}(i) with the bound from the classical invariants we computed: $s$ over $\Q$,
+$\F_2$ and $\F_3$ of $L$ and of $\overline L$ \cite{BW08,Ren24}, and the Levine--Tristram signatures with nullity at
+prime-power roots of unity, in the form $|\sigma|+\eta\le1-\chi(F)$, which we take from a secondary source. The
+refined bound is larger for $123$ oriented links, always by one: $4$ with $11$ crossings ($L11n269$ and $L11n68$), $6$
+with $12$ ($L12n1638$, $L12n1724$, $L12n1874$, $L12n2026$) and $113$ with $13$ ($77$ links). In every case the bound
+already comes from $\sct$, and these values of $\sct$ were recomputed by a third, exact implementation whose
+certificates a separate checker accepts.
+
+Lemma~\ref{lem:unlink} gives matching upper bounds in all $123$ cases, three of them on a second diagram of the same
+oriented link, found by random Reidemeister moves and checked to be the same oriented link through the linking numbers
+and the Alexander polynomial. So the smooth $4$-ball genus of these $83$ links is determined: it is $1$, except for $11$
+orientations with $13$ crossings where it is $2$; in each case the classical invariants we computed give one less. For
+three orientations of $L11n269$, LinkInfo, the link companion of KnotInfo \cite{KnotInfo}, lists the genus as $0$ or
+$1$.
+
+Two checks support Proposition~\ref{prop:links} and Lemma~\ref{lem:unlink}. Among all $75{,}386$ oriented links with at
+most $13$ crossings, none of the $63{,}840$ surfaces found with Lemma~\ref{lem:unlink} has genus below any of the lower
+bounds above. On LinkInfo's own diagrams of all $4{,}188$ oriented links with at most $11$ crossings, none of our
+$4{,}122$ surfaces has genus below LinkInfo's lower bound. The resulting table, with the exact genus of $30{,}391$
+oriented links, $28{,}300$ of them with $12$ or $13$ crossings, is in the repository
+(\texttt{tools/links/genus\_table.csv.gz}).

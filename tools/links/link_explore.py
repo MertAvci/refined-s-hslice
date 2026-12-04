@@ -53,8 +53,40 @@ def to_cr(L):
     for c in comps:
         for t, e in enumerate(c):
             succ[e] = c[(t + 1) % len(c)]
-    cr = [[a, b, c, d, b if succ[b] == d else d] for (a, b, c, d) in pd]
-    return relabel(cr, comps)
+    comp_of = {e: i for i, c in enumerate(comps) for e in c}
+    cr = []
+    for (a, b, c, d) in pd:
+        if succ[b] == d and succ[d] == b:
+            # a component with two edges: the labels do not fix its direction (review REVIEW_links_v1.md, M4); take
+            # it from a crossing where the component passes under (a -> c): the edge leaving there ends here
+            ce = set(comps[comp_of[b]])
+            oi = next((y[2] for y in pd if y[0] in ce and y[2] in (b, d)), b)
+        else:
+            oi = b if succ[b] == d else d
+        cr.append([a, b, c, d, oi])
+    cr, comps = relabel(cr, comps)
+    check_signs(cr, comps)
+    return cr, comps
+
+
+def check_signs(cr, comps):
+    """Guard (review M5): our crossing signs (positive iff the over-strand enters at slot 3) must match spherogram's
+    reading of the same PD: equal writhe and equal linking numbers. Skipped for links with a two-edge component, where
+    spherogram's label-based orientation is ambiguous."""
+    if any(len(c) <= 2 for c in comps):
+        return
+    K = snappy.Link([tuple(x[:4]) for x in cr])
+    comp_of = {e: i for i, c in enumerate(comps) for e in c}
+    signs = [1 if x[4] == x[3] else -1 for x in cr]
+    lk = {}
+    for x, sg in zip(cr, signs):
+        i, j = comp_of[x[0]], comp_of[x[4]]
+        if i != j:
+            lk[frozenset((i, j))] = lk.get(frozenset((i, j)), 0) + sg
+    mine = sorted(v // 2 for v in lk.values() if v)
+    M = K.linking_matrix(); n = len(M)
+    theirs = sorted(M[i][j] for i in range(n) for j in range(i + 1, n) if M[i][j])
+    assert sum(signs) == sum(c.sign for c in K.crossings) and mine == theirs, 'orientation mismatch with spherogram'
 
 
 def lines_for(name, L):

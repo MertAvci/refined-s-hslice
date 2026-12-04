@@ -1,16 +1,19 @@
 \section{Surfaces bounded by links}\label{sec:links}
 
 The invariants $\sct(L,k)$ and $\scp(L,k)$ are defined for based links, and Theorem~\ref{thm:cob} holds for links, so
-the arguments of Section~\ref{sec:main} also bound the genus of surfaces bounded by links. For an oriented link $L$
-with $\mu$ components, a connected oriented surface $F$ of genus $g$ with $\partial F=L$ has $1-\chi(F)=2g+\mu-1$.
+the arguments of Section~\ref{sec:main} also bound the genus of surfaces bounded by links. Surfaces are smooth,
+compact, oriented and properly embedded, and the genus of a surface that is not connected is the sum of the genera of
+its components. For an oriented link $L$ with $\mu$ components, a connected surface $F$ of genus $g$ with
+$\partial F=L$ has $1-\chi(F)=2g+\mu-1$. We write $(\overline L,\bar k)$ for the mirror image of $L$ with the component
+$k$ marked.
 
 \begin{proposition}\label{prop:links}
-Let $L$ be an oriented link, $k$ a component of $L$, and $F$ a smooth, compact, connected, oriented, properly embedded
-surface with $\partial F=L$.
+Let $L$ be an oriented link, $k$ a component of $L$, and $F$ a connected surface with $\partial F=L$.
 \begin{enumerate}[label=(\roman*)]
-\item If $F\subset B^4$, then $1-\chi(F)\ge\max\{\scp(L,k),\,-\sct(L,k),\,\scp(\overline L,k),\,-\sct(\overline L,k)\}$.
+\item If $F\subset B^4$, then
+$1-\chi(F)\ge\max\{\scp(L,k),\,-\sct(L,k),\,\scp(\overline L,\bar k),\,-\sct(\overline L,\bar k)\}$.
 \item If $F$ is null-homologous in a punctured $\nCPb$, then $1-\chi(F)\ge\scp(L,k)$.
-\item If $F$ is null-homologous in a punctured $\nCP$, then $1-\chi(F)\ge\scp(\overline L,k)$.
+\item If $F$ is null-homologous in a punctured $\nCP$, then $1-\chi(F)\ge\scp(\overline L,\bar k)$.
 \end{enumerate}
 \end{proposition}
 
@@ -18,62 +21,104 @@ surface with $\partial F=L$.
 (i) Removing a small ball centred at an interior point of $F$ leaves a connected cobordism in $S^3\times I$ from the
 unknot $U$ to $L$ of Euler characteristic $\chi(F)-1$. It satisfies (H1) and (H2) for every $k$, and so does its
 reverse from $L$ to $U$, since reversing time together with the orientation of the surface keeps the orientations of
-both links. As $\sct(U)=\scp(U)=0$, Theorem~\ref{thm:cob} gives $\sct(L,k)\ge\chi(F)-1$ and
-$0\ge\scp(L,k)+\chi(F)-1$. The mirror image of $F$ is a surface in $B^4$ bounded by $\overline L$.
-(ii) If all $p_i=0$, $F$ lies in a $4$-ball and (i) applies. Otherwise run the proof of Theorem~\ref{thm:genus}(i)
-with $L$ and $k$ in place of $\Kb$; that proof uses only that the surface is connected and the value of its Euler
-characteristic. Removing every $\nu(E_i)$ and tubing their boundaries to the incoming end gives a connected surface
-$P\subset S^3\times I$ from $T_1\sqcup\dots\sqcup T_m$ to $L$ with $\chi(P)=\chi(F)-\sum2p_i$, and
-Theorem~\ref{thm:cob} on $P$ reversed, Proposition~\ref{prop:cK} and Proposition~\ref{prop:torus} give
-$\scp(L,k)\le(1-\sum2p_i)-\chi(P)=1-\chi(F)$.
+both links. As $\sct(U)=0$ and $\scp(U)=-\sct(U)=0$ by Proposition~\ref{prop:knots}, Theorem~\ref{thm:cob} gives
+$\sct(L,k)\ge\chi(F)-1$ and $0\ge\scp(L,k)+\chi(F)-1$. The mirror image of $F$ is a surface in $B^4$ bounded by
+$\overline L$.
+
+(ii) Make $F$ transverse to the exceptional spheres $E_1,\dots,E_n$. As $F$ is null-homologous, it meets $E_i$ in $p_i$
+points of each sign. If all $p_i=0$, then $F$ lies in the complement of $\bigcup_i\nu(E_i)$, which embeds in $B^4$
+compatibly with the boundary orientation, and (i) applies. Otherwise number the spheres so that $p_i>0$ exactly for
+$i\le m$. Lemma~\ref{lem:orientation} is local at $E_i$ and holds for every surface transverse to $E_i$, whatever its
+boundary: $F$ meets $\partial\nu(E_i)$ in $T_i=T(2p_i,2p_i)_{p_i,p_i}$. Removing every $\nu(E_i)$ and tubing their
+boundaries to the incoming end, as in the proof of Theorem~\ref{thm:everyn}, gives a surface $P\subset S^3\times I$
+from $T_1\sqcup\dots\sqcup T_m$ to $L$ with $\chi(P)=\chi(F)-\sum_i2p_i$. As $P$ is connected and contains $L$, its
+reverse from $L$ to $T_1\sqcup\dots\sqcup T_m$ satisfies (H1), and (H2) holds with $k$ and any component $k_1$ of
+$T_1$. Theorem~\ref{thm:cob}, Proposition~\ref{prop:cK} applied $m-1$ times (with the marked component in the first
+factor) and Proposition~\ref{prop:torus}, which holds at every basepoint, give
+\[\scp(L,k)\le\scp(T_1\sqcup\dots\sqcup T_m,k_1)-\chi(P)\le\Bigl(1-\sum_i2p_i\Bigr)-\chi(P)=1-\chi(F).\]
+
 (iii) Reversing the orientation of the $4$-manifold turns $F$ into a surface bounded by $\overline L$ in a punctured
-$\nCPb$.
+$\nCPb$, and $k$ into $\bar k$.
 \end{proof}
 
 Writing $B$ for the right-hand side, a connected $F$ has genus at least $\lceil(B-\mu+1)/2\rceil$. The same bound holds
-for surfaces that are not connected, since tubing their components together does not change the genus. For knots,
-(ii) and (iii) are Theorem~\ref{thm:genus}(i), by Proposition~\ref{prop:knots}.
+for surfaces that are not connected: joining the components by tubes along arcs disjoint from the surface, chosen
+compatibly with its orientation, keeps the boundary and the genus, and keeps a null-homologous surface null-homologous.
+For knots, (ii) and (iii) are Theorem~\ref{thm:genus}(i), by Proposition~\ref{prop:knots}.
+
+A classical bound of the same kind comes from the Arf invariant. A link is \emph{proper} if each component has even
+total linking number with the others. For a proper link $L$, the Arf invariant of a knot obtained by fusing the
+components of $L$ along bands, compatibly with the orientations, does not depend on the bands \cite{Rob65}; this is
+$\operatorname{Arf}(L)$.
+
+\begin{lemma}\label{lem:arf}
+If $L$ is proper and $\operatorname{Arf}(L)=1$, then every surface in $B^4$ bounded by $L$ has genus at least $1$, also
+for locally flat surfaces.
+\end{lemma}
+
+\begin{proof}
+By tubing, it suffices to rule out a connected planar surface $P\subset B^4$ with $\partial P=L$. Cutting $P$ along
+$\mu-1$ disjoint arcs that join its boundary components leaves a disk. After an isotopy the arcs lie in a collar of
+$\partial B^4$, so the disk is a slice disk for a knot obtained from $L$ by fusing along bands compatible with the
+orientations, and a slice knot has Arf invariant $0$.
+\end{proof}
 
 Upper bounds come from explicit surfaces.
 
 \begin{lemma}\label{lem:unlink}
 Let $D$ be a diagram of an oriented link $L$ with $\mu$ components, and $S$, $T$ disjoint sets of crossings of $D$.
 Suppose that changing the crossings in $S$ and taking the oriented resolution at the crossings in $T$ gives a diagram
-of the unlink with $\mu'$ components. Let $c$ be the number of connected components of the graph whose vertices are
-the components of $L$, with an edge for every crossing in $S\cup T$ between two different components. Then $L$ bounds
-a smooth, compact, oriented surface in $B^4$ of genus $\frac12\bigl(2c-\mu-\mu'+2|S|+|T|\bigr)$.
+of the unlink with $\mu'$ components. Let $c$ be the number of connected components of the graph whose vertices are the
+components of $L$ (isolated vertices included), with an edge for every crossing in $S\cup T$ between two different
+components. Then $L$ bounds a properly embedded, possibly disconnected, oriented surface in $B^4$ of genus
+$\frac12\bigl(2c-\mu-\mu'+2|S|+|T|\bigr)$.
 \end{lemma}
 
 \begin{proof}
 The oriented resolution at a crossing is an oriented saddle, and a crossing change is an oriented saddle to the
-oriented resolution followed by the reverse of one. Performing these moves gives an oriented cobordism
-$\Sigma\subset S^3\times I$ from $L$ to the unlink with $\chi(\Sigma)=-2|S|-|T|$, and capping the unlink with disjoint
-disks gives a surface $F\subset B^4$ with $\partial F=L$ and $\chi(F)=\mu'-2|S|-|T|$. Each arc of $D$ belongs to one
-component of $L$, and a saddle at a crossing joins the parts of $F$ containing its two arcs; so the components of $F$
-correspond to those of the graph, each contains a component of $L$, and $\chi(F)=2c-2g(F)-\mu$.
+oriented resolution followed by the reverse of one. Performing these moves, followed by an isotopy ($\chi=0$) from the
+resulting diagram to a crossingless diagram of the unlink, gives an oriented cobordism $\Sigma\subset S^3\times I$ from
+$L$ to the unlink with $\chi(\Sigma)=-2|S|-|T|$, and capping the unlink with disjoint disks gives a surface
+$F\subset B^4$ with $\partial F=L$ and $\chi(F)=\mu'-2|S|-|T|$. Each strand at a crossing belongs to one component of
+$L$, and a saddle at a crossing joins the parts of $F$ containing its two strands; so the components of $F$ correspond
+to those of the graph, each contains a component of $L$, and $\chi(F)=2c-2g(F)-\mu$.
 \end{proof}
 
 \subsection{Computations}
-We computed $\sct(L,k)$ and $\scp(L,k)$, and the same for $\overline L$, with $k$ the first component, for every
-orientation of every prime link with at most $13$ crossings in SnapPy's table \cite{SnapPy}, and compared the genus
-bound of Proposition~\ref{prop:links}(i) with the bound from the classical invariants we computed: $s$ over $\Q$,
-$\F_2$ and $\F_3$ of $L$ and of $\overline L$ \cite{BW08,Ren24}, and the Levine--Tristram signatures with nullity at
-prime-power roots of unity, in the form $|\sigma|+\eta\le1-\chi(F)$, which we take from a secondary source. The
-refined bound is larger for $123$ oriented links, always by one: $4$ with $11$ crossings ($L11n269$ and $L11n68$), $6$
-with $12$ ($L12n1638$, $L12n1724$, $L12n1874$, $L12n2026$) and $113$ with $13$ ($77$ links). In every case the bound
-already comes from $\sct$, and these values of $\sct$ were recomputed by a third, exact implementation whose
-certificates a separate checker accepts.
+We computed $\sct(L,k)$ and $\scp(L,k)$, and the same for $(\overline L,\bar k)$, with $k$ the first component, for every
+orientation up to global reversal of every prime link with at most $13$ crossings in SnapPy's table \cite{SnapPy}
+($75{,}386$ oriented links), and for a sample with $14$ crossings: every fifth link of the table ($59{,}594$ oriented
+links). We compared the bound of Proposition~\ref{prop:links}(i) with three classical bounds:
+\begin{itemize}
+\item $s$ over $\Q$, $\F_2$ and $\F_3$ of $L$ and of $\overline L$ \cite{BW08,Ren24};
+\item the Levine--Tristram signatures with nullity at the prime-power roots of unity $\omega$ of order at most $64$, in
+the form $|\sigma_\omega(L)|+\eta_\omega(L)\le1-\chi(F)$ for connected $F$, with $\eta_\omega$ the nullity for a
+connected Seifert surface \cite{Mur65,Tri69}; these are computed in floating point;
+\item the Arf invariant of proper links (Lemma~\ref{lem:arf}), computed from a fused knot through
+$\operatorname{Arf}(K)=0\iff\det K\equiv\pm1\pmod8$; our values agree with LinkInfo, the link companion of KnotInfo
+\cite{KnotInfo}, for all $1{,}714$ links for which it lists one.
+\end{itemize}
+The refined bound is larger than all three for $44$ oriented links with $13$ crossings ($36$ links), for $52$ in the
+sample with $14$ crossings ($49$ links), and for none with at most $12$ crossings; it is always larger by one. Without
+the Arf invariant there would be $220$ such cases, among them $L11n269$ and $L11n68$; the Arf invariant accounts for
+$124$ of them. In all $96$ cases the bound comes from $\sct(L,k)$ or $\sct(\overline L,\bar k)$, so it rests only on
+Proposition~\ref{prop:links}(i), the downward half of Theorem~\ref{thm:cob} and Definition~A; these values were
+recomputed by a third, exact implementation whose certificates a separate checker accepts.
 
-Lemma~\ref{lem:unlink} gives matching upper bounds in all $123$ cases, three of them on a second diagram of the same
-oriented link, found by random Reidemeister moves and checked to be the same oriented link through the linking numbers
-and the Alexander polynomial. So the smooth $4$-ball genus of these $83$ links is determined: it is $1$, except for $11$
-orientations with $13$ crossings where it is $2$; in each case the classical invariants we computed give one less. For
-three orientations of $L11n269$, LinkInfo, the link companion of KnotInfo \cite{KnotInfo}, lists the genus as $0$ or
-$1$.
+Lemma~\ref{lem:unlink}, with at most five crossing changes and resolutions on SnapPy's diagram, gives matching upper
+bounds in all $96$ cases. So the smooth $4$-ball genus of these $96$ oriented links is determined: it is $1$ for $69$ of
+them and $2$ for $27$. Other orientations of the same links are not always determined. Per oriented link the refined
+bound wins about equally often with $13$ and with $14$ crossings ($0.08\%$ and $0.09\%$); if that rate held for the
+whole table with $14$ crossings, about five times larger than our sample, it would contain some $250$ such cases, but
+this is an extrapolation, not a computation.
 
-Two checks support Proposition~\ref{prop:links} and Lemma~\ref{lem:unlink}. Among all $75{,}386$ oriented links with at
-most $13$ crossings, none of the $63{,}840$ surfaces found with Lemma~\ref{lem:unlink} has genus below any of the lower
-bounds above. On LinkInfo's own diagrams of all $4{,}188$ oriented links with at most $11$ crossings, none of our
-$4{,}122$ surfaces has genus below LinkInfo's lower bound. The resulting table, with the exact genus of $30{,}391$
-oriented links, $28{,}300$ of them with $12$ or $13$ crossings, is in the repository
-(\texttt{tools/links/genus\_table.csv.gz}).
+We made two consistency checks. Among all $75{,}386$ oriented links with at most $13$ crossings, none of the $63{,}840$
+surfaces found with Lemma~\ref{lem:unlink} (with three to five operations) has genus below any of the lower bounds
+above; this tests Proposition~\ref{prop:links} itself only where the refined bound is the largest. Five of our surfaces,
+all for links where the Arf invariant already gives the lower bound, were found on a second diagram, obtained by random
+Reidemeister moves; each second diagram was identified with the original oriented link by an isometry of the link
+complements that preserves the orientation and every meridian. On LinkInfo's own diagrams of all $4{,}188$ oriented
+links with at most $11$ crossings, none of our $4{,}122$ surfaces has genus below LinkInfo's lower bound. The resulting
+table, with the exact genus of $38{,}686$ oriented links, $35{,}926$ of them with $12$ or $13$ crossings, is in the
+repository (\texttt{tools/links/genus\_table.csv.gz}). One LinkInfo entry looks wrong: $L11n459\{1,1,1\}$ is listed
+with $4$-ball genus $0$, but LinkInfo's own signature and nullity give genus at least $2$.

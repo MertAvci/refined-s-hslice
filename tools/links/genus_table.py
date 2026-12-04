@@ -3,7 +3,9 @@ LinkInfo stops at 11 crossings; this table extends it to 12 and 13 from our own 
 Lower bounds (connected surfaces in B^4; by tubing they hold for all surfaces), from tools/links/link_explore2_*.csv:
   s-type: |s| over Q, F2, F3 of L and of its mirror [Beliakova-Wehrli; Ren24 Cor. 1.4 for every field];
   signature: |sigma| + nullity at prime-power roots of unity [Kauffman-Tristram; form quoted from a secondary source];
-  refined: max(s~c+, -s~c) of L and of its mirror at component 0 [our link bounds, unreviewed; values from khi.jar,
+  Arf: genus >= 1 when L is proper with Arf(L) = 1 [Robertello; paper Lemma lem:arf; arf.csv, added 4 Dec 2026 after
+  the review REVIEW_links_v1.md];
+  refined: max(s~c+, -s~c) of L and of its mirror at component 0 [paper Prop. prop:links; values from khi.jar,
   certified for the cases that matter in tools/exact_links*].
 Upper bounds: explicit surfaces from crossing changes and band moves at crossings (unlink_upper*.csv,
 unlink_hard3.json; for the orientations those runs skipped, this script runs the same search, up to 3 operations,
@@ -38,6 +40,7 @@ def rest_job(o):
 
 if __name__ == '__main__':
     workers = int(sys.argv[1]) if len(sys.argv) > 1 else 6
+    arf = {r['oriented']: (r['proper'] == 'True', iv(r['arf'])) for r in csv.DictReader(open(os.path.join(HERE, 'arf.csv')))}
     rows = {}
     for fn in EXPLORE:
         for r in csv.DictReader(open(os.path.join(HERE, fn))):
@@ -48,7 +51,8 @@ if __name__ == '__main__':
             g_s, g_sig = gen(max(st), mu), gen(int(r['sig_abs']), mu)
             g_ref = gen(max(int(r['scp']), -int(r['sc']), int(r['scp_m']), -int(r['sc_m'])), mu)
             rows[r['oriented']] = dict(oriented=r['oriented'], link=r['link'], crossings=int(r['crossings']), mu=mu,
-                                       g_s=g_s, g_sig=g_sig, g_ref=g_ref, upper=None, surface='')
+                                       g_s=g_s, g_sig=g_sig, g_arf=1 if arf.get(r['oriented'], (False, None)) == (True, 1) else 0,
+                                       g_ref=g_ref, upper=None, surface='')
     def take(o, g, how):
         if o in rows and g is not None and (rows[o]['upper'] is None or g < rows[o]['upper']):
             rows[o]['upper'], rows[o]['surface'] = g, how
@@ -73,9 +77,9 @@ if __name__ == '__main__':
         take(o, iv(r['g_upper']), f"ops {r['ops']} (SnapPy diagram)")
     summ, conflicts = defaultdict(Counter), []
     for r in rows.values():
-        low = max(r['g_s'], r['g_sig'], r['g_ref'])
+        low = max(r['g_s'], r['g_sig'], r['g_arf'], r['g_ref'])
         r['lower'] = low
-        r['lower_from'] = '+'.join(n for n, g in (('s', r['g_s']), ('signature', r['g_sig']), ('refined', r['g_ref'])) if g == low)
+        r['lower_from'] = '+'.join(n for n, g in (('s', r['g_s']), ('signature', r['g_sig']), ('Arf', r['g_arf']), ('refined', r['g_ref'])) if g == low)
         u = r['upper']
         r['status'] = 'no surface found' if u is None else 'CONFLICT' if u < low else 'exact' if u == low else 'range'
         if r['status'] == 'CONFLICT':
@@ -85,7 +89,9 @@ if __name__ == '__main__':
             c['exact, only refined gives the lower bound'] += 1
         if r['status'] == 'exact' and r['lower_from'] == 'signature':
             c['exact, only the signature gives the lower bound'] += 1
-    keys = ['oriented', 'link', 'crossings', 'mu', 'lower', 'upper', 'status', 'lower_from', 'g_s', 'g_sig', 'g_ref', 'surface']
+        if r['status'] == 'exact' and r['lower_from'] == 'Arf':
+            c['exact, only Arf gives the lower bound'] += 1
+    keys = ['oriented', 'link', 'crossings', 'mu', 'lower', 'upper', 'status', 'lower_from', 'g_s', 'g_sig', 'g_arf', 'g_ref', 'surface']
     with open(os.path.join(HERE, 'genus_table.csv'), 'w', newline='') as fh:
         w = csv.DictWriter(fh, fieldnames=keys); w.writeheader()
         w.writerows(sorted(rows.values(), key=lambda r: (r['crossings'], r['oriented'])))

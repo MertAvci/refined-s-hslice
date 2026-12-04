@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Public domain (CC0 1.0), except tools/fastfinish/src (GPL-3.0, extends KnotJob). If you use this work, please cite the preprint below."
 type: software
 title: "refined-s-hslice: paper, code and data on refined Rasmussen invariants of H-slice knots"
-version: "1.9"
-date-released: "2026-12-01"
+version: "1.10.1"
+date-released: "2026-12-04"
 authors:
   - family-names: "Avci"
     given-names: "Mert"

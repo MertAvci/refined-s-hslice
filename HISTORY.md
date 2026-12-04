@@ -3,6 +3,29 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.10.1 — 4 December 2026
+
+- README, version history and citation file brought in line with v1.10: a script error left them out of the v1.10
+  release, whose README still showed the claims corrected below.
+
+## v1.10 — 4 December 2026
+
+- **Correction.** Versions 1.1 to 1.9 claimed that our refined invariant alone settles the 4-ball genus of L11n269, of
+  four 12-crossing links and of 113 orientations with 13 crossings (220 oriented links, counting the 14-crossing
+  sample). An AI review of Section 8 pointed out that the classical Arf invariant of proper links (Robertello 1965)
+  already gives the same lower bound in 124 of the 220 cases, among them every case with 12 or fewer crossings. With
+  Arf included, our invariant is needed for 96 oriented links (85 links) with 13 or 14 crossings, all settled exactly.
+- **Paper, Section 8 (after one AI review round):** a lemma for the Arf bound; the proof of the bound in #ⁿCP²-bar
+  written out; the tubing remark and the surface lemma tightened; the results stated per oriented link (other
+  orientations of the same links are not always determined); second diagrams identified by an isometry test instead of
+  linking numbers and the Alexander polynomial; floating-point signatures and the extrapolation to 14 crossings marked
+  as such; primary references for the signature bound; a LinkInfo entry that looks wrong (L11n459{1,1,1}); the
+  14-crossing sample (every fifth link) added. Abstract updated.
+- **Data and code:** the Arf invariant (`tools/links/arf.py`; agrees with LinkInfo for all 1,714 links where it lists
+  one); the 4-genus table now has 38,686 exact entries; the 14-crossing sample files (`link_explore2_14_14_s5.csv.gz`,
+  `unlink_l14*`, `tools/exact_links_l14/`); `alt_check.py`; in the diagram reader, a fix for components with two edges
+  and a check of the crossing signs against SnapPy's, which changed no result.
+
 ## v1.9 — 1 December 2026
 
 - **Paper:** a new Section 8, "Surfaces bounded by links": the genus bounds for links as a proposition with proof (in

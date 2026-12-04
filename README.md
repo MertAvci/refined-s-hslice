@@ -37,44 +37,25 @@ Schütz (computed by Schütz's KnotJob).
   doubles; and a search for exotic $\\#^n\mathbb{CP}^2$ among Dunfield and Gong's 78,507 zero-surgery friends,
   which found no candidate.
 
-### Beyond the paper (exploratory)
+### Links (Section 8 of the paper)
 
-Extending $\tilde s_c$ and its upward version $\tilde s_c^{+}$ to based links gives lower bounds on the Euler
-characteristic of connected surfaces bounded by a link. These link bounds are our own derivation from the paper's
-cobordism inequality; since v1.9 they are proved in Section 8 of the paper, but nobody has reviewed them yet. We computed them for
-every prime link with up to 12 crossings and compared them with $s$ over $\mathbb{Q}$, $\mathbb{F}_2$,
-$\mathbb{F}_3$, the Levine–Tristram signatures and LinkInfo. One outcome: for the orientations {0,0}, {1,0} and
-{1,1} of the three-component link L11n269, LinkInfo lists the smooth four-genus as [0,1]; our bound gives at least 1,
-so it is 1. The invariant values behind this were confirmed by a third, exact implementation with checkable
-certificates (`tools/exact_links/`).
+Extending $\tilde s_c$ and its upward version $\tilde s_c^{+}$ to based links gives lower bounds on the genus of surfaces
+bounded by a link in the 4-ball (Section 8, with proofs; one AI review round). We computed them for every prime link
+with up to 13 crossings in SnapPy's table and for a 20% sample with 14 crossings, and compared them with $s$ over
+$\mathbb{Q}$, $\mathbb{F}_2$ and $\mathbb{F}_3$, the Levine–Tristram signatures and the Arf invariant of proper links.
 
-At 12 crossings, for six orientations of the links L12n1638, L12n1724, L12n1874 and L12n2026, our bound shows that every surface they bound in the 4-ball has genus at least 1, while the classical invariants above give only 0. These values are certified as well (`tools/exact_links_l12/`). LinkInfo stops at 11 crossings, so we do not know yet whether the genus of these links is exactly 1. (The bounds are proved for connected surfaces; tubing the pieces of a surface together does not change its genus, so the genus bounds hold for all surfaces.)
-
-At 13 crossings the effect grows: for 113 orientations of 77 links, our bound beats every classical bound we compared,
-raising the lower bound on the 4-ball genus by one (from 0 to 1 in 102 cases, from 1 to 2 in 11). All the values behind
-it are certified (`tools/exact_links_l13/`; the full table is `tools/links/link_explore2_13_13.csv.gz`). On the
-$\\#^n\mathbb{CP}^2$ and $\\#^n\overline{\mathbb{CP}^2}$ sides there are 55 more such orientations, but they rest on
-$\tilde s_c^{+}$, which only our main program computes, so they are not certified.
-
-Upper bounds come from explicit surfaces: changing or resolving a few crossings turns the link into the unlink, which is
-proved by a diagram with no crossings after simplification, and the number and kind of operations give the genus of
-the surface (`tools/links/unlink_upper.py`, `tools/links/unlink_upper2.py`). This settles all 123 orientations
-where our bound beats the classical invariants (three of them on another diagram of the link, saved in
-`tools/links/unlink_hard3.json`): 83 links (L11n269, L11n68, the four 12-crossing links and the 77 at 13
-crossings) now have known smooth 4-ball genus, 1 or (in 11 cases) 2, and in each of them the classical invariants
-we computed give one less. As a test of our link bounds, the same search ran on all 56,156 orientations of links with
-up to 13 crossings where our bound is positive: no surface beats it, and it settles the genus of 24,973 of them where
-the classical bounds already suffice (`tools/links/unlink_upper2_all.csv`). The genus count for these surfaces is our
-own (standard) argument and has not been reviewed, but it agrees with published data: on LinkInfo's own diagrams of
-all 4,188 oriented links with up to 11 crossings, none of our 4,122 surfaces has genus below LinkInfo's lower bound
-(`tools/links/linkinfo_upper.csv`).
-
-**A 4-genus table.** `tools/links/genus_table.csv.gz` lists, for all 75,386 oriented prime links with up to 13
-crossings in SnapPy's table, the best lower bound (from s over Q, F2 and F3, from the Levine–Tristram signatures, or
-from our refined bound) and which invariant gives it, the best surface we found, and the exact genus where the two
-agree: 30,391 orientations, 28,300 of them with 12 or 13 crossings, beyond LinkInfo's range. No surface goes below any
-lower bound. Caveats: 267 exact values rely on the signature bound alone, whose form we took from a secondary source;
-123 rely on our refined bound, which is unreviewed; the genus count for the surfaces is ours, but agrees with LinkInfo.
+- **Where only our invariant helps:** 96 oriented links (85 links), 44 with 13 crossings and 52 in the 14-crossing
+  sample, always by one. Explicit surfaces (crossing changes and band moves at crossings, `tools/links/unlink_upper2.py`)
+  settle the genus of all 96: it is 1 for 69 and 2 for 27. The lower bounds are certified by an exact implementation
+  (`tools/exact_links_l13/`, `tools/exact_links_l14/`).
+- **Correction (v1.10):** earlier versions claimed such results for L11n269, L11n68 and four 12-crossing links, 220
+  oriented links in all. The AI review pointed out that the classical Arf invariant (`tools/links/arf.py`) already
+  settles 124 of them, among them every case with 12 or fewer crossings.
+- **A 4-genus table** (`tools/links/genus_table.csv.gz`): for all 75,386 oriented prime links with up to 13 crossings,
+  the best lower bound and which invariant gives it, the best surface we found, and the exact genus where they agree:
+  38,686 orientations, 35,926 of them with 12 or 13 crossings, beyond LinkInfo's range. No surface goes below any lower
+  bound, and on LinkInfo's own diagrams none of our 4,122 surfaces goes below LinkInfo's published bounds. 267 exact
+  values rely on the signature bound alone, which is computed in floating point.
 
 ## Status of each claim
 
@@ -92,15 +73,15 @@ does not check the inputs themselves.
 | 147 knots where our inequality obstructs and the standard invariants we compared do not | Computation | KnotJob; an independent program agrees with KnotJob on about 13,000 knots |
 | 284 knots where the genus version beats the standard bounds we compared | Computation | KnotJob and SnapPy; criteria and numbers rechecked by an AI reviewer |
 | No exotic $\\#^n\mathbb{CP}^2$ candidate among 78,507 zero-surgery friends | Computation | A negative result; wider searches are still running |
-| Genus bounds for links (Section 8) | Proof | Written up with proof in v1.9; not reviewed yet |
-| Genus of the surfaces built from crossing changes and band moves (Section 8) | Proof | Written up with proof in v1.9; not reviewed yet; agrees with LinkInfo's data |
-| L11n269 has 4-ball genus 1 | Computation and the link bounds | Values certified by a third, exact implementation (`tools/exact_links/`); the link bounds are unreviewed |
-| Four 12-crossing links have 4-ball genus exactly 1 | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l12/`); surfaces checked by computer (`tools/links/unlink_upper2.py`); the link bounds and the genus count for the surfaces are unreviewed |
-| 77 links with 13 crossings (113 orientations) have better 4-ball genus bounds than the classical invariants give; the exact genus is known for all of them | Computation, the link bounds and explicit surfaces | Lower bounds certified (`tools/exact_links_l13/`); surfaces checked by computer; the link bounds and the genus count for the surfaces are unreviewed |
+| Genus bounds for links (Section 8) | Proof | One AI review round; the gaps it found were fixed |
+| Arf invariant bound for proper links (Section 8) | Proof, from a theorem of Robertello | Pointed out by the AI reviewer; our Arf values agree with LinkInfo for all 1,714 links where it lists one |
+| Genus of the surfaces built from crossing changes and band moves (Section 8) | Proof | One AI review round; agrees with LinkInfo's data |
+| 96 oriented links with 13 or 14 crossings: exact 4-ball genus, where the classical invariants we compared, including the Arf invariant, give one less | Computation, the link bounds and explicit surfaces | Lower bounds certified by an exact implementation; surfaces checked by computer |
+| Correction: L11n269 and four 12-crossing links | Withdrawn as results of our invariant | The classical Arf invariant already settles them; we had missed it (found in the AI review) |
 | 55 more 13-crossing orientations with better bounds in $\\#^n\mathbb{CP}^2$ or $\\#^n\overline{\mathbb{CP}^2}$ | Computation and the link bounds | Rest on $\tilde s_c^{+}$, which only our main program computes; not certified |
-| No surface beats our link bounds (56,156 orientations with up to 13 crossings) | Computation | A consistency test of the link bounds, not a proof (`tools/links/unlink_upper2_all.csv`) |
+| No surface beats any lower bound (63,840 surfaces on links with up to 13 crossings) | Computation | A consistency test of the link bounds, not a proof (`tools/links/genus_table.csv.gz`) |
 | Our surfaces never go below LinkInfo's published lower bounds (4,122 surfaces, links with up to 11 crossings) | Computation | A check of the genus count for the surfaces against independent data (`tools/links/linkinfo_upper.csv`) |
-| A table of the 4-ball genus of links up to 13 crossings: exact for 30,391 of 75,386 oriented links | Computation | Lower bounds from s, the signatures (form from a secondary source; 267 exact values rely on it alone) and our refined bounds; upper bounds from explicit surfaces; no surface goes below any bound (`tools/links/genus_table.csv.gz`) |
+| A table of the 4-ball genus of links up to 13 crossings: exact for 38,686 of 75,386 oriented links | Computation | Lower bounds from s, the signatures (floating point; 267 exact values rely on them alone), the Arf invariant and our refined bounds; upper bounds from explicit surfaces; no surface goes below any bound (`tools/links/genus_table.csv.gz`) |
 
 Versions: every release is tagged and kept under [Releases](https://github.com/MertAvci/refined-s-hslice/releases);
 the changes are listed in [`HISTORY.md`](HISTORY.md).

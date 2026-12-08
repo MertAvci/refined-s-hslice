@@ -123,6 +123,21 @@ checked by an independent human expert, and the paper should be read as a prepri
 Theorem~A rests on three inputs from the literature whose proofs are short or sketched in their sources; we list them
 explicitly in Remark~\ref{rem:trust}. Appendix~\ref{app:ai} describes how the work was done.
 
+\subsection{Note added (7 December 2026)}\label{sec:note}
+On 4 December 2026, after the first versions of this paper, OpenAI posted six manuscripts written by an unreleased AI
+model \cite{OAI26}, which claim that the smooth $4$-dimensional Poincar\'e conjecture is false. In the lead paper the
+homotopy spheres are built using knot exteriors and detected by Khovanov skein lasagna modules of closed surfaces,
+namely oppositely oriented parallel copies of a torus; two companion papers detect exotic spheres using counts of
+nonabelian monopoles. A Lean formalization of the existence of a smooth $4$-manifold homeomorphic but not
+diffeomorphic to $S^4$, by a monopole argument, accompanies them. At the time of writing these claims have not been
+independently verified, and we have not checked them.
+
+Nothing in this paper depends on these claims, and nothing in it conflicts with them. Although knots enter the
+construction in \cite{OAI26}, the exotic spheres there are detected through closed surfaces and monopoles, not through
+knots bounding disks in a punctured homotopy sphere, which is the strategy of \cite{FGMW} that Corollary~D restricts.
+If \cite{OAI26} is correct, exotic $4$-spheres exist, but by Corollary~C and \cite{OS} not through the four routes of
+\cite[Theorem~1.12]{DG}. Theorems~A and~B, the genus and link bounds and the computations are unaffected.
+
 \subsection{Organization}
 Section~\ref{sec:prelim} fixes conventions and recalls $\sct$. Section~\ref{sec:upward} defines the upward refinement
 $\scp$ for based links and relates it to $\sct$ on knots. Section~\ref{sec:cobordism} proves cobordism inequalities.

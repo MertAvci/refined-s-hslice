@@ -3,6 +3,13 @@
 Every release is tagged, and older versions stay available under
 [Releases](https://github.com/MertAvci/refined-s-hslice/releases). Corrections are recorded here as new versions.
 
+## v1.11 — 8 December 2026
+
+- **Note added** (paper §1.6, README, website): on 4 December 2026 OpenAI posted six manuscripts claiming that the
+  smooth 4-dimensional Poincaré conjecture is false, with a Lean formalization. The note records the claim and its
+  status (not yet independently verified; we have not checked it) and explains why our results neither depend on it
+  nor conflict with it. No mathematical content changed.
+
 ## v1.10.1 — 4 December 2026
 
 - README, version history and citation file brought in line with v1.10: a script error left them out of the v1.10

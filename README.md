@@ -14,6 +14,16 @@ Dunfield–Gong's exotic 4-sphere candidates.
 > logic, but **not yet by a human expert**. Please read the results as claims. The content may still change in the
 > coming weeks; corrections are very welcome as GitHub issues.
 
+> **Note added, 7 December 2026.** On 4 December 2026, OpenAI posted six manuscripts, written by an unreleased AI
+> model, which claim that the smooth 4-dimensional Poincaré conjecture is false
+> ([openai/math, family 381](https://github.com/openai/math/blob/main/CONTENTS.md#family-381)). In the lead paper the
+> spheres are built using knot exteriors and detected by Khovanov skein lasagna modules of closed surfaces; two
+> companion papers use counts of nonabelian monopoles instead, and a Lean formalization of the existence of an exotic
+> 4-sphere, by the monopole route, accompanies them. As of 7 December these claims have not been independently
+> verified, and we have not checked them. Our results do not depend on them and do not conflict with them: they
+> detect the fake sphere through closed surfaces or monopoles, not through a knot bounding a disk in it. See Section
+> 1.6 of the paper.
+
 ## Results
 
 Write $\tilde s_c$ for the complete reduced refinement of Rasmussen's invariant defined by Dunfield, Lipshitz and
